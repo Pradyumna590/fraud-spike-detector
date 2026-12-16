@@ -1,0 +1,64 @@
+name: CI
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+    branches: [main, master]
+
+jobs:
+  lint-and-test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.10", "3.12"]
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python ${{ matrix.python-version }}
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: "pip"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt ruff
+
+      - name: Lint with ruff
+        run: ruff check .
+
+      - name: Run test suite (no API key required)
+        env:
+          ANTHROPIC_API_KEY: ""
+          DEMO_API_KEY: ""
+        run: pytest -v
+
+  docker-healthcheck:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Build Docker image
+        run: docker build -t fraud-spike-demo .
+
+      - name: Run container and verify /health
+        run: |
+          docker run -d --name demo-health-test -p 8000:8000 fraud-spike-demo
+          for i in $(seq 1 30); do
+            if curl -fsS http://127.0.0.1:8000/health | grep -q '"status":"ok"'; then
+              echo "Health check passed on attempt $i"
+              exit 0
+            fi
+            sleep 1
+          done
+          docker logs demo-health-test
+          exit 1
+
+      - name: Clean up container
+        if: always()
+        run: docker rm -f demo-health-test || true

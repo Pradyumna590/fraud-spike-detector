@@ -1,0 +1,42 @@
+FRAUD-SPIKE DETECTOR + TRIAGE AGENT — RESULTS SUMMARY
+=======================================================
+
+Dataset: 541,258 transactions, 150 merchants, 158 injected fraud spikes + benign hard-negative spikes
+Feature table: 153,097 merchant-hour windows, 14 engineered features
+Train/Val/Test split: chronological (val >= 2026-02-09 00:00:00, test >= 2026-02-18 00:00:00; zero threshold leakage)
+
+UNTOUCHED HELD-OUT TEST METRICS (val-selected threshold = 0.018)
+-------------------------------------------------------
+Precision: 0.341
+Recall:    0.949
+F1:        0.502
+ROC-AUC:   0.998
+PR-AUC:    0.823
+Confusion matrix: {'tp': 74, 'fp': 143, 'fn': 4, 'tn': 30469}
+
+FALSE-POSITIVE COST ANALYSIS
+-------------------------------------------------------
+Cost per false positive (unnecessary review): INR 15
+Cost per false negative (missed fraud): INR 2500
+Total expected cost (with model): INR 13,255
+Total cost if no model deployed:  INR 195,000
+Net savings: INR 181,745 (93.2% cost reduction)
+
+TRIAGE AGENT ROUTING
+-------------------------------------------------------
+Total flagged windows: 217
+Severity breakdown: {'high': 71, 'medium': 139, 'critical': 7}
+True fraud caught per severity bucket: {'high': 50, 'medium': 17, 'critical': 7}
+
+NOTE ON HONESTY: this dataset includes 'benign_flash_sale' hard negatives
+(legitimate demand surges with count spikes but normal amount/geo) that are
+NEVER labeled fraud. Precision/recall above reflect the model's ability to
+tell these apart from real fraud spikes, not just detect 'any spike'.
+
+ADAPTIVE AGENT (history-based reasoning)
+-------------------------------------------------------
+Alerts adjusted from base severity: 56/217 (25.8%)
+Severity bands (derived from cost-optimal threshold): 0.0185 / 0.406 / 0.999
+Full precision breakdown of the adaptive layer: run python3 agent/adaptive_triage_agent.py
+(known limitation: category-level cold-start fallback covers only a small
+fraction of cold-start alerts on this synthetic benchmark - see README.md)

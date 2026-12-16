@@ -1,0 +1,72 @@
+[
+  {
+    "model": "Simple heuristic rule (no ML)",
+    "threshold": "n/a (binary rule)",
+    "precision": 0.3117,
+    "recall": 0.9231,
+    "f1": 0.466,
+    "roc_auc": NaN,
+    "pr_auc": NaN,
+    "tp": 72,
+    "fp": 159,
+    "fn": 6,
+    "tn": 30453,
+    "total_cost_inr": 18465
+  },
+  {
+    "model": "IsolationForest (unsupervised)",
+    "threshold": 0.427627,
+    "precision": 0.0278,
+    "recall": 0.7308,
+    "f1": 0.0536,
+    "roc_auc": 0.9464,
+    "pr_auc": 0.0342,
+    "tp": 57,
+    "fp": 1992,
+    "fn": 21,
+    "tn": 28620,
+    "total_cost_inr": 83235
+  },
+  {
+    "model": "LogisticRegression (supervised)",
+    "threshold": 0.834356,
+    "precision": 0.2954,
+    "recall": 0.8974,
+    "f1": 0.4444,
+    "roc_auc": 0.9828,
+    "pr_auc": 0.5837,
+    "tp": 70,
+    "fp": 167,
+    "fn": 8,
+    "tn": 30445,
+    "total_cost_inr": 23555
+  },
+  {
+    "model": "LightGBM (supervised)",
+    "threshold": 2e-05,
+    "precision": 0.2048,
+    "recall": 0.8718,
+    "f1": 0.3317,
+    "roc_auc": 0.9782,
+    "pr_auc": 0.7664,
+    "tp": 68,
+    "fp": 264,
+    "fn": 10,
+    "tn": 30348,
+    "total_cost_inr": 29980
+  },
+  {
+    "model": "XGBoost (main pipeline)",
+    "threshold": 0.018473,
+    "precision": 0.341,
+    "recall": 0.9487,
+    "f1": 0.5017,
+    "roc_auc": 0.9979,
+    "pr_auc": 0.823,
+    "tp": 74,
+    "fp": 143,
+    "fn": 4,
+    "tn": 30469,
+    "total_cost_inr": 13255
+  }
+]

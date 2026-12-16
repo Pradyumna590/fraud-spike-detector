@@ -1,0 +1,101 @@
+[
+  {
+    "review_cost_inr": 15,
+    "cheapest_method": "xgboost",
+    "cheapest_cost_inr": 13255,
+    "costs_by_method": {
+      "3x_rule": 18465,
+      "logistic_regression": 23555,
+      "lightgbm": 29980,
+      "xgboost": 13255
+    }
+  },
+  {
+    "review_cost_inr": 30,
+    "cheapest_method": "xgboost",
+    "cheapest_cost_inr": 16510,
+    "costs_by_method": {
+      "3x_rule": 21930,
+      "logistic_regression": 27110,
+      "lightgbm": 34250,
+      "xgboost": 16510
+    }
+  },
+  {
+    "review_cost_inr": 50,
+    "cheapest_method": "xgboost",
+    "cheapest_cost_inr": 20850,
+    "costs_by_method": {
+      "3x_rule": 26550,
+      "logistic_regression": 31850,
+      "lightgbm": 43650,
+      "xgboost": 20850
+    }
+  },
+  {
+    "review_cost_inr": 75,
+    "cheapest_method": "3x_rule",
+    "cheapest_cost_inr": 32325,
+    "costs_by_method": {
+      "3x_rule": 32325,
+      "logistic_regression": 37775,
+      "lightgbm": 46725,
+      "xgboost": 35275
+    }
+  },
+  {
+    "review_cost_inr": 100,
+    "cheapest_method": "3x_rule",
+    "cheapest_cost_inr": 38100,
+    "costs_by_method": {
+      "3x_rule": 38100,
+      "logistic_regression": 43700,
+      "lightgbm": 49800,
+      "xgboost": 38700
+    }
+  },
+  {
+    "review_cost_inr": 150,
+    "cheapest_method": "xgboost",
+    "cheapest_cost_inr": 45550,
+    "costs_by_method": {
+      "3x_rule": 49650,
+      "logistic_regression": 57550,
+      "lightgbm": 55950,
+      "xgboost": 45550
+    }
+  },
+  {
+    "review_cost_inr": 200,
+    "cheapest_method": "xgboost",
+    "cheapest_cost_inr": 52400,
+    "costs_by_method": {
+      "3x_rule": 61200,
+      "logistic_regression": 73700,
+      "lightgbm": 65300,
+      "xgboost": 52400
+    }
+  },
+  {
+    "review_cost_inr": 250,
+    "cheapest_method": "xgboost",
+    "cheapest_cost_inr": 62750,
+    "costs_by_method": {
+      "3x_rule": 72750,
+      "logistic_regression": 81500,
+      "lightgbm": 69750,
+      "xgboost": 62750
+    }
+  },
+  {
+    "review_cost_inr": 300,
+    "cheapest_method": "xgboost",
+    "cheapest_cost_inr": 67300,
+    "costs_by_method": {
+      "3x_rule": 84300,
+      "logistic_regression": 89300,
+      "lightgbm": 74200,
+      "xgboost": 67300
+    }
+  }
+]

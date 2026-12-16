@@ -1,0 +1,32 @@
+# Python & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Environment secrets
+.env
+.env.local
+.env.*
+!.env.example
+
+# External datasets (PaySim CSV is ~470 MB from Kaggle)
+data/external/*.csv
+data/paysim_raw.csv
+
+# Regenerated large raw CSVs (keep lightweight JSON/CSV/PNG artifacts & sample data)
+outputs/transactions.csv
+outputs/features.csv

@@ -1,0 +1,50 @@
+{
+  "utilities": {
+    "n_flags": 25,
+    "n_confirmed_fraud": 8,
+    "n_false_positive": 17,
+    "fp_rate": 0.68
+  },
+  "travel": {
+    "n_flags": 26,
+    "n_confirmed_fraud": 10,
+    "n_false_positive": 16,
+    "fp_rate": 0.615
+  },
+  "pharmacy": {
+    "n_flags": 18,
+    "n_confirmed_fraud": 5,
+    "n_false_positive": 13,
+    "fp_rate": 0.722
+  },
+  "grocery": {
+    "n_flags": 29,
+    "n_confirmed_fraud": 8,
+    "n_false_positive": 21,
+    "fp_rate": 0.724
+  },
+  "electronics": {
+    "n_flags": 39,
+    "n_confirmed_fraud": 12,
+    "n_false_positive": 27,
+    "fp_rate": 0.692
+  },
+  "subscription": {
+    "n_flags": 30,
+    "n_confirmed_fraud": 12,
+    "n_false_positive": 18,
+    "fp_rate": 0.6
+  },
+  "food_delivery": {
+    "n_flags": 27,
+    "n_confirmed_fraud": 7,
+    "n_false_positive": 20,
+    "fp_rate": 0.741
+  },
+  "fashion": {
+    "n_flags": 23,
+    "n_confirmed_fraud": 12,
+    "n_false_positive": 11,
+    "fp_rate": 0.478
+  }
+}

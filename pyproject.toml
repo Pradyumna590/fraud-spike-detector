@@ -1,0 +1,18 @@
+[project]
+name = "fraud-spike-detector"
+version = "1.0.0"
+description = "XGBoost merchant fraud-spike detector with leakage-safe rolling baselines, cost-optimal thresholding, SHAP explanations, and an adaptive LangGraph triage agent."
+readme = "README.md"
+requires-python = ">=3.10,<3.13"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-v"
+
+[tool.ruff]
+line-length = 110
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W"]
+ignore = ["E501"]

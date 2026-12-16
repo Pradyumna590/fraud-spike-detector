@@ -1,0 +1,81 @@
+{
+  "definition_of_correct": {
+    "downgrade": "Correct if true_label == 0 (false positive moved to lower-friction tier); harmful if true_label == 1 (true fraud wrongly downgraded).",
+    "escalation": "Correct if true_label == 1 (true fraud promoted to faster/stricter tier); harmful if true_label == 0 (false positive wrongly escalated)."
+  },
+  "n_flagged_test_alerts": 217,
+  "n_true_fraud_in_flagged": 74,
+  "n_false_positives_in_flagged": 143,
+  "severity_changes": {
+    "unchanged": 161,
+    "total_changes": 56,
+    "correct_changes": 32,
+    "harmful_changes": 24,
+    "change_accuracy": 0.5714,
+    "correct_downgrades": 20,
+    "harmful_downgrades_fraud_wrongly_downgraded": 10,
+    "correct_escalations": 12,
+    "harmful_escalations": 14
+  },
+  "model_only": {
+    "severity_distribution": {
+      "medium": 96,
+      "high": 105,
+      "critical": 16
+    },
+    "high_plus_critical_count": 121,
+    "high_plus_critical_precision": 0.562,
+    "critical_count": 16,
+    "critical_precision": 1.0,
+    "binary_detection_cost_inr": 13255,
+    "tiered_routing_cost_inr": 21315
+  },
+  "adaptive_agent": {
+    "severity_distribution": {
+      "medium": 115,
+      "high": 71,
+      "critical": 31
+    },
+    "high_plus_critical_count": 102,
+    "high_plus_critical_precision": 0.5882,
+    "critical_count": 31,
+    "critical_precision": 0.8387,
+    "binary_detection_cost_inr": 13255,
+    "tiered_routing_cost_inr": 24680
+  },
+  "differences_agent_minus_model_only": {
+    "n_bootstrap": 2000,
+    "high_plus_critical_precision_diff": 0.0263,
+    "high_plus_critical_precision_diff_ci95": [
+      -0.0323,
+      0.0893
+    ],
+    "critical_precision_diff": -0.1613,
+    "critical_precision_diff_ci95": [
+      -0.3056,
+      -0.0357
+    ],
+    "tiered_routing_cost_diff_inr": 3365,
+    "tiered_routing_cost_diff_ci95_inr": [
+      -751.5,
+      7726.1
+    ],
+    "net_correct_minus_harmful_rate": 0.0369,
+    "net_correct_minus_harmful_rate_ci95": [
+      -0.0278,
+      0.106
+    ]
+  },
+  "tiered_routing_cost_assumptions_inr": {
+    "tp": {
+      "critical": 15,
+      "high": 250,
+      "medium": 900
+    },
+    "fp": {
+      "critical": 150,
+      "high": 25,
+      "medium": 15
+    }
+  }
+}

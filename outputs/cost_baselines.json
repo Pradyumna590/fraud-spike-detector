@@ -1,0 +1,62 @@
+{
+  "no_detection": {
+    "total_cost_inr": 195000,
+    "precision": 0.0,
+    "recall": 0.0,
+    "confusion_matrix": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 78,
+      "tn": 30612
+    }
+  },
+  "flag_everything": {
+    "total_cost_inr": 460350,
+    "precision": 0.002541544477028348,
+    "recall": 1.0,
+    "confusion_matrix": {
+      "tp": 78,
+      "fp": 30612,
+      "fn": 0,
+      "tn": 0
+    }
+  },
+  "heuristic_3x_rule": {
+    "total_cost_inr": 18465,
+    "precision": 0.3116883116883117,
+    "recall": 0.9230769230769231,
+    "confusion_matrix": {
+      "tp": 72,
+      "fp": 159,
+      "fn": 6,
+      "tn": 30453
+    }
+  },
+  "xgboost_threshold_0.5": {
+    "total_cost_inr": 31665,
+    "precision": 0.5945945945945946,
+    "recall": 0.8461538461538461,
+    "confusion_matrix": {
+      "tp": 66,
+      "fp": 45,
+      "fn": 12,
+      "tn": 30567
+    }
+  },
+  "xgboost_val_optimal": {
+    "threshold": 0.018473073840141296,
+    "total_cost_inr": 13255,
+    "precision": 0.34101382488479265,
+    "recall": 0.9487179487179487,
+    "confusion_matrix": {
+      "tp": 74,
+      "fp": 143,
+      "fn": 4,
+      "tn": 30469
+    },
+    "cost_reduction_vs_no_detection_pct": 93.2,
+    "cost_reduction_vs_flag_everything_pct": 97.12,
+    "cost_reduction_vs_heuristic_3x_pct": 28.22,
+    "cost_reduction_vs_threshold_0.5_pct": 58.14
+  }
+}

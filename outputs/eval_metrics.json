@@ -1,0 +1,16 @@
+{
+  "threshold_used": 0.018473073840141296,
+  "precision": 0.34101382488479265,
+  "recall": 0.9487179487179487,
+  "f1": 0.5016949152542373,
+  "roc_auc": 0.9978615726361708,
+  "pr_auc": 0.8230427061544425,
+  "confusion_matrix": {
+    "tp": 74,
+    "fp": 143,
+    "fn": 4,
+    "tn": 30469
+  },
+  "total_expected_cost_inr": 13255,
+  "naive_no_model_cost_inr": 195000
+}

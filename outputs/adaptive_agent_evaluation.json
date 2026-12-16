@@ -1,0 +1,11 @@
+{
+  "n_total_alerts": 212,
+  "n_adjusted": 51,
+  "n_downgraded_merchant_history": 19,
+  "n_escalated": 28,
+  "n_downgraded_category_fallback": 4,
+  "n_cold_start_alerts": 142,
+  "cold_start_coverage_pct": 0.0282,
+  "downgrade_precision_merchant_history": 0.6842,
+  "escalation_precision": 0.5357
+}

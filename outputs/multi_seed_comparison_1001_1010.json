@@ -1,0 +1,246 @@
+{
+  "n_seeds": 10,
+  "seeds": [
+    1001,
+    1002,
+    1003,
+    1004,
+    1005,
+    1006,
+    1007,
+    1008,
+    1009,
+    1010
+  ],
+  "per_method_mean_std": {
+    "3x_rule": {
+      "total_cost_inr": {
+        "mean": 10455.0,
+        "std": 8042.913
+      },
+      "precision": {
+        "mean": 0.3129,
+        "std": 0.0461
+      },
+      "recall": {
+        "mean": 0.936,
+        "std": 0.0592
+      },
+      "pr_auc": {
+        "mean": null,
+        "std": null
+      }
+    },
+    "logistic_regression": {
+      "total_cost_inr": {
+        "mean": 7181.0,
+        "std": 3696.9137
+      },
+      "precision": {
+        "mean": 0.2994,
+        "std": 0.1082
+      },
+      "recall": {
+        "mean": 0.9666,
+        "std": 0.0227
+      },
+      "pr_auc": {
+        "mean": 0.6476,
+        "std": 0.0969
+      }
+    },
+    "lightgbm": {
+      "total_cost_inr": {
+        "mean": 27154.5,
+        "std": 11451.6048
+      },
+      "precision": {
+        "mean": 0.6687,
+        "std": 0.1223
+      },
+      "recall": {
+        "mean": 0.7882,
+        "std": 0.0823
+      },
+      "pr_auc": {
+        "mean": 0.8144,
+        "std": 0.0731
+      }
+    },
+    "xgboost": {
+      "total_cost_inr": {
+        "mean": 11721.0,
+        "std": 6310.4758
+      },
+      "precision": {
+        "mean": 0.568,
+        "std": 0.0757
+      },
+      "recall": {
+        "mean": 0.9162,
+        "std": 0.047
+      },
+      "pr_auc": {
+        "mean": 0.8568,
+        "std": 0.0511
+      }
+    }
+  },
+  "paired_95ci_vs_xgboost": {
+    "3x_rule_minus_xgboost": {
+      "total_cost_inr": {
+        "mean_diff": -1266.0,
+        "ci95": [
+          -6537.0375,
+          4802.425
+        ]
+      },
+      "precision": {
+        "mean_diff": -0.2551,
+        "ci95": [
+          -0.3264,
+          -0.1942
+        ]
+      },
+      "recall": {
+        "mean_diff": 0.0198,
+        "ci95": [
+          -0.0318,
+          0.0641
+        ]
+      },
+      "pr_auc": null
+    },
+    "logistic_regression_minus_xgboost": {
+      "total_cost_inr": {
+        "mean_diff": -4540.0,
+        "ci95": [
+          -8286.0,
+          -562.5
+        ]
+      },
+      "precision": {
+        "mean_diff": -0.2686,
+        "ci95": [
+          -0.3181,
+          -0.2208
+        ]
+      },
+      "recall": {
+        "mean_diff": 0.0504,
+        "ci95": [
+          0.0195,
+          0.0794
+        ]
+      },
+      "pr_auc": {
+        "mean_diff": -0.2092,
+        "ci95": [
+          -0.2478,
+          -0.1706
+        ]
+      }
+    },
+    "lightgbm_minus_xgboost": {
+      "total_cost_inr": {
+        "mean_diff": 15433.5,
+        "ci95": [
+          10019.0,
+          21592.375
+        ]
+      },
+      "precision": {
+        "mean_diff": 0.1007,
+        "ci95": [
+          0.0526,
+          0.1556
+        ]
+      },
+      "recall": {
+        "mean_diff": -0.1281,
+        "ci95": [
+          -0.1781,
+          -0.0839
+        ]
+      },
+      "pr_auc": {
+        "mean_diff": -0.0424,
+        "ci95": [
+          -0.0726,
+          -0.0185
+        ]
+      }
+    }
+  },
+  "paired_95ci_vs_3x_rule": {
+    "logistic_regression_minus_3x_rule": {
+      "total_cost_inr": {
+        "mean_diff": -3274.0,
+        "ci95": [
+          -8296.0625,
+          1699.1125
+        ]
+      },
+      "precision": {
+        "mean_diff": -0.0135,
+        "ci95": [
+          -0.1002,
+          0.0677
+        ]
+      },
+      "recall": {
+        "mean_diff": 0.0306,
+        "ci95": [
+          -0.006,
+          0.0679
+        ]
+      }
+    },
+    "lightgbm_minus_3x_rule": {
+      "total_cost_inr": {
+        "mean_diff": 16699.5,
+        "ci95": [
+          10551.3875,
+          23588.6125
+        ]
+      },
+      "precision": {
+        "mean_diff": 0.3558,
+        "ci95": [
+          0.2725,
+          0.4392
+        ]
+      },
+      "recall": {
+        "mean_diff": -0.1478,
+        "ci95": [
+          -0.2028,
+          -0.0988
+        ]
+      }
+    },
+    "xgboost_minus_3x_rule": {
+      "total_cost_inr": {
+        "mean_diff": 1266.0,
+        "ci95": [
+          -4802.425,
+          6537.0375
+        ]
+      },
+      "precision": {
+        "mean_diff": 0.2551,
+        "ci95": [
+          0.1942,
+          0.3264
+        ]
+      },
+      "recall": {
+        "mean_diff": -0.0198,
+        "ci95": [
+          -0.0641,
+          0.0318
+        ]
+      }
+    }
+  }
+}

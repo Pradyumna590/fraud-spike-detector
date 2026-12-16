@@ -1,0 +1,151 @@
+merchant_id,category,base_daily_count,base_amount_mean,base_amount_std,home_geo
+M0000,grocery,20,461.31,105.3,"[np.str_('Chennai'), np.str_('Jaipur'), np.str_('Ahmedabad')]"
+M0001,utilities,26,1134.47,542.31,"[np.str_('Jaipur'), np.str_('Pune'), np.str_('Hyderabad')]"
+M0002,travel,35,1604.54,624.97,[np.str_('Delhi')]
+M0003,utilities,31,399.96,173.39,"[np.str_('Chennai'), np.str_('Delhi'), np.str_('Hyderabad')]"
+M0004,food_delivery,106,939.35,279.69,[np.str_('Lucknow')]
+M0005,fashion,99,1313.34,450.1,[np.str_('Bangalore')]
+M0006,food_delivery,93,1042.05,459.99,"[np.str_('Hyderabad'), np.str_('Jaipur'), np.str_('Kolkata')]"
+M0007,subscription,61,1011.39,441.04,"[np.str_('Ahmedabad'), np.str_('Chennai'), np.str_('Pune')]"
+M0008,food_delivery,20,786.66,315.07,"[np.str_('Pune'), np.str_('Chennai')]"
+M0009,food_delivery,31,765.3,281.45,"[np.str_('Mumbai'), np.str_('Bangalore'), np.str_('Pune')]"
+M0010,pharmacy,17,291.85,63.47,[np.str_('Jaipur')]
+M0011,fashion,57,715.14,311.21,"[np.str_('Pune'), np.str_('Chennai'), np.str_('Hyderabad')]"
+M0012,fashion,24,232.01,78.55,[np.str_('Ahmedabad')]
+M0013,electronics,47,989.68,330.4,[np.str_('Hyderabad')]
+M0014,electronics,13,205.84,48.46,[np.str_('Hyderabad')]
+M0015,pharmacy,37,929.66,456.23,[np.str_('Ahmedabad')]
+M0016,fashion,15,181.27,85.34,"[np.str_('Ahmedabad'), np.str_('Chennai'), np.str_('Delhi')]"
+M0017,fashion,38,274.44,117.34,"[np.str_('Lucknow'), np.str_('Kolkata')]"
+M0018,fashion,153,1651.25,536.23,"[np.str_('Mumbai'), np.str_('Ahmedabad')]"
+M0019,travel,96,2937.42,1105.33,"[np.str_('Delhi'), np.str_('Bangalore'), np.str_('Lucknow')]"
+M0020,travel,64,374.92,129.23,"[np.str_('Ahmedabad'), np.str_('Chennai')]"
+M0021,grocery,504,5825.37,2164.23,"[np.str_('Jaipur'), np.str_('Chennai')]"
+M0022,pharmacy,21,511.73,229.2,[np.str_('Mumbai')]
+M0023,pharmacy,21,112.81,45.31,[np.str_('Bangalore')]
+M0024,electronics,205,5857.3,2781.07,"[np.str_('Bangalore'), np.str_('Jaipur')]"
+M0025,grocery,37,245.45,108.61,"[np.str_('Lucknow'), np.str_('Bangalore'), np.str_('Delhi')]"
+M0026,food_delivery,29,943.18,201.34,"[np.str_('Bangalore'), np.str_('Chennai')]"
+M0027,pharmacy,74,1009.18,472.33,[np.str_('Pune')]
+M0028,travel,41,1513.74,345.65,[np.str_('Ahmedabad')]
+M0029,subscription,25,298.05,70.59,[np.str_('Jaipur')]
+M0030,pharmacy,43,253.0,74.15,[np.str_('Lucknow')]
+M0031,utilities,27,515.02,105.16,[np.str_('Bangalore')]
+M0032,fashion,16,1393.39,568.89,[np.str_('Ahmedabad')]
+M0033,food_delivery,15,529.17,223.15,"[np.str_('Delhi'), np.str_('Lucknow'), np.str_('Hyderabad')]"
+M0034,grocery,40,755.95,367.91,"[np.str_('Chennai'), np.str_('Bangalore')]"
+M0035,pharmacy,35,711.76,164.96,"[np.str_('Chennai'), np.str_('Kolkata'), np.str_('Delhi')]"
+M0036,electronics,16,99.58,43.36,"[np.str_('Ahmedabad'), np.str_('Mumbai')]"
+M0037,grocery,15,50.0,17.96,"[np.str_('Chennai'), np.str_('Jaipur'), np.str_('Lucknow')]"
+M0038,fashion,17,50.0,16.81,"[np.str_('Bangalore'), np.str_('Chennai')]"
+M0039,electronics,25,731.16,160.83,"[np.str_('Hyderabad'), np.str_('Pune')]"
+M0040,electronics,14,457.05,114.11,"[np.str_('Bangalore'), np.str_('Pune'), np.str_('Delhi')]"
+M0041,grocery,29,720.6,155.66,"[np.str_('Pune'), np.str_('Lucknow')]"
+M0042,utilities,55,1097.99,499.96,"[np.str_('Mumbai'), np.str_('Chennai')]"
+M0043,electronics,898,17991.32,5845.0,[np.str_('Mumbai')]
+M0044,grocery,29,1614.67,348.1,"[np.str_('Hyderabad'), np.str_('Lucknow')]"
+M0045,grocery,107,819.87,361.24,"[np.str_('Ahmedabad'), np.str_('Kolkata')]"
+M0046,food_delivery,32,784.45,358.71,"[np.str_('Kolkata'), np.str_('Ahmedabad'), np.str_('Chennai')]"
+M0047,subscription,44,127.02,41.29,"[np.str_('Hyderabad'), np.str_('Bangalore')]"
+M0048,food_delivery,29,281.87,81.48,"[np.str_('Ahmedabad'), np.str_('Lucknow')]"
+M0049,pharmacy,274,4638.6,2108.56,"[np.str_('Pune'), np.str_('Bangalore')]"
+M0050,food_delivery,31,1269.64,331.02,"[np.str_('Pune'), np.str_('Kolkata')]"
+M0051,utilities,61,1172.32,489.69,"[np.str_('Mumbai'), np.str_('Pune')]"
+M0052,subscription,11,489.13,212.67,[np.str_('Lucknow')]
+M0053,utilities,16,125.85,28.76,"[np.str_('Delhi'), np.str_('Pune')]"
+M0054,electronics,9,1594.25,684.21,"[np.str_('Jaipur'), np.str_('Ahmedabad')]"
+M0055,travel,5,161.83,38.05,"[np.str_('Chennai'), np.str_('Mumbai'), np.str_('Kolkata')]"
+M0056,pharmacy,116,1857.79,796.55,"[np.str_('Pune'), np.str_('Ahmedabad'), np.str_('Bangalore')]"
+M0057,fashion,39,1046.02,346.62,"[np.str_('Ahmedabad'), np.str_('Delhi'), np.str_('Hyderabad')]"
+M0058,pharmacy,63,965.25,478.75,"[np.str_('Kolkata'), np.str_('Mumbai'), np.str_('Jaipur')]"
+M0059,grocery,299,50.0,18.82,[np.str_('Kolkata')]
+M0060,food_delivery,51,972.8,328.38,[np.str_('Hyderabad')]
+M0061,travel,71,1352.46,315.36,"[np.str_('Jaipur'), np.str_('Mumbai')]"
+M0062,subscription,76,1293.23,293.73,[np.str_('Kolkata')]
+M0063,pharmacy,47,1173.3,508.07,"[np.str_('Lucknow'), np.str_('Mumbai'), np.str_('Delhi')]"
+M0064,pharmacy,47,50.0,22.02,[np.str_('Lucknow')]
+M0065,electronics,5,134.64,64.4,[np.str_('Ahmedabad')]
+M0066,utilities,128,4431.14,1723.73,"[np.str_('Chennai'), np.str_('Ahmedabad'), np.str_('Mumbai')]"
+M0067,subscription,15,504.24,249.12,"[np.str_('Mumbai'), np.str_('Jaipur'), np.str_('Chennai')]"
+M0068,grocery,11,1040.97,236.84,[np.str_('Ahmedabad')]
+M0069,electronics,11,370.82,144.96,"[np.str_('Delhi'), np.str_('Jaipur'), np.str_('Chennai')]"
+M0070,food_delivery,14,176.66,85.18,[np.str_('Delhi')]
+M0071,electronics,40,1404.47,331.12,"[np.str_('Jaipur'), np.str_('Bangalore'), np.str_('Delhi')]"
+M0072,food_delivery,53,1249.08,403.0,"[np.str_('Ahmedabad'), np.str_('Bangalore')]"
+M0073,food_delivery,12,249.75,85.47,[np.str_('Bangalore')]
+M0074,grocery,46,938.41,371.36,"[np.str_('Hyderabad'), np.str_('Pune')]"
+M0075,utilities,59,2090.68,644.34,"[np.str_('Chennai'), np.str_('Lucknow'), np.str_('Ahmedabad')]"
+M0076,electronics,35,463.88,136.54,"[np.str_('Hyderabad'), np.str_('Chennai'), np.str_('Ahmedabad')]"
+M0077,grocery,102,1723.16,489.69,"[np.str_('Chennai'), np.str_('Hyderabad')]"
+M0078,subscription,6,50.0,22.85,[np.str_('Chennai')]
+M0079,fashion,65,445.4,137.84,"[np.str_('Jaipur'), np.str_('Mumbai')]"
+M0080,travel,28,106.13,33.58,"[np.str_('Hyderabad'), np.str_('Pune'), np.str_('Ahmedabad')]"
+M0081,electronics,68,715.45,322.59,"[np.str_('Pune'), np.str_('Jaipur'), np.str_('Ahmedabad')]"
+M0082,utilities,51,524.43,117.48,"[np.str_('Mumbai'), np.str_('Kolkata'), np.str_('Jaipur')]"
+M0083,travel,18,448.12,95.63,"[np.str_('Delhi'), np.str_('Bangalore')]"
+M0084,electronics,11,1363.69,372.42,"[np.str_('Ahmedabad'), np.str_('Jaipur')]"
+M0085,subscription,30,626.64,136.25,"[np.str_('Kolkata'), np.str_('Bangalore'), np.str_('Pune')]"
+M0086,pharmacy,73,2663.43,936.03,"[np.str_('Lucknow'), np.str_('Hyderabad'), np.str_('Jaipur')]"
+M0087,utilities,8,251.79,119.65,"[np.str_('Hyderabad'), np.str_('Pune')]"
+M0088,grocery,73,1048.25,350.6,"[np.str_('Lucknow'), np.str_('Hyderabad')]"
+M0089,food_delivery,41,414.0,161.51,"[np.str_('Jaipur'), np.str_('Ahmedabad'), np.str_('Kolkata')]"
+M0090,pharmacy,5,468.04,203.41,"[np.str_('Mumbai'), np.str_('Ahmedabad'), np.str_('Hyderabad')]"
+M0091,subscription,9,310.12,152.25,[np.str_('Lucknow')]
+M0092,electronics,78,1481.25,641.68,[np.str_('Lucknow')]
+M0093,travel,90,187.04,60.5,[np.str_('Ahmedabad')]
+M0094,subscription,17,577.81,258.15,[np.str_('Bangalore')]
+M0095,grocery,10,84.73,34.11,"[np.str_('Ahmedabad'), np.str_('Jaipur'), np.str_('Pune')]"
+M0096,subscription,82,1053.99,407.44,"[np.str_('Chennai'), np.str_('Ahmedabad'), np.str_('Delhi')]"
+M0097,food_delivery,26,335.85,157.41,"[np.str_('Bangalore'), np.str_('Kolkata')]"
+M0098,travel,333,2718.98,1025.32,"[np.str_('Delhi'), np.str_('Jaipur'), np.str_('Hyderabad')]"
+M0099,pharmacy,17,370.73,153.96,"[np.str_('Ahmedabad'), np.str_('Pune')]"
+M0100,subscription,27,772.19,385.54,[np.str_('Jaipur')]
+M0101,subscription,8,135.61,47.34,"[np.str_('Lucknow'), np.str_('Delhi')]"
+M0102,grocery,75,767.44,299.58,[np.str_('Jaipur')]
+M0103,fashion,10,592.52,214.64,"[np.str_('Jaipur'), np.str_('Bangalore'), np.str_('Hyderabad')]"
+M0104,food_delivery,49,50.0,18.86,[np.str_('Kolkata')]
+M0105,subscription,10,596.63,147.15,"[np.str_('Mumbai'), np.str_('Ahmedabad')]"
+M0106,grocery,53,1597.17,547.63,"[np.str_('Jaipur'), np.str_('Lucknow')]"
+M0107,subscription,22,754.4,173.94,"[np.str_('Pune'), np.str_('Hyderabad')]"
+M0108,utilities,43,50.0,11.55,"[np.str_('Mumbai'), np.str_('Bangalore')]"
+M0109,electronics,11,302.28,88.8,[np.str_('Mumbai')]
+M0110,utilities,52,389.15,102.0,[np.str_('Lucknow')]
+M0111,fashion,40,650.92,152.07,"[np.str_('Delhi'), np.str_('Ahmedabad')]"
+M0112,grocery,5,359.65,156.15,"[np.str_('Chennai'), np.str_('Jaipur')]"
+M0113,fashion,15,555.7,225.05,"[np.str_('Ahmedabad'), np.str_('Bangalore')]"
+M0114,electronics,8,350.9,86.02,"[np.str_('Mumbai'), np.str_('Hyderabad'), np.str_('Chennai')]"
+M0115,pharmacy,59,1294.51,301.87,"[np.str_('Bangalore'), np.str_('Jaipur'), np.str_('Chennai')]"
+M0116,electronics,7,219.84,84.8,"[np.str_('Chennai'), np.str_('Delhi')]"
+M0117,utilities,17,304.51,102.42,"[np.str_('Jaipur'), np.str_('Lucknow'), np.str_('Chennai')]"
+M0118,subscription,107,2109.11,558.72,"[np.str_('Kolkata'), np.str_('Hyderabad'), np.str_('Chennai')]"
+M0119,grocery,18,1132.61,282.75,"[np.str_('Kolkata'), np.str_('Jaipur')]"
+M0120,fashion,148,4554.68,1083.14,"[np.str_('Delhi'), np.str_('Kolkata'), np.str_('Lucknow')]"
+M0121,electronics,21,823.06,168.71,"[np.str_('Jaipur'), np.str_('Pune')]"
+M0122,travel,50,899.23,347.59,[np.str_('Delhi')]
+M0123,fashion,10,513.24,204.83,"[np.str_('Mumbai'), np.str_('Delhi'), np.str_('Kolkata')]"
+M0124,electronics,102,1163.02,425.74,[np.str_('Pune')]
+M0125,travel,83,1744.48,745.81,"[np.str_('Ahmedabad'), np.str_('Delhi'), np.str_('Chennai')]"
+M0126,pharmacy,26,355.73,81.19,[np.str_('Ahmedabad')]
+M0127,pharmacy,30,633.25,309.32,[np.str_('Delhi')]
+M0128,subscription,5,50.0,23.18,[np.str_('Kolkata')]
+M0129,travel,52,50.0,21.74,"[np.str_('Chennai'), np.str_('Hyderabad'), np.str_('Delhi')]"
+M0130,subscription,15,613.01,259.35,"[np.str_('Hyderabad'), np.str_('Mumbai'), np.str_('Bangalore')]"
+M0131,travel,187,4131.54,1221.86,"[np.str_('Pune'), np.str_('Lucknow')]"
+M0132,travel,82,1444.96,374.28,"[np.str_('Lucknow'), np.str_('Hyderabad')]"
+M0133,travel,45,982.27,296.49,[np.str_('Lucknow')]
+M0134,subscription,10,227.62,64.52,[np.str_('Chennai')]
+M0135,electronics,10,169.14,46.99,[np.str_('Mumbai')]
+M0136,grocery,78,82.95,19.34,"[np.str_('Lucknow'), np.str_('Bangalore')]"
+M0137,fashion,36,811.1,401.8,"[np.str_('Jaipur'), np.str_('Hyderabad')]"
+M0138,food_delivery,76,813.8,186.44,[np.str_('Jaipur')]
+M0139,utilities,14,300.81,83.02,"[np.str_('Delhi'), np.str_('Lucknow')]"
+M0140,fashion,21,85.48,27.48,"[np.str_('Ahmedabad'), np.str_('Mumbai')]"
+M0141,utilities,128,6782.96,3180.1,"[np.str_('Bangalore'), np.str_('Hyderabad'), np.str_('Mumbai')]"
+M0142,food_delivery,69,787.85,325.44,[np.str_('Delhi')]
+M0143,utilities,174,4900.52,1339.99,[np.str_('Delhi')]
+M0144,grocery,34,816.63,283.52,"[np.str_('Hyderabad'), np.str_('Lucknow'), np.str_('Chennai')]"
+M0145,travel,42,1048.39,361.28,"[np.str_('Ahmedabad'), np.str_('Lucknow'), np.str_('Delhi')]"
+M0146,pharmacy,49,1059.21,503.18,[np.str_('Mumbai')]
+M0147,fashion,90,1424.29,512.12,"[np.str_('Delhi'), np.str_('Jaipur')]"
+M0148,electronics,5,50.0,23.81,"[np.str_('Lucknow'), np.str_('Hyderabad'), np.str_('Pune')]"
+M0149,fashion,47,516.99,226.49,"[np.str_('Lucknow'), np.str_('Delhi'), np.str_('Jaipur')]"

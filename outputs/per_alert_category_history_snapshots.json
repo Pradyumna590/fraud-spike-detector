@@ -1,0 +1,2334 @@
+[
+  {
+    "merchant_id": "M0045",
+    "category": "grocery",
+    "hour_bucket": "2026-02-15 01:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 0,
+      "n_confirmed_fraud": 0,
+      "n_false_positive": 0,
+      "fp_rate": null
+    }
+  },
+  {
+    "merchant_id": "M0077",
+    "category": "grocery",
+    "hour_bucket": "2026-02-15 07:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 1,
+      "n_confirmed_fraud": 0,
+      "n_false_positive": 1,
+      "fp_rate": 1.0
+    }
+  },
+  {
+    "merchant_id": "M0068",
+    "category": "grocery",
+    "hour_bucket": "2026-02-15 10:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 2,
+      "n_confirmed_fraud": 0,
+      "n_false_positive": 2,
+      "fp_rate": 1.0
+    }
+  },
+  {
+    "merchant_id": "M0008",
+    "category": "food_delivery",
+    "hour_bucket": "2026-02-15 12:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 0,
+      "n_confirmed_fraud": 0,
+      "n_false_positive": 0,
+      "fp_rate": null
+    }
+  },
+  {
+    "merchant_id": "M0054",
+    "category": "electronics",
+    "hour_bucket": "2026-02-15 14:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 0,
+      "n_confirmed_fraud": 0,
+      "n_false_positive": 0,
+      "fp_rate": null
+    }
+  },
+  {
+    "merchant_id": "M0004",
+    "category": "food_delivery",
+    "hour_bucket": "2026-02-15 16:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 1,
+      "n_confirmed_fraud": 0,
+      "n_false_positive": 1,
+      "fp_rate": 1.0
+    }
+  },
+  {
+    "merchant_id": "M0031",
+    "category": "utilities",
+    "hour_bucket": "2026-02-16 03:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 0,
+      "n_confirmed_fraud": 0,
+      "n_false_positive": 0,
+      "fp_rate": null
+    }
+  },
+  {
+    "merchant_id": "M0031",
+    "category": "utilities",
+    "hour_bucket": "2026-02-16 04:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 1,
+      "n_confirmed_fraud": 0,
+      "n_false_positive": 1,
+      "fp_rate": 1.0
+    }
+  },
+  {
+    "merchant_id": "M0031",
+    "category": "utilities",
+    "hour_bucket": "2026-02-16 05:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 2,
+      "n_confirmed_fraud": 0,
+      "n_false_positive": 2,
+      "fp_rate": 1.0
+    }
+  },
+  {
+    "merchant_id": "M0111",
+    "category": "fashion",
+    "hour_bucket": "2026-02-16 10:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 0,
+      "n_confirmed_fraud": 0,
+      "n_false_positive": 0,
+      "fp_rate": null
+    }
+  },
+  {
+    "merchant_id": "M0057",
+    "category": "fashion",
+    "hour_bucket": "2026-02-16 11:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 1,
+      "n_confirmed_fraud": 0,
+      "n_false_positive": 1,
+      "fp_rate": 1.0
+    }
+  },
+  {
+    "merchant_id": "M0111",
+    "category": "fashion",
+    "hour_bucket": "2026-02-16 11:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 2,
+      "n_confirmed_fraud": 0,
+      "n_false_positive": 2,
+      "fp_rate": 1.0
+    }
+  },
+  {
+    "merchant_id": "M0144",
+    "category": "grocery",
+    "hour_bucket": "2026-02-16 12:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 3,
+      "n_confirmed_fraud": 0,
+      "n_false_positive": 3,
+      "fp_rate": 1.0
+    }
+  },
+  {
+    "merchant_id": "M0057",
+    "category": "fashion",
+    "hour_bucket": "2026-02-16 12:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 3,
+      "n_confirmed_fraud": 0,
+      "n_false_positive": 3,
+      "fp_rate": 1.0
+    }
+  },
+  {
+    "merchant_id": "M0057",
+    "category": "fashion",
+    "hour_bucket": "2026-02-16 13:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 4,
+      "n_confirmed_fraud": 0,
+      "n_false_positive": 4,
+      "fp_rate": 1.0
+    }
+  },
+  {
+    "merchant_id": "M0144",
+    "category": "grocery",
+    "hour_bucket": "2026-02-16 13:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 4,
+      "n_confirmed_fraud": 1,
+      "n_false_positive": 3,
+      "fp_rate": 0.75
+    }
+  },
+  {
+    "merchant_id": "M0144",
+    "category": "grocery",
+    "hour_bucket": "2026-02-16 14:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 5,
+      "n_confirmed_fraud": 2,
+      "n_false_positive": 3,
+      "fp_rate": 0.6
+    }
+  },
+  {
+    "merchant_id": "M0141",
+    "category": "utilities",
+    "hour_bucket": "2026-02-16 19:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 3,
+      "n_confirmed_fraud": 0,
+      "n_false_positive": 3,
+      "fp_rate": 1.0
+    }
+  },
+  {
+    "merchant_id": "M0126",
+    "category": "pharmacy",
+    "hour_bucket": "2026-02-16 19:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 0,
+      "n_confirmed_fraud": 0,
+      "n_false_positive": 0,
+      "fp_rate": null
+    }
+  },
+  {
+    "merchant_id": "M0126",
+    "category": "pharmacy",
+    "hour_bucket": "2026-02-16 20:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 1,
+      "n_confirmed_fraud": 1,
+      "n_false_positive": 0,
+      "fp_rate": 0.0
+    }
+  },
+  {
+    "merchant_id": "M0126",
+    "category": "pharmacy",
+    "hour_bucket": "2026-02-16 21:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 2,
+      "n_confirmed_fraud": 2,
+      "n_false_positive": 0,
+      "fp_rate": 0.0
+    }
+  },
+  {
+    "merchant_id": "M0043",
+    "category": "electronics",
+    "hour_bucket": "2026-02-16 23:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 1,
+      "n_confirmed_fraud": 1,
+      "n_false_positive": 0,
+      "fp_rate": 0.0
+    }
+  },
+  {
+    "merchant_id": "M0085",
+    "category": "subscription",
+    "hour_bucket": "2026-02-16 23:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 0,
+      "n_confirmed_fraud": 0,
+      "n_false_positive": 0,
+      "fp_rate": null
+    }
+  },
+  {
+    "merchant_id": "M0049",
+    "category": "pharmacy",
+    "hour_bucket": "2026-02-17 00:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 3,
+      "n_confirmed_fraud": 3,
+      "n_false_positive": 0,
+      "fp_rate": 0.0
+    }
+  },
+  {
+    "merchant_id": "M0097",
+    "category": "food_delivery",
+    "hour_bucket": "2026-02-17 02:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 2,
+      "n_confirmed_fraud": 0,
+      "n_false_positive": 2,
+      "fp_rate": 1.0
+    }
+  },
+  {
+    "merchant_id": "M0097",
+    "category": "food_delivery",
+    "hour_bucket": "2026-02-17 03:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 3,
+      "n_confirmed_fraud": 0,
+      "n_false_positive": 3,
+      "fp_rate": 1.0
+    }
+  },
+  {
+    "merchant_id": "M0014",
+    "category": "electronics",
+    "hour_bucket": "2026-02-17 06:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 2,
+      "n_confirmed_fraud": 1,
+      "n_false_positive": 1,
+      "fp_rate": 0.5
+    }
+  },
+  {
+    "merchant_id": "M0014",
+    "category": "electronics",
+    "hour_bucket": "2026-02-17 07:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 3,
+      "n_confirmed_fraud": 1,
+      "n_false_positive": 2,
+      "fp_rate": 0.6666666666666666
+    }
+  },
+  {
+    "merchant_id": "M0012",
+    "category": "fashion",
+    "hour_bucket": "2026-02-17 11:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 5,
+      "n_confirmed_fraud": 0,
+      "n_false_positive": 5,
+      "fp_rate": 1.0
+    }
+  },
+  {
+    "merchant_id": "M0012",
+    "category": "fashion",
+    "hour_bucket": "2026-02-17 12:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 6,
+      "n_confirmed_fraud": 0,
+      "n_false_positive": 6,
+      "fp_rate": 1.0
+    }
+  },
+  {
+    "merchant_id": "M0012",
+    "category": "fashion",
+    "hour_bucket": "2026-02-17 13:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 7,
+      "n_confirmed_fraud": 0,
+      "n_false_positive": 7,
+      "fp_rate": 1.0
+    }
+  },
+  {
+    "merchant_id": "M0011",
+    "category": "fashion",
+    "hour_bucket": "2026-02-17 14:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 8,
+      "n_confirmed_fraud": 0,
+      "n_false_positive": 8,
+      "fp_rate": 1.0
+    }
+  },
+  {
+    "merchant_id": "M0069",
+    "category": "electronics",
+    "hour_bucket": "2026-02-17 15:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 4,
+      "n_confirmed_fraud": 1,
+      "n_false_positive": 3,
+      "fp_rate": 0.75
+    }
+  },
+  {
+    "merchant_id": "M0094",
+    "category": "subscription",
+    "hour_bucket": "2026-02-17 16:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 1,
+      "n_confirmed_fraud": 0,
+      "n_false_positive": 1,
+      "fp_rate": 1.0
+    }
+  },
+  {
+    "merchant_id": "M0069",
+    "category": "electronics",
+    "hour_bucket": "2026-02-17 16:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 5,
+      "n_confirmed_fraud": 2,
+      "n_false_positive": 3,
+      "fp_rate": 0.6
+    }
+  },
+  {
+    "merchant_id": "M0094",
+    "category": "subscription",
+    "hour_bucket": "2026-02-17 17:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 2,
+      "n_confirmed_fraud": 1,
+      "n_false_positive": 1,
+      "fp_rate": 0.5
+    }
+  },
+  {
+    "merchant_id": "M0075",
+    "category": "utilities",
+    "hour_bucket": "2026-02-18 00:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 4,
+      "n_confirmed_fraud": 1,
+      "n_false_positive": 3,
+      "fp_rate": 0.75
+    }
+  },
+  {
+    "merchant_id": "M0055",
+    "category": "travel",
+    "hour_bucket": "2026-02-18 00:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 0,
+      "n_confirmed_fraud": 0,
+      "n_false_positive": 0,
+      "fp_rate": null
+    }
+  },
+  {
+    "merchant_id": "M0055",
+    "category": "travel",
+    "hour_bucket": "2026-02-18 01:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 1,
+      "n_confirmed_fraud": 1,
+      "n_false_positive": 0,
+      "fp_rate": 0.0
+    }
+  },
+  {
+    "merchant_id": "M0055",
+    "category": "travel",
+    "hour_bucket": "2026-02-18 02:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 2,
+      "n_confirmed_fraud": 2,
+      "n_false_positive": 0,
+      "fp_rate": 0.0
+    }
+  },
+  {
+    "merchant_id": "M0056",
+    "category": "pharmacy",
+    "hour_bucket": "2026-02-18 02:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 4,
+      "n_confirmed_fraud": 3,
+      "n_false_positive": 1,
+      "fp_rate": 0.25
+    }
+  },
+  {
+    "merchant_id": "M0095",
+    "category": "grocery",
+    "hour_bucket": "2026-02-18 03:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 6,
+      "n_confirmed_fraud": 3,
+      "n_false_positive": 3,
+      "fp_rate": 0.5
+    }
+  },
+  {
+    "merchant_id": "M0068",
+    "category": "grocery",
+    "hour_bucket": "2026-02-18 04:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 7,
+      "n_confirmed_fraud": 3,
+      "n_false_positive": 4,
+      "fp_rate": 0.5714285714285714
+    }
+  },
+  {
+    "merchant_id": "M0054",
+    "category": "electronics",
+    "hour_bucket": "2026-02-18 07:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 6,
+      "n_confirmed_fraud": 3,
+      "n_false_positive": 3,
+      "fp_rate": 0.5
+    }
+  },
+  {
+    "merchant_id": "M0054",
+    "category": "electronics",
+    "hour_bucket": "2026-02-18 08:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 7,
+      "n_confirmed_fraud": 3,
+      "n_false_positive": 4,
+      "fp_rate": 0.5714285714285714
+    }
+  },
+  {
+    "merchant_id": "M0044",
+    "category": "grocery",
+    "hour_bucket": "2026-02-18 08:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 8,
+      "n_confirmed_fraud": 3,
+      "n_false_positive": 5,
+      "fp_rate": 0.625
+    }
+  },
+  {
+    "merchant_id": "M0042",
+    "category": "utilities",
+    "hour_bucket": "2026-02-18 12:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 5,
+      "n_confirmed_fraud": 2,
+      "n_false_positive": 3,
+      "fp_rate": 0.6
+    }
+  },
+  {
+    "merchant_id": "M0106",
+    "category": "grocery",
+    "hour_bucket": "2026-02-18 12:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 9,
+      "n_confirmed_fraud": 3,
+      "n_false_positive": 6,
+      "fp_rate": 0.6666666666666666
+    }
+  },
+  {
+    "merchant_id": "M0106",
+    "category": "grocery",
+    "hour_bucket": "2026-02-18 13:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 10,
+      "n_confirmed_fraud": 3,
+      "n_false_positive": 7,
+      "fp_rate": 0.7
+    }
+  },
+  {
+    "merchant_id": "M0105",
+    "category": "subscription",
+    "hour_bucket": "2026-02-18 15:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 3,
+      "n_confirmed_fraud": 2,
+      "n_false_positive": 1,
+      "fp_rate": 0.3333333333333333
+    }
+  },
+  {
+    "merchant_id": "M0105",
+    "category": "subscription",
+    "hour_bucket": "2026-02-18 16:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 4,
+      "n_confirmed_fraud": 2,
+      "n_false_positive": 2,
+      "fp_rate": 0.5
+    }
+  },
+  {
+    "merchant_id": "M0061",
+    "category": "travel",
+    "hour_bucket": "2026-02-19 01:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 3,
+      "n_confirmed_fraud": 3,
+      "n_false_positive": 0,
+      "fp_rate": 0.0
+    }
+  },
+  {
+    "merchant_id": "M0061",
+    "category": "travel",
+    "hour_bucket": "2026-02-19 02:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 4,
+      "n_confirmed_fraud": 3,
+      "n_false_positive": 1,
+      "fp_rate": 0.25
+    }
+  },
+  {
+    "merchant_id": "M0061",
+    "category": "travel",
+    "hour_bucket": "2026-02-19 03:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 5,
+      "n_confirmed_fraud": 3,
+      "n_false_positive": 2,
+      "fp_rate": 0.4
+    }
+  },
+  {
+    "merchant_id": "M0146",
+    "category": "pharmacy",
+    "hour_bucket": "2026-02-19 03:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 5,
+      "n_confirmed_fraud": 3,
+      "n_false_positive": 2,
+      "fp_rate": 0.4
+    }
+  },
+  {
+    "merchant_id": "M0132",
+    "category": "travel",
+    "hour_bucket": "2026-02-19 04:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 6,
+      "n_confirmed_fraud": 3,
+      "n_false_positive": 3,
+      "fp_rate": 0.5
+    }
+  },
+  {
+    "merchant_id": "M0132",
+    "category": "travel",
+    "hour_bucket": "2026-02-19 05:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 7,
+      "n_confirmed_fraud": 4,
+      "n_false_positive": 3,
+      "fp_rate": 0.42857142857142855
+    }
+  },
+  {
+    "merchant_id": "M0132",
+    "category": "travel",
+    "hour_bucket": "2026-02-19 06:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 8,
+      "n_confirmed_fraud": 5,
+      "n_false_positive": 3,
+      "fp_rate": 0.375
+    }
+  },
+  {
+    "merchant_id": "M0066",
+    "category": "utilities",
+    "hour_bucket": "2026-02-19 10:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 6,
+      "n_confirmed_fraud": 3,
+      "n_false_positive": 3,
+      "fp_rate": 0.5
+    }
+  },
+  {
+    "merchant_id": "M0066",
+    "category": "utilities",
+    "hour_bucket": "2026-02-19 11:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 7,
+      "n_confirmed_fraud": 3,
+      "n_false_positive": 4,
+      "fp_rate": 0.5714285714285714
+    }
+  },
+  {
+    "merchant_id": "M0070",
+    "category": "food_delivery",
+    "hour_bucket": "2026-02-19 12:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 4,
+      "n_confirmed_fraud": 0,
+      "n_false_positive": 4,
+      "fp_rate": 1.0
+    }
+  },
+  {
+    "merchant_id": "M0070",
+    "category": "food_delivery",
+    "hour_bucket": "2026-02-19 13:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 5,
+      "n_confirmed_fraud": 1,
+      "n_false_positive": 4,
+      "fp_rate": 0.8
+    }
+  },
+  {
+    "merchant_id": "M0070",
+    "category": "food_delivery",
+    "hour_bucket": "2026-02-19 14:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 6,
+      "n_confirmed_fraud": 2,
+      "n_false_positive": 4,
+      "fp_rate": 0.6666666666666666
+    }
+  },
+  {
+    "merchant_id": "M0110",
+    "category": "utilities",
+    "hour_bucket": "2026-02-19 15:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 8,
+      "n_confirmed_fraud": 3,
+      "n_false_positive": 5,
+      "fp_rate": 0.625
+    }
+  },
+  {
+    "merchant_id": "M0138",
+    "category": "food_delivery",
+    "hour_bucket": "2026-02-19 19:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 7,
+      "n_confirmed_fraud": 3,
+      "n_false_positive": 4,
+      "fp_rate": 0.5714285714285714
+    }
+  },
+  {
+    "merchant_id": "M0076",
+    "category": "electronics",
+    "hour_bucket": "2026-02-20 00:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 8,
+      "n_confirmed_fraud": 3,
+      "n_false_positive": 5,
+      "fp_rate": 0.625
+    }
+  },
+  {
+    "merchant_id": "M0120",
+    "category": "fashion",
+    "hour_bucket": "2026-02-20 04:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 9,
+      "n_confirmed_fraud": 0,
+      "n_false_positive": 9,
+      "fp_rate": 1.0
+    }
+  },
+  {
+    "merchant_id": "M0135",
+    "category": "electronics",
+    "hour_bucket": "2026-02-20 04:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 9,
+      "n_confirmed_fraud": 4,
+      "n_false_positive": 5,
+      "fp_rate": 0.5555555555555556
+    }
+  },
+  {
+    "merchant_id": "M0120",
+    "category": "fashion",
+    "hour_bucket": "2026-02-20 05:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 10,
+      "n_confirmed_fraud": 1,
+      "n_false_positive": 9,
+      "fp_rate": 0.9
+    }
+  },
+  {
+    "merchant_id": "M0120",
+    "category": "fashion",
+    "hour_bucket": "2026-02-20 06:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 11,
+      "n_confirmed_fraud": 2,
+      "n_false_positive": 9,
+      "fp_rate": 0.8181818181818182
+    }
+  },
+  {
+    "merchant_id": "M0047",
+    "category": "subscription",
+    "hour_bucket": "2026-02-20 08:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 5,
+      "n_confirmed_fraud": 2,
+      "n_false_positive": 3,
+      "fp_rate": 0.6
+    }
+  },
+  {
+    "merchant_id": "M0109",
+    "category": "electronics",
+    "hour_bucket": "2026-02-20 08:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 10,
+      "n_confirmed_fraud": 4,
+      "n_false_positive": 6,
+      "fp_rate": 0.6
+    }
+  },
+  {
+    "merchant_id": "M0109",
+    "category": "electronics",
+    "hour_bucket": "2026-02-20 09:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 11,
+      "n_confirmed_fraud": 4,
+      "n_false_positive": 7,
+      "fp_rate": 0.6363636363636364
+    }
+  },
+  {
+    "merchant_id": "M0047",
+    "category": "subscription",
+    "hour_bucket": "2026-02-20 09:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 6,
+      "n_confirmed_fraud": 3,
+      "n_false_positive": 3,
+      "fp_rate": 0.5
+    }
+  },
+  {
+    "merchant_id": "M0053",
+    "category": "utilities",
+    "hour_bucket": "2026-02-20 10:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 9,
+      "n_confirmed_fraud": 3,
+      "n_false_positive": 6,
+      "fp_rate": 0.6666666666666666
+    }
+  },
+  {
+    "merchant_id": "M0029",
+    "category": "subscription",
+    "hour_bucket": "2026-02-20 10:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 7,
+      "n_confirmed_fraud": 4,
+      "n_false_positive": 3,
+      "fp_rate": 0.42857142857142855
+    }
+  },
+  {
+    "merchant_id": "M0029",
+    "category": "subscription",
+    "hour_bucket": "2026-02-20 11:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 8,
+      "n_confirmed_fraud": 4,
+      "n_false_positive": 4,
+      "fp_rate": 0.5
+    }
+  },
+  {
+    "merchant_id": "M0105",
+    "category": "subscription",
+    "hour_bucket": "2026-02-20 11:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 9,
+      "n_confirmed_fraud": 4,
+      "n_false_positive": 5,
+      "fp_rate": 0.5555555555555556
+    }
+  },
+  {
+    "merchant_id": "M0053",
+    "category": "utilities",
+    "hour_bucket": "2026-02-20 11:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 10,
+      "n_confirmed_fraud": 4,
+      "n_false_positive": 6,
+      "fp_rate": 0.6
+    }
+  },
+  {
+    "merchant_id": "M0053",
+    "category": "utilities",
+    "hour_bucket": "2026-02-20 12:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 11,
+      "n_confirmed_fraud": 5,
+      "n_false_positive": 6,
+      "fp_rate": 0.5454545454545454
+    }
+  },
+  {
+    "merchant_id": "M0029",
+    "category": "subscription",
+    "hour_bucket": "2026-02-20 12:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 10,
+      "n_confirmed_fraud": 4,
+      "n_false_positive": 6,
+      "fp_rate": 0.6
+    }
+  },
+  {
+    "merchant_id": "M0122",
+    "category": "travel",
+    "hour_bucket": "2026-02-20 13:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 9,
+      "n_confirmed_fraud": 6,
+      "n_false_positive": 3,
+      "fp_rate": 0.3333333333333333
+    }
+  },
+  {
+    "merchant_id": "M0122",
+    "category": "travel",
+    "hour_bucket": "2026-02-20 14:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 10,
+      "n_confirmed_fraud": 6,
+      "n_false_positive": 4,
+      "fp_rate": 0.4
+    }
+  },
+  {
+    "merchant_id": "M0008",
+    "category": "food_delivery",
+    "hour_bucket": "2026-02-20 16:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 8,
+      "n_confirmed_fraud": 3,
+      "n_false_positive": 5,
+      "fp_rate": 0.625
+    }
+  },
+  {
+    "merchant_id": "M0030",
+    "category": "pharmacy",
+    "hour_bucket": "2026-02-20 17:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 6,
+      "n_confirmed_fraud": 4,
+      "n_false_positive": 2,
+      "fp_rate": 0.3333333333333333
+    }
+  },
+  {
+    "merchant_id": "M0004",
+    "category": "food_delivery",
+    "hour_bucket": "2026-02-20 21:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 9,
+      "n_confirmed_fraud": 3,
+      "n_false_positive": 6,
+      "fp_rate": 0.6666666666666666
+    }
+  },
+  {
+    "merchant_id": "M0125",
+    "category": "travel",
+    "hour_bucket": "2026-02-20 23:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 11,
+      "n_confirmed_fraud": 6,
+      "n_false_positive": 5,
+      "fp_rate": 0.45454545454545453
+    }
+  },
+  {
+    "merchant_id": "M0125",
+    "category": "travel",
+    "hour_bucket": "2026-02-21 02:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 12,
+      "n_confirmed_fraud": 6,
+      "n_false_positive": 6,
+      "fp_rate": 0.5
+    }
+  },
+  {
+    "merchant_id": "M0138",
+    "category": "food_delivery",
+    "hour_bucket": "2026-02-21 04:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 10,
+      "n_confirmed_fraud": 3,
+      "n_false_positive": 7,
+      "fp_rate": 0.7
+    }
+  },
+  {
+    "merchant_id": "M0000",
+    "category": "grocery",
+    "hour_bucket": "2026-02-21 04:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 11,
+      "n_confirmed_fraud": 3,
+      "n_false_positive": 8,
+      "fp_rate": 0.7272727272727273
+    }
+  },
+  {
+    "merchant_id": "M0038",
+    "category": "fashion",
+    "hour_bucket": "2026-02-21 04:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 12,
+      "n_confirmed_fraud": 3,
+      "n_false_positive": 9,
+      "fp_rate": 0.75
+    }
+  },
+  {
+    "merchant_id": "M0117",
+    "category": "utilities",
+    "hour_bucket": "2026-02-21 10:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 12,
+      "n_confirmed_fraud": 6,
+      "n_false_positive": 6,
+      "fp_rate": 0.5
+    }
+  },
+  {
+    "merchant_id": "M0117",
+    "category": "utilities",
+    "hour_bucket": "2026-02-21 11:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 13,
+      "n_confirmed_fraud": 6,
+      "n_false_positive": 7,
+      "fp_rate": 0.5384615384615384
+    }
+  },
+  {
+    "merchant_id": "M0025",
+    "category": "grocery",
+    "hour_bucket": "2026-02-21 14:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 12,
+      "n_confirmed_fraud": 3,
+      "n_false_positive": 9,
+      "fp_rate": 0.75
+    }
+  },
+  {
+    "merchant_id": "M0135",
+    "category": "electronics",
+    "hour_bucket": "2026-02-22 01:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 12,
+      "n_confirmed_fraud": 4,
+      "n_false_positive": 8,
+      "fp_rate": 0.6666666666666666
+    }
+  },
+  {
+    "merchant_id": "M0084",
+    "category": "electronics",
+    "hour_bucket": "2026-02-22 01:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 13,
+      "n_confirmed_fraud": 4,
+      "n_false_positive": 9,
+      "fp_rate": 0.6923076923076923
+    }
+  },
+  {
+    "merchant_id": "M0135",
+    "category": "electronics",
+    "hour_bucket": "2026-02-22 02:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 14,
+      "n_confirmed_fraud": 5,
+      "n_false_positive": 9,
+      "fp_rate": 0.6428571428571429
+    }
+  },
+  {
+    "merchant_id": "M0084",
+    "category": "electronics",
+    "hour_bucket": "2026-02-22 02:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 15,
+      "n_confirmed_fraud": 5,
+      "n_false_positive": 10,
+      "fp_rate": 0.6666666666666666
+    }
+  },
+  {
+    "merchant_id": "M0037",
+    "category": "grocery",
+    "hour_bucket": "2026-02-22 03:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 13,
+      "n_confirmed_fraud": 4,
+      "n_false_positive": 9,
+      "fp_rate": 0.6923076923076923
+    }
+  },
+  {
+    "merchant_id": "M0063",
+    "category": "pharmacy",
+    "hour_bucket": "2026-02-22 07:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 7,
+      "n_confirmed_fraud": 4,
+      "n_false_positive": 3,
+      "fp_rate": 0.42857142857142855
+    }
+  },
+  {
+    "merchant_id": "M0087",
+    "category": "utilities",
+    "hour_bucket": "2026-02-22 13:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 14,
+      "n_confirmed_fraud": 6,
+      "n_false_positive": 8,
+      "fp_rate": 0.5714285714285714
+    }
+  },
+  {
+    "merchant_id": "M0044",
+    "category": "grocery",
+    "hour_bucket": "2026-02-22 13:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 14,
+      "n_confirmed_fraud": 4,
+      "n_false_positive": 10,
+      "fp_rate": 0.7142857142857143
+    }
+  },
+  {
+    "merchant_id": "M0044",
+    "category": "grocery",
+    "hour_bucket": "2026-02-22 14:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 15,
+      "n_confirmed_fraud": 5,
+      "n_false_positive": 10,
+      "fp_rate": 0.6666666666666666
+    }
+  },
+  {
+    "merchant_id": "M0087",
+    "category": "utilities",
+    "hour_bucket": "2026-02-22 14:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 15,
+      "n_confirmed_fraud": 7,
+      "n_false_positive": 8,
+      "fp_rate": 0.5333333333333333
+    }
+  },
+  {
+    "merchant_id": "M0047",
+    "category": "subscription",
+    "hour_bucket": "2026-02-22 15:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 11,
+      "n_confirmed_fraud": 4,
+      "n_false_positive": 7,
+      "fp_rate": 0.6363636363636364
+    }
+  },
+  {
+    "merchant_id": "M0047",
+    "category": "subscription",
+    "hour_bucket": "2026-02-22 16:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 12,
+      "n_confirmed_fraud": 4,
+      "n_false_positive": 8,
+      "fp_rate": 0.6666666666666666
+    }
+  },
+  {
+    "merchant_id": "M0047",
+    "category": "subscription",
+    "hour_bucket": "2026-02-22 17:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 13,
+      "n_confirmed_fraud": 4,
+      "n_false_positive": 9,
+      "fp_rate": 0.6923076923076923
+    }
+  },
+  {
+    "merchant_id": "M0060",
+    "category": "food_delivery",
+    "hour_bucket": "2026-02-23 01:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 11,
+      "n_confirmed_fraud": 3,
+      "n_false_positive": 8,
+      "fp_rate": 0.7272727272727273
+    }
+  },
+  {
+    "merchant_id": "M0043",
+    "category": "electronics",
+    "hour_bucket": "2026-02-23 04:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 16,
+      "n_confirmed_fraud": 6,
+      "n_false_positive": 10,
+      "fp_rate": 0.625
+    }
+  },
+  {
+    "merchant_id": "M0016",
+    "category": "fashion",
+    "hour_bucket": "2026-02-23 07:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 13,
+      "n_confirmed_fraud": 3,
+      "n_false_positive": 10,
+      "fp_rate": 0.7692307692307693
+    }
+  },
+  {
+    "merchant_id": "M0016",
+    "category": "fashion",
+    "hour_bucket": "2026-02-23 08:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 14,
+      "n_confirmed_fraud": 3,
+      "n_false_positive": 11,
+      "fp_rate": 0.7857142857142857
+    }
+  },
+  {
+    "merchant_id": "M0052",
+    "category": "subscription",
+    "hour_bucket": "2026-02-23 09:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 14,
+      "n_confirmed_fraud": 4,
+      "n_false_positive": 10,
+      "fp_rate": 0.7142857142857143
+    }
+  },
+  {
+    "merchant_id": "M0052",
+    "category": "subscription",
+    "hour_bucket": "2026-02-23 10:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 15,
+      "n_confirmed_fraud": 5,
+      "n_false_positive": 10,
+      "fp_rate": 0.6666666666666666
+    }
+  },
+  {
+    "merchant_id": "M0052",
+    "category": "subscription",
+    "hour_bucket": "2026-02-23 11:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 16,
+      "n_confirmed_fraud": 6,
+      "n_false_positive": 10,
+      "fp_rate": 0.625
+    }
+  },
+  {
+    "merchant_id": "M0020",
+    "category": "travel",
+    "hour_bucket": "2026-02-23 15:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 13,
+      "n_confirmed_fraud": 6,
+      "n_false_positive": 7,
+      "fp_rate": 0.5384615384615384
+    }
+  },
+  {
+    "merchant_id": "M0002",
+    "category": "travel",
+    "hour_bucket": "2026-02-23 17:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 14,
+      "n_confirmed_fraud": 6,
+      "n_false_positive": 8,
+      "fp_rate": 0.5714285714285714
+    }
+  },
+  {
+    "merchant_id": "M0002",
+    "category": "travel",
+    "hour_bucket": "2026-02-23 18:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 15,
+      "n_confirmed_fraud": 7,
+      "n_false_positive": 8,
+      "fp_rate": 0.5333333333333333
+    }
+  },
+  {
+    "merchant_id": "M0134",
+    "category": "subscription",
+    "hour_bucket": "2026-02-23 19:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 17,
+      "n_confirmed_fraud": 7,
+      "n_false_positive": 10,
+      "fp_rate": 0.5882352941176471
+    }
+  },
+  {
+    "merchant_id": "M0134",
+    "category": "subscription",
+    "hour_bucket": "2026-02-23 20:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 18,
+      "n_confirmed_fraud": 8,
+      "n_false_positive": 10,
+      "fp_rate": 0.5555555555555556
+    }
+  },
+  {
+    "merchant_id": "M0144",
+    "category": "grocery",
+    "hour_bucket": "2026-02-24 00:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 16,
+      "n_confirmed_fraud": 6,
+      "n_false_positive": 10,
+      "fp_rate": 0.625
+    }
+  },
+  {
+    "merchant_id": "M0054",
+    "category": "electronics",
+    "hour_bucket": "2026-02-24 02:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 17,
+      "n_confirmed_fraud": 6,
+      "n_false_positive": 11,
+      "fp_rate": 0.6470588235294118
+    }
+  },
+  {
+    "merchant_id": "M0039",
+    "category": "electronics",
+    "hour_bucket": "2026-02-24 02:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 18,
+      "n_confirmed_fraud": 7,
+      "n_false_positive": 11,
+      "fp_rate": 0.6111111111111112
+    }
+  },
+  {
+    "merchant_id": "M0059",
+    "category": "grocery",
+    "hour_bucket": "2026-02-24 02:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 17,
+      "n_confirmed_fraud": 7,
+      "n_false_positive": 10,
+      "fp_rate": 0.5882352941176471
+    }
+  },
+  {
+    "merchant_id": "M0039",
+    "category": "electronics",
+    "hour_bucket": "2026-02-24 03:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 19,
+      "n_confirmed_fraud": 7,
+      "n_false_positive": 12,
+      "fp_rate": 0.631578947368421
+    }
+  },
+  {
+    "merchant_id": "M0091",
+    "category": "subscription",
+    "hour_bucket": "2026-02-24 04:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 19,
+      "n_confirmed_fraud": 9,
+      "n_false_positive": 10,
+      "fp_rate": 0.5263157894736842
+    }
+  },
+  {
+    "merchant_id": "M0039",
+    "category": "electronics",
+    "hour_bucket": "2026-02-24 04:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 20,
+      "n_confirmed_fraud": 7,
+      "n_false_positive": 13,
+      "fp_rate": 0.65
+    }
+  },
+  {
+    "merchant_id": "M0084",
+    "category": "electronics",
+    "hour_bucket": "2026-02-24 04:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 21,
+      "n_confirmed_fraud": 7,
+      "n_false_positive": 14,
+      "fp_rate": 0.6666666666666666
+    }
+  },
+  {
+    "merchant_id": "M0091",
+    "category": "subscription",
+    "hour_bucket": "2026-02-24 05:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 20,
+      "n_confirmed_fraud": 10,
+      "n_false_positive": 10,
+      "fp_rate": 0.5
+    }
+  },
+  {
+    "merchant_id": "M0004",
+    "category": "food_delivery",
+    "hour_bucket": "2026-02-24 05:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 12,
+      "n_confirmed_fraud": 3,
+      "n_false_positive": 9,
+      "fp_rate": 0.75
+    }
+  },
+  {
+    "merchant_id": "M0138",
+    "category": "food_delivery",
+    "hour_bucket": "2026-02-24 05:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 13,
+      "n_confirmed_fraud": 3,
+      "n_false_positive": 10,
+      "fp_rate": 0.7692307692307693
+    }
+  },
+  {
+    "merchant_id": "M0138",
+    "category": "food_delivery",
+    "hour_bucket": "2026-02-24 06:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 14,
+      "n_confirmed_fraud": 3,
+      "n_false_positive": 11,
+      "fp_rate": 0.7857142857142857
+    }
+  },
+  {
+    "merchant_id": "M0104",
+    "category": "food_delivery",
+    "hour_bucket": "2026-02-24 08:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 15,
+      "n_confirmed_fraud": 3,
+      "n_false_positive": 12,
+      "fp_rate": 0.8
+    }
+  },
+  {
+    "merchant_id": "M0063",
+    "category": "pharmacy",
+    "hour_bucket": "2026-02-24 11:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 8,
+      "n_confirmed_fraud": 5,
+      "n_false_positive": 3,
+      "fp_rate": 0.375
+    }
+  },
+  {
+    "merchant_id": "M0020",
+    "category": "travel",
+    "hour_bucket": "2026-02-24 11:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 16,
+      "n_confirmed_fraud": 8,
+      "n_false_positive": 8,
+      "fp_rate": 0.5
+    }
+  },
+  {
+    "merchant_id": "M0005",
+    "category": "fashion",
+    "hour_bucket": "2026-02-24 12:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 15,
+      "n_confirmed_fraud": 3,
+      "n_false_positive": 12,
+      "fp_rate": 0.8
+    }
+  },
+  {
+    "merchant_id": "M0063",
+    "category": "pharmacy",
+    "hour_bucket": "2026-02-24 12:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 9,
+      "n_confirmed_fraud": 5,
+      "n_false_positive": 4,
+      "fp_rate": 0.4444444444444444
+    }
+  },
+  {
+    "merchant_id": "M0020",
+    "category": "travel",
+    "hour_bucket": "2026-02-24 12:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 17,
+      "n_confirmed_fraud": 9,
+      "n_false_positive": 8,
+      "fp_rate": 0.47058823529411764
+    }
+  },
+  {
+    "merchant_id": "M0063",
+    "category": "pharmacy",
+    "hour_bucket": "2026-02-24 13:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 10,
+      "n_confirmed_fraud": 5,
+      "n_false_positive": 5,
+      "fp_rate": 0.5
+    }
+  },
+  {
+    "merchant_id": "M0005",
+    "category": "fashion",
+    "hour_bucket": "2026-02-24 13:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 16,
+      "n_confirmed_fraud": 4,
+      "n_false_positive": 12,
+      "fp_rate": 0.75
+    }
+  },
+  {
+    "merchant_id": "M0005",
+    "category": "fashion",
+    "hour_bucket": "2026-02-24 14:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 17,
+      "n_confirmed_fraud": 5,
+      "n_false_positive": 12,
+      "fp_rate": 0.7058823529411765
+    }
+  },
+  {
+    "merchant_id": "M0017",
+    "category": "fashion",
+    "hour_bucket": "2026-02-24 14:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 18,
+      "n_confirmed_fraud": 6,
+      "n_false_positive": 12,
+      "fp_rate": 0.6666666666666666
+    }
+  },
+  {
+    "merchant_id": "M0135",
+    "category": "electronics",
+    "hour_bucket": "2026-02-25 02:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 22,
+      "n_confirmed_fraud": 7,
+      "n_false_positive": 15,
+      "fp_rate": 0.6818181818181818
+    }
+  },
+  {
+    "merchant_id": "M0135",
+    "category": "electronics",
+    "hour_bucket": "2026-02-25 03:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 23,
+      "n_confirmed_fraud": 7,
+      "n_false_positive": 16,
+      "fp_rate": 0.6956521739130435
+    }
+  },
+  {
+    "merchant_id": "M0053",
+    "category": "utilities",
+    "hour_bucket": "2026-02-25 07:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 16,
+      "n_confirmed_fraud": 8,
+      "n_false_positive": 8,
+      "fp_rate": 0.5
+    }
+  },
+  {
+    "merchant_id": "M0053",
+    "category": "utilities",
+    "hour_bucket": "2026-02-25 08:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 17,
+      "n_confirmed_fraud": 8,
+      "n_false_positive": 9,
+      "fp_rate": 0.5294117647058824
+    }
+  },
+  {
+    "merchant_id": "M0092",
+    "category": "electronics",
+    "hour_bucket": "2026-02-25 09:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 24,
+      "n_confirmed_fraud": 7,
+      "n_false_positive": 17,
+      "fp_rate": 0.7083333333333334
+    }
+  },
+  {
+    "merchant_id": "M0079",
+    "category": "fashion",
+    "hour_bucket": "2026-02-25 15:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 19,
+      "n_confirmed_fraud": 6,
+      "n_false_positive": 13,
+      "fp_rate": 0.6842105263157895
+    }
+  },
+  {
+    "merchant_id": "M0033",
+    "category": "food_delivery",
+    "hour_bucket": "2026-02-25 16:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 16,
+      "n_confirmed_fraud": 3,
+      "n_false_positive": 13,
+      "fp_rate": 0.8125
+    }
+  },
+  {
+    "merchant_id": "M0079",
+    "category": "fashion",
+    "hour_bucket": "2026-02-25 17:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 20,
+      "n_confirmed_fraud": 7,
+      "n_false_positive": 13,
+      "fp_rate": 0.65
+    }
+  },
+  {
+    "merchant_id": "M0024",
+    "category": "electronics",
+    "hour_bucket": "2026-02-25 18:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 25,
+      "n_confirmed_fraud": 7,
+      "n_false_positive": 18,
+      "fp_rate": 0.72
+    }
+  },
+  {
+    "merchant_id": "M0097",
+    "category": "food_delivery",
+    "hour_bucket": "2026-02-25 18:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 17,
+      "n_confirmed_fraud": 3,
+      "n_false_positive": 14,
+      "fp_rate": 0.8235294117647058
+    }
+  },
+  {
+    "merchant_id": "M0024",
+    "category": "electronics",
+    "hour_bucket": "2026-02-25 19:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 26,
+      "n_confirmed_fraud": 8,
+      "n_false_positive": 18,
+      "fp_rate": 0.6923076923076923
+    }
+  },
+  {
+    "merchant_id": "M0133",
+    "category": "travel",
+    "hour_bucket": "2026-02-25 21:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 18,
+      "n_confirmed_fraud": 10,
+      "n_false_positive": 8,
+      "fp_rate": 0.4444444444444444
+    }
+  },
+  {
+    "merchant_id": "M0021",
+    "category": "grocery",
+    "hour_bucket": "2026-02-25 21:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 18,
+      "n_confirmed_fraud": 7,
+      "n_false_positive": 11,
+      "fp_rate": 0.6111111111111112
+    }
+  },
+  {
+    "merchant_id": "M0036",
+    "category": "electronics",
+    "hour_bucket": "2026-02-26 02:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 27,
+      "n_confirmed_fraud": 9,
+      "n_false_positive": 18,
+      "fp_rate": 0.6666666666666666
+    }
+  },
+  {
+    "merchant_id": "M0036",
+    "category": "electronics",
+    "hour_bucket": "2026-02-26 03:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 28,
+      "n_confirmed_fraud": 9,
+      "n_false_positive": 19,
+      "fp_rate": 0.6785714285714286
+    }
+  },
+  {
+    "merchant_id": "M0031",
+    "category": "utilities",
+    "hour_bucket": "2026-02-26 05:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 18,
+      "n_confirmed_fraud": 8,
+      "n_false_positive": 10,
+      "fp_rate": 0.5555555555555556
+    }
+  },
+  {
+    "merchant_id": "M0031",
+    "category": "utilities",
+    "hour_bucket": "2026-02-26 06:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 19,
+      "n_confirmed_fraud": 8,
+      "n_false_positive": 11,
+      "fp_rate": 0.5789473684210527
+    }
+  },
+  {
+    "merchant_id": "M0031",
+    "category": "utilities",
+    "hour_bucket": "2026-02-26 07:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 20,
+      "n_confirmed_fraud": 8,
+      "n_false_positive": 12,
+      "fp_rate": 0.6
+    }
+  },
+  {
+    "merchant_id": "M0097",
+    "category": "food_delivery",
+    "hour_bucket": "2026-02-26 08:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 18,
+      "n_confirmed_fraud": 4,
+      "n_false_positive": 14,
+      "fp_rate": 0.7777777777777778
+    }
+  },
+  {
+    "merchant_id": "M0029",
+    "category": "subscription",
+    "hour_bucket": "2026-02-26 10:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 21,
+      "n_confirmed_fraud": 11,
+      "n_false_positive": 10,
+      "fp_rate": 0.47619047619047616
+    }
+  },
+  {
+    "merchant_id": "M0029",
+    "category": "subscription",
+    "hour_bucket": "2026-02-26 11:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 22,
+      "n_confirmed_fraud": 11,
+      "n_false_positive": 11,
+      "fp_rate": 0.5
+    }
+  },
+  {
+    "merchant_id": "M0094",
+    "category": "subscription",
+    "hour_bucket": "2026-02-26 16:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 23,
+      "n_confirmed_fraud": 11,
+      "n_false_positive": 12,
+      "fp_rate": 0.5217391304347826
+    }
+  },
+  {
+    "merchant_id": "M0007",
+    "category": "subscription",
+    "hour_bucket": "2026-02-26 16:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 24,
+      "n_confirmed_fraud": 11,
+      "n_false_positive": 13,
+      "fp_rate": 0.5416666666666666
+    }
+  },
+  {
+    "merchant_id": "M0007",
+    "category": "subscription",
+    "hour_bucket": "2026-02-26 17:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 25,
+      "n_confirmed_fraud": 11,
+      "n_false_positive": 14,
+      "fp_rate": 0.56
+    }
+  },
+  {
+    "merchant_id": "M0106",
+    "category": "grocery",
+    "hour_bucket": "2026-02-27 00:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 19,
+      "n_confirmed_fraud": 7,
+      "n_false_positive": 12,
+      "fp_rate": 0.631578947368421
+    }
+  },
+  {
+    "merchant_id": "M0102",
+    "category": "grocery",
+    "hour_bucket": "2026-02-27 04:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 20,
+      "n_confirmed_fraud": 8,
+      "n_false_positive": 12,
+      "fp_rate": 0.6
+    }
+  },
+  {
+    "merchant_id": "M0044",
+    "category": "grocery",
+    "hour_bucket": "2026-02-27 05:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 21,
+      "n_confirmed_fraud": 8,
+      "n_false_positive": 13,
+      "fp_rate": 0.6190476190476191
+    }
+  },
+  {
+    "merchant_id": "M0127",
+    "category": "pharmacy",
+    "hour_bucket": "2026-02-27 07:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 11,
+      "n_confirmed_fraud": 5,
+      "n_false_positive": 6,
+      "fp_rate": 0.5454545454545454
+    }
+  },
+  {
+    "merchant_id": "M0127",
+    "category": "pharmacy",
+    "hour_bucket": "2026-02-27 08:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 12,
+      "n_confirmed_fraud": 6,
+      "n_false_positive": 6,
+      "fp_rate": 0.5
+    }
+  },
+  {
+    "merchant_id": "M0127",
+    "category": "pharmacy",
+    "hour_bucket": "2026-02-27 09:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 13,
+      "n_confirmed_fraud": 7,
+      "n_false_positive": 6,
+      "fp_rate": 0.46153846153846156
+    }
+  },
+  {
+    "merchant_id": "M0012",
+    "category": "fashion",
+    "hour_bucket": "2026-02-27 14:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 21,
+      "n_confirmed_fraud": 8,
+      "n_false_positive": 13,
+      "fp_rate": 0.6190476190476191
+    }
+  },
+  {
+    "merchant_id": "M0012",
+    "category": "fashion",
+    "hour_bucket": "2026-02-27 15:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 22,
+      "n_confirmed_fraud": 8,
+      "n_false_positive": 14,
+      "fp_rate": 0.6363636363636364
+    }
+  },
+  {
+    "merchant_id": "M0047",
+    "category": "subscription",
+    "hour_bucket": "2026-02-27 17:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 26,
+      "n_confirmed_fraud": 11,
+      "n_false_positive": 15,
+      "fp_rate": 0.5769230769230769
+    }
+  },
+  {
+    "merchant_id": "M0110",
+    "category": "utilities",
+    "hour_bucket": "2026-02-27 21:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 21,
+      "n_confirmed_fraud": 8,
+      "n_false_positive": 13,
+      "fp_rate": 0.6190476190476191
+    }
+  },
+  {
+    "merchant_id": "M0079",
+    "category": "fashion",
+    "hour_bucket": "2026-02-27 22:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 23,
+      "n_confirmed_fraud": 8,
+      "n_false_positive": 15,
+      "fp_rate": 0.6521739130434783
+    }
+  },
+  {
+    "merchant_id": "M0036",
+    "category": "electronics",
+    "hour_bucket": "2026-02-28 04:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 29,
+      "n_confirmed_fraud": 9,
+      "n_false_positive": 20,
+      "fp_rate": 0.6896551724137931
+    }
+  },
+  {
+    "merchant_id": "M0073",
+    "category": "food_delivery",
+    "hour_bucket": "2026-02-28 06:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 19,
+      "n_confirmed_fraud": 4,
+      "n_false_positive": 15,
+      "fp_rate": 0.7894736842105263
+    }
+  },
+  {
+    "merchant_id": "M0128",
+    "category": "subscription",
+    "hour_bucket": "2026-02-28 07:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 27,
+      "n_confirmed_fraud": 12,
+      "n_false_positive": 15,
+      "fp_rate": 0.5555555555555556
+    }
+  },
+  {
+    "merchant_id": "M0118",
+    "category": "subscription",
+    "hour_bucket": "2026-02-28 07:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 28,
+      "n_confirmed_fraud": 13,
+      "n_false_positive": 15,
+      "fp_rate": 0.5357142857142857
+    }
+  },
+  {
+    "merchant_id": "M0073",
+    "category": "food_delivery",
+    "hour_bucket": "2026-02-28 07:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 20,
+      "n_confirmed_fraud": 5,
+      "n_false_positive": 15,
+      "fp_rate": 0.75
+    }
+  },
+  {
+    "merchant_id": "M0073",
+    "category": "food_delivery",
+    "hour_bucket": "2026-02-28 08:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 21,
+      "n_confirmed_fraud": 6,
+      "n_false_positive": 15,
+      "fp_rate": 0.7142857142857143
+    }
+  },
+  {
+    "merchant_id": "M0128",
+    "category": "subscription",
+    "hour_bucket": "2026-02-28 08:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 29,
+      "n_confirmed_fraud": 13,
+      "n_false_positive": 16,
+      "fp_rate": 0.5517241379310345
+    }
+  },
+  {
+    "merchant_id": "M0131",
+    "category": "travel",
+    "hour_bucket": "2026-02-28 10:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 19,
+      "n_confirmed_fraud": 10,
+      "n_false_positive": 9,
+      "fp_rate": 0.47368421052631576
+    }
+  },
+  {
+    "merchant_id": "M0131",
+    "category": "travel",
+    "hour_bucket": "2026-02-28 11:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 20,
+      "n_confirmed_fraud": 10,
+      "n_false_positive": 10,
+      "fp_rate": 0.5
+    }
+  },
+  {
+    "merchant_id": "M0054",
+    "category": "electronics",
+    "hour_bucket": "2026-02-28 11:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 30,
+      "n_confirmed_fraud": 9,
+      "n_false_positive": 21,
+      "fp_rate": 0.7
+    }
+  },
+  {
+    "merchant_id": "M0054",
+    "category": "electronics",
+    "hour_bucket": "2026-02-28 12:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 31,
+      "n_confirmed_fraud": 10,
+      "n_false_positive": 21,
+      "fp_rate": 0.6774193548387096
+    }
+  },
+  {
+    "merchant_id": "M0131",
+    "category": "travel",
+    "hour_bucket": "2026-02-28 12:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 21,
+      "n_confirmed_fraud": 10,
+      "n_false_positive": 11,
+      "fp_rate": 0.5238095238095238
+    }
+  },
+  {
+    "merchant_id": "M0054",
+    "category": "electronics",
+    "hour_bucket": "2026-02-28 13:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 32,
+      "n_confirmed_fraud": 11,
+      "n_false_positive": 21,
+      "fp_rate": 0.65625
+    }
+  },
+  {
+    "merchant_id": "M0042",
+    "category": "utilities",
+    "hour_bucket": "2026-02-28 14:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 22,
+      "n_confirmed_fraud": 8,
+      "n_false_positive": 14,
+      "fp_rate": 0.6363636363636364
+    }
+  },
+  {
+    "merchant_id": "M0077",
+    "category": "grocery",
+    "hour_bucket": "2026-02-28 14:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 22,
+      "n_confirmed_fraud": 8,
+      "n_false_positive": 14,
+      "fp_rate": 0.6363636363636364
+    }
+  },
+  {
+    "merchant_id": "M0077",
+    "category": "grocery",
+    "hour_bucket": "2026-02-28 15:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 23,
+      "n_confirmed_fraud": 8,
+      "n_false_positive": 15,
+      "fp_rate": 0.6521739130434783
+    }
+  },
+  {
+    "merchant_id": "M0016",
+    "category": "fashion",
+    "hour_bucket": "2026-02-28 15:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 24,
+      "n_confirmed_fraud": 8,
+      "n_false_positive": 16,
+      "fp_rate": 0.6666666666666666
+    }
+  },
+  {
+    "merchant_id": "M0016",
+    "category": "fashion",
+    "hour_bucket": "2026-02-28 16:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 25,
+      "n_confirmed_fraud": 9,
+      "n_false_positive": 16,
+      "fp_rate": 0.64
+    }
+  },
+  {
+    "merchant_id": "M0082",
+    "category": "utilities",
+    "hour_bucket": "2026-02-28 19:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 23,
+      "n_confirmed_fraud": 9,
+      "n_false_positive": 14,
+      "fp_rate": 0.6086956521739131
+    }
+  },
+  {
+    "merchant_id": "M0082",
+    "category": "utilities",
+    "hour_bucket": "2026-02-28 20:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 24,
+      "n_confirmed_fraud": 9,
+      "n_false_positive": 15,
+      "fp_rate": 0.625
+    }
+  },
+  {
+    "merchant_id": "M0082",
+    "category": "utilities",
+    "hour_bucket": "2026-02-28 21:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 25,
+      "n_confirmed_fraud": 9,
+      "n_false_positive": 16,
+      "fp_rate": 0.64
+    }
+  },
+  {
+    "merchant_id": "M0084",
+    "category": "electronics",
+    "hour_bucket": "2026-03-01 04:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 33,
+      "n_confirmed_fraud": 12,
+      "n_false_positive": 21,
+      "fp_rate": 0.6363636363636364
+    }
+  },
+  {
+    "merchant_id": "M0084",
+    "category": "electronics",
+    "hour_bucket": "2026-03-01 05:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 34,
+      "n_confirmed_fraud": 12,
+      "n_false_positive": 22,
+      "fp_rate": 0.6470588235294118
+    }
+  },
+  {
+    "merchant_id": "M0138",
+    "category": "food_delivery",
+    "hour_bucket": "2026-03-01 06:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 22,
+      "n_confirmed_fraud": 7,
+      "n_false_positive": 15,
+      "fp_rate": 0.6818181818181818
+    }
+  },
+  {
+    "merchant_id": "M0015",
+    "category": "pharmacy",
+    "hour_bucket": "2026-03-01 11:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 14,
+      "n_confirmed_fraud": 8,
+      "n_false_positive": 6,
+      "fp_rate": 0.42857142857142855
+    }
+  },
+  {
+    "merchant_id": "M0015",
+    "category": "pharmacy",
+    "hour_bucket": "2026-03-01 12:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 15,
+      "n_confirmed_fraud": 8,
+      "n_false_positive": 7,
+      "fp_rate": 0.4666666666666667
+    }
+  },
+  {
+    "merchant_id": "M0057",
+    "category": "fashion",
+    "hour_bucket": "2026-03-01 12:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 26,
+      "n_confirmed_fraud": 10,
+      "n_false_positive": 16,
+      "fp_rate": 0.6153846153846154
+    }
+  },
+  {
+    "merchant_id": "M0116",
+    "category": "electronics",
+    "hour_bucket": "2026-03-01 13:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 35,
+      "n_confirmed_fraud": 12,
+      "n_false_positive": 23,
+      "fp_rate": 0.6571428571428571
+    }
+  },
+  {
+    "merchant_id": "M0042",
+    "category": "utilities",
+    "hour_bucket": "2026-03-01 13:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 26,
+      "n_confirmed_fraud": 9,
+      "n_false_positive": 17,
+      "fp_rate": 0.6538461538461539
+    }
+  },
+  {
+    "merchant_id": "M0116",
+    "category": "electronics",
+    "hour_bucket": "2026-03-01 14:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 36,
+      "n_confirmed_fraud": 13,
+      "n_false_positive": 23,
+      "fp_rate": 0.6388888888888888
+    }
+  },
+  {
+    "merchant_id": "M0057",
+    "category": "fashion",
+    "hour_bucket": "2026-03-01 14:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 27,
+      "n_confirmed_fraud": 11,
+      "n_false_positive": 16,
+      "fp_rate": 0.5925925925925926
+    }
+  },
+  {
+    "merchant_id": "M0042",
+    "category": "utilities",
+    "hour_bucket": "2026-03-01 14:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 27,
+      "n_confirmed_fraud": 9,
+      "n_false_positive": 18,
+      "fp_rate": 0.6666666666666666
+    }
+  },
+  {
+    "merchant_id": "M0116",
+    "category": "electronics",
+    "hour_bucket": "2026-03-01 15:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 37,
+      "n_confirmed_fraud": 14,
+      "n_false_positive": 23,
+      "fp_rate": 0.6216216216216216
+    }
+  },
+  {
+    "merchant_id": "M0021",
+    "category": "grocery",
+    "hour_bucket": "2026-03-01 19:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 24,
+      "n_confirmed_fraud": 8,
+      "n_false_positive": 16,
+      "fp_rate": 0.6666666666666666
+    }
+  },
+  {
+    "merchant_id": "M0021",
+    "category": "grocery",
+    "hour_bucket": "2026-03-01 20:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 25,
+      "n_confirmed_fraud": 9,
+      "n_false_positive": 16,
+      "fp_rate": 0.64
+    }
+  },
+  {
+    "merchant_id": "M0021",
+    "category": "grocery",
+    "hour_bucket": "2026-03-01 21:00:00",
+    "category_history_before_this_alert": {
+      "n_flags": 26,
+      "n_confirmed_fraud": 10,
+      "n_false_positive": 16,
+      "fp_rate": 0.6153846153846154
+    }
+  }
+]

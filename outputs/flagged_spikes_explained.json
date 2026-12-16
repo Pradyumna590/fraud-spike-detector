@@ -1,0 +1,5644 @@
+[
+  {
+    "merchant_id": "M0075",
+    "hour_bucket": "2026-02-18 00:00:00",
+    "true_label": 1,
+    "fraud_score": 0.9996964931488037,
+    "top_reasons": [
+      {
+        "feature": "unfamiliar_geo_frac",
+        "value": 0.846,
+        "shap_contribution": 3.9637,
+        "direction": "increased"
+      },
+      {
+        "feature": "count_zscore",
+        "value": 16.894,
+        "shap_contribution": 2.4579,
+        "direction": "increased"
+      },
+      {
+        "feature": "n_unique_geo",
+        "value": 11.0,
+        "shap_contribution": 1.6885,
+        "direction": "increased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0055",
+    "hour_bucket": "2026-02-18 00:00:00",
+    "true_label": 1,
+    "fraud_score": 0.766084611415863,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 5.326,
+        "shap_contribution": 3.6341,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_std",
+        "value": 17.481,
+        "shap_contribution": 2.048,
+        "direction": "increased"
+      },
+      {
+        "feature": "merchant_baseline_count_mean",
+        "value": 1.488,
+        "shap_contribution": -1.4519,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0058",
+    "hour_bucket": "2026-02-18 01:00:00",
+    "true_label": 0,
+    "fraud_score": 0.02622946910560131,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 3.996,
+        "shap_contribution": 2.8423,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_std",
+        "value": 634.208,
+        "shap_contribution": -1.7944,
+        "direction": "decreased"
+      },
+      {
+        "feature": "amount_zscore",
+        "value": -0.22,
+        "shap_contribution": -1.4581,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0055",
+    "hour_bucket": "2026-02-18 01:00:00",
+    "true_label": 1,
+    "fraud_score": 0.9967548251152039,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 6.594,
+        "shap_contribution": 3.6584,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_std",
+        "value": 15.411,
+        "shap_contribution": 2.968,
+        "direction": "increased"
+      },
+      {
+        "feature": "count_3h_slope",
+        "value": 6.667,
+        "shap_contribution": 1.5355,
+        "direction": "increased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0055",
+    "hour_bucket": "2026-02-18 02:00:00",
+    "true_label": 1,
+    "fraud_score": 0.9528484344482422,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 5.236,
+        "shap_contribution": 3.5517,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_std",
+        "value": 14.6,
+        "shap_contribution": 2.3349,
+        "direction": "increased"
+      },
+      {
+        "feature": "merchant_baseline_count_mean",
+        "value": 1.696,
+        "shap_contribution": -1.3479,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0056",
+    "hour_bucket": "2026-02-18 02:00:00",
+    "true_label": 0,
+    "fraud_score": 0.21280905604362488,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 4.413,
+        "shap_contribution": 3.2612,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_zscore",
+        "value": -0.445,
+        "shap_contribution": -2.0799,
+        "direction": "decreased"
+      },
+      {
+        "feature": "amount_std",
+        "value": 625.921,
+        "shap_contribution": -1.745,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0095",
+    "hour_bucket": "2026-02-18 03:00:00",
+    "true_label": 0,
+    "fraud_score": 0.3052254617214203,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 4.175,
+        "shap_contribution": 3.4644,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_mean",
+        "value": 90.857,
+        "shap_contribution": -1.6417,
+        "direction": "decreased"
+      },
+      {
+        "feature": "amount_sum",
+        "value": 817.71,
+        "shap_contribution": -1.4598,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0068",
+    "hour_bucket": "2026-02-18 04:00:00",
+    "true_label": 0,
+    "fraud_score": 0.9808093309402466,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 16.948,
+        "shap_contribution": 3.5169,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_zscore",
+        "value": 0.205,
+        "shap_contribution": -1.1433,
+        "direction": "decreased"
+      },
+      {
+        "feature": "merchant_baseline_count_mean",
+        "value": 1.589,
+        "shap_contribution": -1.0188,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0044",
+    "hour_bucket": "2026-02-18 07:00:00",
+    "true_label": 0,
+    "fraud_score": 0.031078429892659187,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 20.343,
+        "shap_contribution": 3.3411,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_std",
+        "value": 320.171,
+        "shap_contribution": -1.9446,
+        "direction": "decreased"
+      },
+      {
+        "feature": "amount_zscore",
+        "value": 0.342,
+        "shap_contribution": -1.5552,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0054",
+    "hour_bucket": "2026-02-18 07:00:00",
+    "true_label": 0,
+    "fraud_score": 0.4405534267425537,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 3.394,
+        "shap_contribution": 3.2457,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_std",
+        "value": 844.666,
+        "shap_contribution": -2.1851,
+        "direction": "decreased"
+      },
+      {
+        "feature": "amount_zscore",
+        "value": 0.253,
+        "shap_contribution": -1.2971,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0054",
+    "hour_bucket": "2026-02-18 08:00:00",
+    "true_label": 0,
+    "fraud_score": 0.8222330212593079,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 3.812,
+        "shap_contribution": 3.6315,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_std",
+        "value": 649.457,
+        "shap_contribution": -2.1598,
+        "direction": "decreased"
+      },
+      {
+        "feature": "count_3h_slope",
+        "value": 9.667,
+        "shap_contribution": 1.5056,
+        "direction": "increased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0044",
+    "hour_bucket": "2026-02-18 08:00:00",
+    "true_label": 0,
+    "fraud_score": 0.14409135282039642,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 13.412,
+        "shap_contribution": 3.462,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_std",
+        "value": 335.204,
+        "shap_contribution": -2.1109,
+        "direction": "decreased"
+      },
+      {
+        "feature": "count_3h_slope",
+        "value": 7.333,
+        "shap_contribution": 1.4523,
+        "direction": "increased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0035",
+    "hour_bucket": "2026-02-18 09:00:00",
+    "true_label": 0,
+    "fraud_score": 0.02351418137550354,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 3.728,
+        "shap_contribution": 2.9348,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_zscore",
+        "value": 0.035,
+        "shap_contribution": -1.7491,
+        "direction": "decreased"
+      },
+      {
+        "feature": "count_3h_slope",
+        "value": 1.667,
+        "shap_contribution": -1.1735,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0042",
+    "hour_bucket": "2026-02-18 12:00:00",
+    "true_label": 1,
+    "fraud_score": 0.9818601012229919,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 25.539,
+        "shap_contribution": 3.6101,
+        "direction": "increased"
+      },
+      {
+        "feature": "count_3h_slope",
+        "value": 12.0,
+        "shap_contribution": 2.0272,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_std",
+        "value": 259.338,
+        "shap_contribution": -1.2534,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0106",
+    "hour_bucket": "2026-02-18 12:00:00",
+    "true_label": 0,
+    "fraud_score": 0.5825193524360657,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 5.212,
+        "shap_contribution": 3.5762,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_std",
+        "value": 649.175,
+        "shap_contribution": -1.8653,
+        "direction": "decreased"
+      },
+      {
+        "feature": "amount_zscore",
+        "value": -0.076,
+        "shap_contribution": -1.0916,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0106",
+    "hour_bucket": "2026-02-18 13:00:00",
+    "true_label": 0,
+    "fraud_score": 0.8516390323638916,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 6.707,
+        "shap_contribution": 3.5296,
+        "direction": "increased"
+      },
+      {
+        "feature": "count_3h_slope",
+        "value": 7.667,
+        "shap_contribution": 1.8158,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_std",
+        "value": 476.296,
+        "shap_contribution": -1.5532,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0105",
+    "hour_bucket": "2026-02-18 15:00:00",
+    "true_label": 0,
+    "fraud_score": 0.5757471323013306,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 24.575,
+        "shap_contribution": 3.4927,
+        "direction": "increased"
+      },
+      {
+        "feature": "merchant_baseline_count_mean",
+        "value": 1.244,
+        "shap_contribution": -2.1006,
+        "direction": "decreased"
+      },
+      {
+        "feature": "amount_zscore",
+        "value": 0.06,
+        "shap_contribution": -1.0201,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0105",
+    "hour_bucket": "2026-02-18 16:00:00",
+    "true_label": 0,
+    "fraud_score": 0.15940363705158234,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 15.012,
+        "shap_contribution": 3.5063,
+        "direction": "increased"
+      },
+      {
+        "feature": "merchant_baseline_count_mean",
+        "value": 1.315,
+        "shap_contribution": -1.8286,
+        "direction": "decreased"
+      },
+      {
+        "feature": "amount_zscore",
+        "value": 0.102,
+        "shap_contribution": -1.0938,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0061",
+    "hour_bucket": "2026-02-19 01:00:00",
+    "true_label": 0,
+    "fraud_score": 0.49014145135879517,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 5.952,
+        "shap_contribution": 3.3598,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_zscore",
+        "value": -0.402,
+        "shap_contribution": -2.2379,
+        "direction": "decreased"
+      },
+      {
+        "feature": "count_3h_slope",
+        "value": 7.667,
+        "shap_contribution": 1.6871,
+        "direction": "increased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0061",
+    "hour_bucket": "2026-02-19 02:00:00",
+    "true_label": 0,
+    "fraud_score": 0.5276596546173096,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 5.377,
+        "shap_contribution": 3.3743,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_zscore",
+        "value": -0.562,
+        "shap_contribution": -2.2451,
+        "direction": "decreased"
+      },
+      {
+        "feature": "count_3h_slope",
+        "value": 7.667,
+        "shap_contribution": 1.7518,
+        "direction": "increased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0061",
+    "hour_bucket": "2026-02-19 03:00:00",
+    "true_label": 0,
+    "fraud_score": 0.6008617281913757,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 2.624,
+        "shap_contribution": 3.2851,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_std",
+        "value": 283.564,
+        "shap_contribution": -1.4592,
+        "direction": "decreased"
+      },
+      {
+        "feature": "amount_zscore",
+        "value": 0.384,
+        "shap_contribution": -1.1288,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0146",
+    "hour_bucket": "2026-02-19 03:00:00",
+    "true_label": 1,
+    "fraud_score": 0.9839231371879578,
+    "top_reasons": [
+      {
+        "feature": "unfamiliar_geo_frac",
+        "value": 0.962,
+        "shap_contribution": 4.6039,
+        "direction": "increased"
+      },
+      {
+        "feature": "n_unique_geo",
+        "value": 10.0,
+        "shap_contribution": 2.2445,
+        "direction": "increased"
+      },
+      {
+        "feature": "count_zscore",
+        "value": 18.722,
+        "shap_contribution": 1.8522,
+        "direction": "increased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0138",
+    "hour_bucket": "2026-02-19 03:00:00",
+    "true_label": 0,
+    "fraud_score": 0.03775610402226448,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 3.68,
+        "shap_contribution": 2.8551,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_std",
+        "value": 236.266,
+        "shap_contribution": -1.9972,
+        "direction": "decreased"
+      },
+      {
+        "feature": "amount_zscore",
+        "value": -0.083,
+        "shap_contribution": -1.4353,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0132",
+    "hour_bucket": "2026-02-19 04:00:00",
+    "true_label": 1,
+    "fraud_score": 0.9966149926185608,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 14.874,
+        "shap_contribution": 3.6658,
+        "direction": "increased"
+      },
+      {
+        "feature": "count_3h_slope",
+        "value": 9.667,
+        "shap_contribution": 2.1901,
+        "direction": "increased"
+      },
+      {
+        "feature": "n_unique_geo",
+        "value": 2.0,
+        "shap_contribution": -0.7428,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0132",
+    "hour_bucket": "2026-02-19 05:00:00",
+    "true_label": 1,
+    "fraud_score": 0.9827728271484375,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 5.307,
+        "shap_contribution": 3.5608,
+        "direction": "increased"
+      },
+      {
+        "feature": "count_3h_slope",
+        "value": 5.0,
+        "shap_contribution": 1.1281,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_zscore",
+        "value": -0.171,
+        "shap_contribution": -0.9502,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0132",
+    "hour_bucket": "2026-02-19 06:00:00",
+    "true_label": 1,
+    "fraud_score": 0.9591867327690125,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 4.882,
+        "shap_contribution": 3.5788,
+        "direction": "increased"
+      },
+      {
+        "feature": "count_3h_slope",
+        "value": 4.667,
+        "shap_contribution": 1.0141,
+        "direction": "increased"
+      },
+      {
+        "feature": "n_unique_geo",
+        "value": 2.0,
+        "shap_contribution": -0.7977,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0066",
+    "hour_bucket": "2026-02-19 10:00:00",
+    "true_label": 0,
+    "fraud_score": 0.8470937609672546,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 7.208,
+        "shap_contribution": 3.4305,
+        "direction": "increased"
+      },
+      {
+        "feature": "count_3h_slope",
+        "value": 7.333,
+        "shap_contribution": 1.7386,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_std",
+        "value": 2228.904,
+        "shap_contribution": -1.448,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0066",
+    "hour_bucket": "2026-02-19 11:00:00",
+    "true_label": 0,
+    "fraud_score": 0.7583388090133667,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 4.864,
+        "shap_contribution": 3.3489,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_std",
+        "value": 1318.194,
+        "shap_contribution": -1.4965,
+        "direction": "decreased"
+      },
+      {
+        "feature": "merchant_baseline_amount_mean",
+        "value": 4411.021,
+        "shap_contribution": -1.3449,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0070",
+    "hour_bucket": "2026-02-19 12:00:00",
+    "true_label": 1,
+    "fraud_score": 0.9856773614883423,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 37.973,
+        "shap_contribution": 3.5654,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_std",
+        "value": 43.757,
+        "shap_contribution": 2.5248,
+        "direction": "increased"
+      },
+      {
+        "feature": "merchant_baseline_count_mean",
+        "value": 1.351,
+        "shap_contribution": -1.7869,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0070",
+    "hour_bucket": "2026-02-19 13:00:00",
+    "true_label": 1,
+    "fraud_score": 0.9404852986335754,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 4.827,
+        "shap_contribution": 3.5377,
+        "direction": "increased"
+      },
+      {
+        "feature": "count_pct_change",
+        "value": -0.565,
+        "shap_contribution": 1.4783,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_std",
+        "value": 39.135,
+        "shap_contribution": 1.3566,
+        "direction": "increased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0070",
+    "hour_bucket": "2026-02-19 14:00:00",
+    "true_label": 1,
+    "fraud_score": 0.6608286499977112,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 6.09,
+        "shap_contribution": 3.5991,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_std",
+        "value": 53.533,
+        "shap_contribution": 1.3176,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_sum",
+        "value": 2396.76,
+        "shap_contribution": -1.1842,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0110",
+    "hour_bucket": "2026-02-19 15:00:00",
+    "true_label": 0,
+    "fraud_score": 0.06294112652540207,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 3.433,
+        "shap_contribution": 2.7753,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_zscore",
+        "value": 0.359,
+        "shap_contribution": -1.5899,
+        "direction": "decreased"
+      },
+      {
+        "feature": "tx_count",
+        "value": 7.0,
+        "shap_contribution": -1.0072,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0138",
+    "hour_bucket": "2026-02-19 19:00:00",
+    "true_label": 0,
+    "fraud_score": 0.052647948265075684,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 2.188,
+        "shap_contribution": 1.4519,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_zscore",
+        "value": -0.112,
+        "shap_contribution": -1.4073,
+        "direction": "decreased"
+      },
+      {
+        "feature": "tx_count",
+        "value": 7.0,
+        "shap_contribution": -1.1917,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0056",
+    "hour_bucket": "2026-02-19 20:00:00",
+    "true_label": 0,
+    "fraud_score": 0.05325597897171974,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 3.476,
+        "shap_contribution": 2.6695,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_zscore",
+        "value": -0.315,
+        "shap_contribution": -2.3043,
+        "direction": "decreased"
+      },
+      {
+        "feature": "amount_std",
+        "value": 973.359,
+        "shap_contribution": -1.6544,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0115",
+    "hour_bucket": "2026-02-20 00:00:00",
+    "true_label": 0,
+    "fraud_score": 0.020941132679581642,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 4.073,
+        "shap_contribution": 2.9218,
+        "direction": "increased"
+      },
+      {
+        "feature": "count_3h_slope",
+        "value": 1.667,
+        "shap_contribution": -1.5946,
+        "direction": "decreased"
+      },
+      {
+        "feature": "amount_zscore",
+        "value": -0.152,
+        "shap_contribution": -1.4939,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0076",
+    "hour_bucket": "2026-02-20 00:00:00",
+    "true_label": 1,
+    "fraud_score": 0.9784330129623413,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 50.847,
+        "shap_contribution": 3.4799,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_std",
+        "value": 71.785,
+        "shap_contribution": 1.2817,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_mean",
+        "value": 471.059,
+        "shap_contribution": -0.8736,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0142",
+    "hour_bucket": "2026-02-20 03:00:00",
+    "true_label": 0,
+    "fraud_score": 0.03317297250032425,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 3.701,
+        "shap_contribution": 3.0334,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_std",
+        "value": 300.226,
+        "shap_contribution": -2.0349,
+        "direction": "decreased"
+      },
+      {
+        "feature": "amount_zscore",
+        "value": 0.055,
+        "shap_contribution": -1.4426,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0135",
+    "hour_bucket": "2026-02-20 03:00:00",
+    "true_label": 0,
+    "fraud_score": 0.11381324380636215,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 20.819,
+        "shap_contribution": 3.4677,
+        "direction": "increased"
+      },
+      {
+        "feature": "merchant_baseline_count_mean",
+        "value": 1.22,
+        "shap_contribution": -2.0334,
+        "direction": "decreased"
+      },
+      {
+        "feature": "amount_pct_change",
+        "value": 0.2,
+        "shap_contribution": -1.5396,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0120",
+    "hour_bucket": "2026-02-20 04:00:00",
+    "true_label": 1,
+    "fraud_score": 0.8199647068977356,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 5.197,
+        "shap_contribution": 3.4805,
+        "direction": "increased"
+      },
+      {
+        "feature": "count_3h_slope",
+        "value": 8.0,
+        "shap_contribution": 1.852,
+        "direction": "increased"
+      },
+      {
+        "feature": "merchant_baseline_amount_mean",
+        "value": 4559.562,
+        "shap_contribution": -1.4443,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0135",
+    "hour_bucket": "2026-02-20 04:00:00",
+    "true_label": 0,
+    "fraud_score": 0.6901240348815918,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 18.817,
+        "shap_contribution": 3.5326,
+        "direction": "increased"
+      },
+      {
+        "feature": "merchant_baseline_count_mean",
+        "value": 1.28,
+        "shap_contribution": -2.4943,
+        "direction": "decreased"
+      },
+      {
+        "feature": "amount_std",
+        "value": 42.288,
+        "shap_contribution": 2.1372,
+        "direction": "increased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0120",
+    "hour_bucket": "2026-02-20 05:00:00",
+    "true_label": 1,
+    "fraud_score": 0.6699011921882629,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 5.002,
+        "shap_contribution": 3.4158,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_zscore",
+        "value": 0.51,
+        "shap_contribution": -1.9554,
+        "direction": "decreased"
+      },
+      {
+        "feature": "amount_std",
+        "value": 671.358,
+        "shap_contribution": -1.4766,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0120",
+    "hour_bucket": "2026-02-20 06:00:00",
+    "true_label": 1,
+    "fraud_score": 0.9588466286659241,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 5.383,
+        "shap_contribution": 3.4616,
+        "direction": "increased"
+      },
+      {
+        "feature": "count_3h_slope",
+        "value": 11.0,
+        "shap_contribution": 1.9266,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_std",
+        "value": 863.115,
+        "shap_contribution": -1.6478,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0047",
+    "hour_bucket": "2026-02-20 08:00:00",
+    "true_label": 1,
+    "fraud_score": 0.9985179305076599,
+    "top_reasons": [
+      {
+        "feature": "amount_zscore",
+        "value": 8.581,
+        "shap_contribution": 7.0416,
+        "direction": "increased"
+      },
+      {
+        "feature": "count_zscore",
+        "value": 4.1,
+        "shap_contribution": 1.9382,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_mean",
+        "value": 412.187,
+        "shap_contribution": -1.0235,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0109",
+    "hour_bucket": "2026-02-20 08:00:00",
+    "true_label": 0,
+    "fraud_score": 0.43678510189056396,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 9.648,
+        "shap_contribution": 3.4848,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_mean",
+        "value": 307.603,
+        "shap_contribution": -1.2982,
+        "direction": "decreased"
+      },
+      {
+        "feature": "count_3h_slope",
+        "value": 6.333,
+        "shap_contribution": 1.2764,
+        "direction": "increased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0109",
+    "hour_bucket": "2026-02-20 09:00:00",
+    "true_label": 0,
+    "fraud_score": 0.6855651140213013,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 6.507,
+        "shap_contribution": 3.5824,
+        "direction": "increased"
+      },
+      {
+        "feature": "merchant_baseline_count_mean",
+        "value": 1.548,
+        "shap_contribution": -1.2811,
+        "direction": "decreased"
+      },
+      {
+        "feature": "amount_mean",
+        "value": 293.932,
+        "shap_contribution": -1.0554,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0047",
+    "hour_bucket": "2026-02-20 09:00:00",
+    "true_label": 1,
+    "fraud_score": 0.9887568354606628,
+    "top_reasons": [
+      {
+        "feature": "amount_zscore",
+        "value": 15.562,
+        "shap_contribution": 7.4477,
+        "direction": "increased"
+      },
+      {
+        "feature": "count_pct_change",
+        "value": -0.571,
+        "shap_contribution": 1.4894,
+        "direction": "increased"
+      },
+      {
+        "feature": "count_3h_slope",
+        "value": -1.333,
+        "shap_contribution": -1.315,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0053",
+    "hour_bucket": "2026-02-20 10:00:00",
+    "true_label": 1,
+    "fraud_score": 0.9967644214630127,
+    "top_reasons": [
+      {
+        "feature": "amount_zscore",
+        "value": 43.333,
+        "shap_contribution": 7.3269,
+        "direction": "increased"
+      },
+      {
+        "feature": "count_zscore",
+        "value": 3.045,
+        "shap_contribution": 1.5884,
+        "direction": "increased"
+      },
+      {
+        "feature": "tx_count",
+        "value": 3.0,
+        "shap_contribution": -1.1977,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0029",
+    "hour_bucket": "2026-02-20 10:00:00",
+    "true_label": 0,
+    "fraud_score": 0.15201565623283386,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 13.936,
+        "shap_contribution": 3.5408,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_mean",
+        "value": 288.163,
+        "shap_contribution": -1.3833,
+        "direction": "decreased"
+      },
+      {
+        "feature": "merchant_baseline_count_mean",
+        "value": 1.607,
+        "shap_contribution": -0.972,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0029",
+    "hour_bucket": "2026-02-20 11:00:00",
+    "true_label": 0,
+    "fraud_score": 0.1794857531785965,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 11.736,
+        "shap_contribution": 3.5177,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_mean",
+        "value": 297.828,
+        "shap_contribution": -1.3532,
+        "direction": "decreased"
+      },
+      {
+        "feature": "amount_zscore",
+        "value": 0.007,
+        "shap_contribution": -0.9957,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0105",
+    "hour_bucket": "2026-02-20 11:00:00",
+    "true_label": 0,
+    "fraud_score": 0.8646906614303589,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 27.479,
+        "shap_contribution": 3.421,
+        "direction": "increased"
+      },
+      {
+        "feature": "merchant_baseline_count_mean",
+        "value": 1.399,
+        "shap_contribution": -1.2617,
+        "direction": "decreased"
+      },
+      {
+        "feature": "amount_zscore",
+        "value": 0.085,
+        "shap_contribution": -0.7836,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0053",
+    "hour_bucket": "2026-02-20 11:00:00",
+    "true_label": 1,
+    "fraud_score": 0.9897527694702148,
+    "top_reasons": [
+      {
+        "feature": "amount_zscore",
+        "value": 7.984,
+        "shap_contribution": 7.3105,
+        "direction": "increased"
+      },
+      {
+        "feature": "count_zscore",
+        "value": 2.947,
+        "shap_contribution": 1.7907,
+        "direction": "increased"
+      },
+      {
+        "feature": "tx_count",
+        "value": 3.0,
+        "shap_contribution": -1.1445,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0053",
+    "hour_bucket": "2026-02-20 12:00:00",
+    "true_label": 1,
+    "fraud_score": 0.9891392588615417,
+    "top_reasons": [
+      {
+        "feature": "amount_zscore",
+        "value": 7.827,
+        "shap_contribution": 7.3642,
+        "direction": "increased"
+      },
+      {
+        "feature": "count_zscore",
+        "value": 2.874,
+        "shap_contribution": 1.9353,
+        "direction": "increased"
+      },
+      {
+        "feature": "tx_count",
+        "value": 3.0,
+        "shap_contribution": -1.1233,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0029",
+    "hour_bucket": "2026-02-20 12:00:00",
+    "true_label": 0,
+    "fraud_score": 0.34919092059135437,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 9.234,
+        "shap_contribution": 3.5693,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_mean",
+        "value": 304.758,
+        "shap_contribution": -1.1248,
+        "direction": "decreased"
+      },
+      {
+        "feature": "merchant_baseline_count_mean",
+        "value": 1.762,
+        "shap_contribution": -0.9896,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0122",
+    "hour_bucket": "2026-02-20 12:00:00",
+    "true_label": 0,
+    "fraud_score": 0.020587362349033356,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 19.873,
+        "shap_contribution": 3.2195,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_std",
+        "value": 321.196,
+        "shap_contribution": -2.2964,
+        "direction": "decreased"
+      },
+      {
+        "feature": "amount_zscore",
+        "value": -0.32,
+        "shap_contribution": -2.0775,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0122",
+    "hour_bucket": "2026-02-20 13:00:00",
+    "true_label": 0,
+    "fraud_score": 0.5253613591194153,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 5.498,
+        "shap_contribution": 3.4415,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_std",
+        "value": 376.649,
+        "shap_contribution": -1.8968,
+        "direction": "decreased"
+      },
+      {
+        "feature": "amount_pct_change",
+        "value": 0.226,
+        "shap_contribution": -1.6631,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0122",
+    "hour_bucket": "2026-02-20 14:00:00",
+    "true_label": 0,
+    "fraud_score": 0.6322076916694641,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 5.487,
+        "shap_contribution": 3.4354,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_std",
+        "value": 426.546,
+        "shap_contribution": -2.0279,
+        "direction": "decreased"
+      },
+      {
+        "feature": "amount_max",
+        "value": 1560.98,
+        "shap_contribution": -0.7984,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0008",
+    "hour_bucket": "2026-02-20 16:00:00",
+    "true_label": 0,
+    "fraud_score": 0.021112501621246338,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 20.276,
+        "shap_contribution": 3.0782,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_std",
+        "value": 300.07,
+        "shap_contribution": -2.7529,
+        "direction": "decreased"
+      },
+      {
+        "feature": "merchant_baseline_count_mean",
+        "value": 1.756,
+        "shap_contribution": -1.2892,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0030",
+    "hour_bucket": "2026-02-20 17:00:00",
+    "true_label": 0,
+    "fraud_score": 0.19958101212978363,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 5.327,
+        "shap_contribution": 3.2382,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_mean",
+        "value": 247.757,
+        "shap_contribution": -1.2099,
+        "direction": "decreased"
+      },
+      {
+        "feature": "amount_zscore",
+        "value": -0.043,
+        "shap_contribution": -1.1468,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0004",
+    "hour_bucket": "2026-02-20 21:00:00",
+    "true_label": 0,
+    "fraud_score": 0.04758217930793762,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 2.765,
+        "shap_contribution": 2.6641,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_std",
+        "value": 258.3,
+        "shap_contribution": -1.4437,
+        "direction": "decreased"
+      },
+      {
+        "feature": "amount_zscore",
+        "value": 0.141,
+        "shap_contribution": -1.1707,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0125",
+    "hour_bucket": "2026-02-20 23:00:00",
+    "true_label": 0,
+    "fraud_score": 0.06942173838615417,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 4.007,
+        "shap_contribution": 3.2645,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_zscore",
+        "value": 0.455,
+        "shap_contribution": -1.933,
+        "direction": "decreased"
+      },
+      {
+        "feature": "amount_std",
+        "value": 981.824,
+        "shap_contribution": -1.5613,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0125",
+    "hour_bucket": "2026-02-21 02:00:00",
+    "true_label": 0,
+    "fraud_score": 0.951640248298645,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 19.458,
+        "shap_contribution": 3.5833,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_std",
+        "value": 750.642,
+        "shap_contribution": -1.7336,
+        "direction": "decreased"
+      },
+      {
+        "feature": "count_3h_slope",
+        "value": 9.0,
+        "shap_contribution": 1.6232,
+        "direction": "increased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0038",
+    "hour_bucket": "2026-02-21 03:00:00",
+    "true_label": 0,
+    "fraud_score": 0.03705519065260887,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 45.657,
+        "shap_contribution": 3.2194,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_mean",
+        "value": 51.239,
+        "shap_contribution": -2.3886,
+        "direction": "decreased"
+      },
+      {
+        "feature": "amount_std",
+        "value": 16.336,
+        "shap_contribution": 1.9001,
+        "direction": "increased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0138",
+    "hour_bucket": "2026-02-21 04:00:00",
+    "true_label": 0,
+    "fraud_score": 0.1374693661928177,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 2.625,
+        "shap_contribution": 2.7058,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_zscore",
+        "value": 0.571,
+        "shap_contribution": -2.2339,
+        "direction": "decreased"
+      },
+      {
+        "feature": "count_pct_change",
+        "value": 0.6,
+        "shap_contribution": -0.9159,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0000",
+    "hour_bucket": "2026-02-21 04:00:00",
+    "true_label": 0,
+    "fraud_score": 0.9484473466873169,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 70.141,
+        "shap_contribution": 3.4714,
+        "direction": "increased"
+      },
+      {
+        "feature": "merchant_baseline_count_mean",
+        "value": 1.458,
+        "shap_contribution": -1.1676,
+        "direction": "decreased"
+      },
+      {
+        "feature": "amount_std",
+        "value": 85.721,
+        "shap_contribution": 1.0555,
+        "direction": "increased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0038",
+    "hour_bucket": "2026-02-21 04:00:00",
+    "true_label": 0,
+    "fraud_score": 0.3040350675582886,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 9.593,
+        "shap_contribution": 3.1664,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_mean",
+        "value": 46.494,
+        "shap_contribution": -2.2893,
+        "direction": "decreased"
+      },
+      {
+        "feature": "merchant_baseline_count_mean",
+        "value": 1.482,
+        "shap_contribution": -1.6523,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0077",
+    "hour_bucket": "2026-02-21 10:00:00",
+    "true_label": 0,
+    "fraud_score": 0.028661536052823067,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 2.809,
+        "shap_contribution": 2.9992,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_std",
+        "value": 433.979,
+        "shap_contribution": -1.5647,
+        "direction": "decreased"
+      },
+      {
+        "feature": "amount_zscore",
+        "value": 0.135,
+        "shap_contribution": -1.2236,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0117",
+    "hour_bucket": "2026-02-21 10:00:00",
+    "true_label": 0,
+    "fraud_score": 0.5473580956459045,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 14.015,
+        "shap_contribution": 3.6419,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_mean",
+        "value": 292.033,
+        "shap_contribution": -1.4197,
+        "direction": "decreased"
+      },
+      {
+        "feature": "count_3h_slope",
+        "value": 6.667,
+        "shap_contribution": 1.2261,
+        "direction": "increased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0117",
+    "hour_bucket": "2026-02-21 11:00:00",
+    "true_label": 0,
+    "fraud_score": 0.6494268774986267,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 5.055,
+        "shap_contribution": 3.5109,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_mean",
+        "value": 278.142,
+        "shap_contribution": -1.1611,
+        "direction": "decreased"
+      },
+      {
+        "feature": "merchant_baseline_count_mean",
+        "value": 1.673,
+        "shap_contribution": -1.1371,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0025",
+    "hour_bucket": "2026-02-21 14:00:00",
+    "true_label": 1,
+    "fraud_score": 0.9712744355201721,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 38.904,
+        "shap_contribution": 3.6308,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_std",
+        "value": 51.611,
+        "shap_contribution": 1.5743,
+        "direction": "increased"
+      },
+      {
+        "feature": "count_3h_slope",
+        "value": 12.667,
+        "shap_contribution": 1.472,
+        "direction": "increased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0043",
+    "hour_bucket": "2026-02-21 14:00:00",
+    "true_label": 0,
+    "fraud_score": 0.029683368280529976,
+    "top_reasons": [
+      {
+        "feature": "merchant_baseline_amount_mean",
+        "value": 17973.294,
+        "shap_contribution": -1.7812,
+        "direction": "decreased"
+      },
+      {
+        "feature": "count_zscore",
+        "value": 0.518,
+        "shap_contribution": -1.7754,
+        "direction": "decreased"
+      },
+      {
+        "feature": "amount_zscore",
+        "value": 0.965,
+        "shap_contribution": -1.1011,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0131",
+    "hour_bucket": "2026-02-21 19:00:00",
+    "true_label": 0,
+    "fraud_score": 0.08527181297540665,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 3.018,
+        "shap_contribution": 3.0236,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_zscore",
+        "value": 0.273,
+        "shap_contribution": -1.429,
+        "direction": "decreased"
+      },
+      {
+        "feature": "amount_std",
+        "value": 1321.473,
+        "shap_contribution": -1.3878,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0074",
+    "hour_bucket": "2026-02-21 21:00:00",
+    "true_label": 0,
+    "fraud_score": 0.02462000772356987,
+    "top_reasons": [
+      {
+        "feature": "amount_zscore",
+        "value": 3.3,
+        "shap_contribution": 6.2142,
+        "direction": "increased"
+      },
+      {
+        "feature": "count_zscore",
+        "value": -0.269,
+        "shap_contribution": -4.7032,
+        "direction": "decreased"
+      },
+      {
+        "feature": "tx_count",
+        "value": 2.0,
+        "shap_contribution": -1.1002,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0021",
+    "hour_bucket": "2026-02-21 22:00:00",
+    "true_label": 0,
+    "fraud_score": 0.031016776338219643,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 3.103,
+        "shap_contribution": 2.6255,
+        "direction": "increased"
+      },
+      {
+        "feature": "merchant_baseline_amount_mean",
+        "value": 5772.772,
+        "shap_contribution": -2.2746,
+        "direction": "decreased"
+      },
+      {
+        "feature": "amount_zscore",
+        "value": 0.386,
+        "shap_contribution": -1.1937,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0135",
+    "hour_bucket": "2026-02-22 01:00:00",
+    "true_label": 0,
+    "fraud_score": 0.9848321080207825,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 15.126,
+        "shap_contribution": 3.5726,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_std",
+        "value": 44.006,
+        "shap_contribution": 2.2465,
+        "direction": "increased"
+      },
+      {
+        "feature": "merchant_baseline_count_mean",
+        "value": 1.375,
+        "shap_contribution": -1.72,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0084",
+    "hour_bucket": "2026-02-22 01:00:00",
+    "true_label": 1,
+    "fraud_score": 0.8592658638954163,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 10.614,
+        "shap_contribution": 3.5053,
+        "direction": "increased"
+      },
+      {
+        "feature": "merchant_baseline_count_mean",
+        "value": 1.363,
+        "shap_contribution": -2.2121,
+        "direction": "decreased"
+      },
+      {
+        "feature": "count_3h_slope",
+        "value": 6.333,
+        "shap_contribution": 1.6446,
+        "direction": "increased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0135",
+    "hour_bucket": "2026-02-22 02:00:00",
+    "true_label": 0,
+    "fraud_score": 0.9930777549743652,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 8.117,
+        "shap_contribution": 3.5668,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_std",
+        "value": 39.613,
+        "shap_contribution": 2.1793,
+        "direction": "increased"
+      },
+      {
+        "feature": "merchant_baseline_count_mean",
+        "value": 1.518,
+        "shap_contribution": -1.3541,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0084",
+    "hour_bucket": "2026-02-22 02:00:00",
+    "true_label": 1,
+    "fraud_score": 0.8574733734130859,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 11.689,
+        "shap_contribution": 3.5915,
+        "direction": "increased"
+      },
+      {
+        "feature": "count_3h_slope",
+        "value": 9.0,
+        "shap_contribution": 1.576,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_zscore",
+        "value": 0.244,
+        "shap_contribution": -1.5085,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0037",
+    "hour_bucket": "2026-02-22 03:00:00",
+    "true_label": 0,
+    "fraud_score": 0.1576431542634964,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 13.206,
+        "shap_contribution": 3.0717,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_mean",
+        "value": 44.621,
+        "shap_contribution": -2.0037,
+        "direction": "decreased"
+      },
+      {
+        "feature": "amount_std",
+        "value": 15.567,
+        "shap_contribution": 1.8518,
+        "direction": "increased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0063",
+    "hour_bucket": "2026-02-22 07:00:00",
+    "true_label": 1,
+    "fraud_score": 0.9982319474220276,
+    "top_reasons": [
+      {
+        "feature": "unfamiliar_geo_frac",
+        "value": 0.786,
+        "shap_contribution": 4.8137,
+        "direction": "increased"
+      },
+      {
+        "feature": "count_zscore",
+        "value": 10.554,
+        "shap_contribution": 2.3911,
+        "direction": "increased"
+      },
+      {
+        "feature": "n_unique_geo",
+        "value": 8.0,
+        "shap_contribution": 2.03,
+        "direction": "increased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0102",
+    "hour_bucket": "2026-02-22 08:00:00",
+    "true_label": 0,
+    "fraud_score": 0.02152317948639393,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 2.849,
+        "shap_contribution": 2.259,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_std",
+        "value": 412.992,
+        "shap_contribution": -1.8241,
+        "direction": "decreased"
+      },
+      {
+        "feature": "amount_zscore",
+        "value": -0.115,
+        "shap_contribution": -1.4298,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0087",
+    "hour_bucket": "2026-02-22 13:00:00",
+    "true_label": 1,
+    "fraud_score": 0.4661748707294464,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 6.105,
+        "shap_contribution": 3.5985,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_mean",
+        "value": 262.15,
+        "shap_contribution": -1.6332,
+        "direction": "decreased"
+      },
+      {
+        "feature": "count_3h_slope",
+        "value": 11.333,
+        "shap_contribution": 1.4205,
+        "direction": "increased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0044",
+    "hour_bucket": "2026-02-22 13:00:00",
+    "true_label": 1,
+    "fraud_score": 0.9986708164215088,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 16.569,
+        "shap_contribution": 3.7085,
+        "direction": "increased"
+      },
+      {
+        "feature": "count_3h_slope",
+        "value": 12.667,
+        "shap_contribution": 1.8596,
+        "direction": "increased"
+      },
+      {
+        "feature": "tx_count",
+        "value": 40.0,
+        "shap_contribution": 1.2104,
+        "direction": "increased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0044",
+    "hour_bucket": "2026-02-22 14:00:00",
+    "true_label": 1,
+    "fraud_score": 0.9980869293212891,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 12.293,
+        "shap_contribution": 3.5025,
+        "direction": "increased"
+      },
+      {
+        "feature": "count_3h_slope",
+        "value": 15.667,
+        "shap_contribution": 1.1272,
+        "direction": "increased"
+      },
+      {
+        "feature": "tx_count",
+        "value": 48.0,
+        "shap_contribution": 1.1068,
+        "direction": "increased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0087",
+    "hour_bucket": "2026-02-22 14:00:00",
+    "true_label": 1,
+    "fraud_score": 0.9794096946716309,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 7.82,
+        "shap_contribution": 3.4144,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_std",
+        "value": 60.213,
+        "shap_contribution": 1.5198,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_mean",
+        "value": 249.651,
+        "shap_contribution": -1.2288,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0047",
+    "hour_bucket": "2026-02-22 15:00:00",
+    "true_label": 0,
+    "fraud_score": 0.8814814686775208,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 15.218,
+        "shap_contribution": 3.5869,
+        "direction": "increased"
+      },
+      {
+        "feature": "count_3h_slope",
+        "value": 6.333,
+        "shap_contribution": 1.4242,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_sum",
+        "value": 2606.01,
+        "shap_contribution": -1.2924,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0047",
+    "hour_bucket": "2026-02-22 16:00:00",
+    "true_label": 0,
+    "fraud_score": 0.9331849813461304,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 10.341,
+        "shap_contribution": 3.5802,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_std",
+        "value": 43.263,
+        "shap_contribution": 1.6105,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_sum",
+        "value": 2694.53,
+        "shap_contribution": -1.3203,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0047",
+    "hour_bucket": "2026-02-22 17:00:00",
+    "true_label": 0,
+    "fraud_score": 0.9591051340103149,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 6.393,
+        "shap_contribution": 3.5873,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_std",
+        "value": 42.446,
+        "shap_contribution": 1.5188,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_sum",
+        "value": 2222.24,
+        "shap_contribution": -1.2347,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0017",
+    "hour_bucket": "2026-02-22 19:00:00",
+    "true_label": 0,
+    "fraud_score": 0.026062136515975,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 4.285,
+        "shap_contribution": 3.0509,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_zscore",
+        "value": 0.815,
+        "shap_contribution": -2.2783,
+        "direction": "decreased"
+      },
+      {
+        "feature": "n_unique_geo",
+        "value": 2.0,
+        "shap_contribution": -0.9685,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0018",
+    "hour_bucket": "2026-02-22 23:00:00",
+    "true_label": 0,
+    "fraud_score": 0.025476740673184395,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 2.808,
+        "shap_contribution": 2.9793,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_zscore",
+        "value": 0.671,
+        "shap_contribution": -2.038,
+        "direction": "decreased"
+      },
+      {
+        "feature": "amount_std",
+        "value": 522.648,
+        "shap_contribution": -1.2031,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0060",
+    "hour_bucket": "2026-02-23 01:00:00",
+    "true_label": 0,
+    "fraud_score": 0.9469100832939148,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 16.764,
+        "shap_contribution": 3.159,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_std",
+        "value": 245.154,
+        "shap_contribution": -1.8587,
+        "direction": "decreased"
+      },
+      {
+        "feature": "count_3h_slope",
+        "value": 7.333,
+        "shap_contribution": 1.5948,
+        "direction": "increased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0066",
+    "hour_bucket": "2026-02-23 03:00:00",
+    "true_label": 0,
+    "fraud_score": 0.019982561469078064,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 2.294,
+        "shap_contribution": 2.201,
+        "direction": "increased"
+      },
+      {
+        "feature": "merchant_baseline_amount_mean",
+        "value": 4435.676,
+        "shap_contribution": -1.414,
+        "direction": "decreased"
+      },
+      {
+        "feature": "amount_zscore",
+        "value": 0.168,
+        "shap_contribution": -1.3392,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0062",
+    "hour_bucket": "2026-02-23 04:00:00",
+    "true_label": 0,
+    "fraud_score": 0.021488390862941742,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 3.14,
+        "shap_contribution": 2.9716,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_zscore",
+        "value": 0.71,
+        "shap_contribution": -2.1214,
+        "direction": "decreased"
+      },
+      {
+        "feature": "amount_std",
+        "value": 343.104,
+        "shap_contribution": -1.617,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0043",
+    "hour_bucket": "2026-02-23 04:00:00",
+    "true_label": 0,
+    "fraud_score": 0.2595251202583313,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 2.589,
+        "shap_contribution": 2.1925,
+        "direction": "increased"
+      },
+      {
+        "feature": "merchant_baseline_amount_mean",
+        "value": 17958.207,
+        "shap_contribution": -1.9054,
+        "direction": "decreased"
+      },
+      {
+        "feature": "merchant_baseline_count_mean",
+        "value": 36.869,
+        "shap_contribution": -1.2964,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0043",
+    "hour_bucket": "2026-02-23 05:00:00",
+    "true_label": 0,
+    "fraud_score": 0.027832867577672005,
+    "top_reasons": [
+      {
+        "feature": "merchant_baseline_amount_mean",
+        "value": 17955.587,
+        "shap_contribution": -2.0605,
+        "direction": "decreased"
+      },
+      {
+        "feature": "amount_zscore",
+        "value": -1.063,
+        "shap_contribution": -2.0147,
+        "direction": "decreased"
+      },
+      {
+        "feature": "tx_count",
+        "value": 44.0,
+        "shap_contribution": 1.5268,
+        "direction": "increased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0016",
+    "hour_bucket": "2026-02-23 07:00:00",
+    "true_label": 0,
+    "fraud_score": 0.8616158366203308,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 36.707,
+        "shap_contribution": 3.5353,
+        "direction": "increased"
+      },
+      {
+        "feature": "merchant_baseline_count_mean",
+        "value": 1.315,
+        "shap_contribution": -1.7273,
+        "direction": "decreased"
+      },
+      {
+        "feature": "count_3h_slope",
+        "value": 7.333,
+        "shap_contribution": 1.2777,
+        "direction": "increased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0043",
+    "hour_bucket": "2026-02-23 07:00:00",
+    "true_label": 0,
+    "fraud_score": 0.028921103104948997,
+    "top_reasons": [
+      {
+        "feature": "tx_count",
+        "value": 41.0,
+        "shap_contribution": 1.8336,
+        "direction": "increased"
+      },
+      {
+        "feature": "merchant_baseline_amount_mean",
+        "value": 17953.337,
+        "shap_contribution": -1.6979,
+        "direction": "decreased"
+      },
+      {
+        "feature": "amount_zscore",
+        "value": -0.269,
+        "shap_contribution": -1.4581,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0016",
+    "hour_bucket": "2026-02-23 08:00:00",
+    "true_label": 0,
+    "fraud_score": 0.45749908685684204,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 13.278,
+        "shap_contribution": 3.5472,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_mean",
+        "value": 174.859,
+        "shap_contribution": -1.5548,
+        "direction": "decreased"
+      },
+      {
+        "feature": "count_3h_slope",
+        "value": 7.667,
+        "shap_contribution": 1.3569,
+        "direction": "increased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0052",
+    "hour_bucket": "2026-02-23 09:00:00",
+    "true_label": 1,
+    "fraud_score": 0.9983944296836853,
+    "top_reasons": [
+      {
+        "feature": "amount_zscore",
+        "value": 16.042,
+        "shap_contribution": 7.9749,
+        "direction": "increased"
+      },
+      {
+        "feature": "tx_count",
+        "value": 2.0,
+        "shap_contribution": -1.1465,
+        "direction": "decreased"
+      },
+      {
+        "feature": "count_zscore",
+        "value": 0.136,
+        "shap_contribution": -1.1035,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0052",
+    "hour_bucket": "2026-02-23 10:00:00",
+    "true_label": 1,
+    "fraud_score": 0.9995361566543579,
+    "top_reasons": [
+      {
+        "feature": "amount_zscore",
+        "value": 11.455,
+        "shap_contribution": 8.0519,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_std",
+        "value": 537.381,
+        "shap_contribution": -0.9943,
+        "direction": "decreased"
+      },
+      {
+        "feature": "count_pct_change",
+        "value": 2.5,
+        "shap_contribution": -0.7136,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0052",
+    "hour_bucket": "2026-02-23 11:00:00",
+    "true_label": 1,
+    "fraud_score": 0.9996053576469421,
+    "top_reasons": [
+      {
+        "feature": "amount_zscore",
+        "value": 7.938,
+        "shap_contribution": 8.1391,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_std",
+        "value": 396.518,
+        "shap_contribution": -0.7,
+        "direction": "decreased"
+      },
+      {
+        "feature": "merchant_baseline_count_mean",
+        "value": 1.619,
+        "shap_contribution": -0.579,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0021",
+    "hour_bucket": "2026-02-23 13:00:00",
+    "true_label": 0,
+    "fraud_score": 0.034920502454042435,
+    "top_reasons": [
+      {
+        "feature": "amount_zscore",
+        "value": -0.539,
+        "shap_contribution": -2.4473,
+        "direction": "decreased"
+      },
+      {
+        "feature": "count_zscore",
+        "value": 2.498,
+        "shap_contribution": 2.2748,
+        "direction": "increased"
+      },
+      {
+        "feature": "merchant_baseline_amount_mean",
+        "value": 5816.177,
+        "shap_contribution": -2.1071,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0020",
+    "hour_bucket": "2026-02-23 15:00:00",
+    "true_label": 0,
+    "fraud_score": 0.1097974181175232,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 35.699,
+        "shap_contribution": 3.1157,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_mean",
+        "value": 352.51,
+        "shap_contribution": -1.858,
+        "direction": "decreased"
+      },
+      {
+        "feature": "amount_zscore",
+        "value": -0.266,
+        "shap_contribution": -1.7989,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0002",
+    "hour_bucket": "2026-02-23 17:00:00",
+    "true_label": 1,
+    "fraud_score": 0.9998843669891357,
+    "top_reasons": [
+      {
+        "feature": "amount_zscore",
+        "value": 17.853,
+        "shap_contribution": 6.6049,
+        "direction": "increased"
+      },
+      {
+        "feature": "count_zscore",
+        "value": 6.761,
+        "shap_contribution": 1.9102,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_mean",
+        "value": 10850.957,
+        "shap_contribution": 0.7774,
+        "direction": "increased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0002",
+    "hour_bucket": "2026-02-23 18:00:00",
+    "true_label": 1,
+    "fraud_score": 0.9998505115509033,
+    "top_reasons": [
+      {
+        "feature": "amount_zscore",
+        "value": 10.959,
+        "shap_contribution": 5.9646,
+        "direction": "increased"
+      },
+      {
+        "feature": "count_zscore",
+        "value": 4.277,
+        "shap_contribution": 1.8578,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_mean",
+        "value": 11304.063,
+        "shap_contribution": 0.8229,
+        "direction": "increased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0002",
+    "hour_bucket": "2026-02-23 19:00:00",
+    "true_label": 0,
+    "fraud_score": 0.0833231508731842,
+    "top_reasons": [
+      {
+        "feature": "amount_pct_change",
+        "value": -0.871,
+        "shap_contribution": 3.0323,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_zscore",
+        "value": -0.153,
+        "shap_contribution": -1.3483,
+        "direction": "decreased"
+      },
+      {
+        "feature": "tx_count",
+        "value": 3.0,
+        "shap_contribution": -1.0708,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0134",
+    "hour_bucket": "2026-02-23 19:00:00",
+    "true_label": 1,
+    "fraud_score": 0.99910968542099,
+    "top_reasons": [
+      {
+        "feature": "unfamiliar_geo_frac",
+        "value": 1.0,
+        "shap_contribution": 5.1714,
+        "direction": "increased"
+      },
+      {
+        "feature": "count_zscore",
+        "value": 4.626,
+        "shap_contribution": 2.4864,
+        "direction": "increased"
+      },
+      {
+        "feature": "n_unique_geo",
+        "value": 9.0,
+        "shap_contribution": 2.0124,
+        "direction": "increased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0138",
+    "hour_bucket": "2026-02-23 19:00:00",
+    "true_label": 0,
+    "fraud_score": 0.03141048178076744,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 2.624,
+        "shap_contribution": 2.2282,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_std",
+        "value": 243.059,
+        "shap_contribution": -2.0247,
+        "direction": "decreased"
+      },
+      {
+        "feature": "amount_zscore",
+        "value": 0.077,
+        "shap_contribution": -1.2894,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0134",
+    "hour_bucket": "2026-02-23 20:00:00",
+    "true_label": 1,
+    "fraud_score": 0.9974930286407471,
+    "top_reasons": [
+      {
+        "feature": "unfamiliar_geo_frac",
+        "value": 1.0,
+        "shap_contribution": 5.8529,
+        "direction": "increased"
+      },
+      {
+        "feature": "n_unique_geo",
+        "value": 4.0,
+        "shap_contribution": 2.2776,
+        "direction": "increased"
+      },
+      {
+        "feature": "count_pct_change",
+        "value": -0.462,
+        "shap_contribution": 1.249,
+        "direction": "increased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0115",
+    "hour_bucket": "2026-02-23 20:00:00",
+    "true_label": 0,
+    "fraud_score": 0.03477836027741432,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 3.244,
+        "shap_contribution": 2.7768,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_zscore",
+        "value": 0.176,
+        "shap_contribution": -1.3558,
+        "direction": "decreased"
+      },
+      {
+        "feature": "tx_count",
+        "value": 7.0,
+        "shap_contribution": -1.3148,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0144",
+    "hour_bucket": "2026-02-24 00:00:00",
+    "true_label": 1,
+    "fraud_score": 0.999889612197876,
+    "top_reasons": [
+      {
+        "feature": "unfamiliar_geo_frac",
+        "value": 0.875,
+        "shap_contribution": 4.6496,
+        "direction": "increased"
+      },
+      {
+        "feature": "count_zscore",
+        "value": 3.816,
+        "shap_contribution": 2.3645,
+        "direction": "increased"
+      },
+      {
+        "feature": "n_unique_geo",
+        "value": 8.0,
+        "shap_contribution": 1.8923,
+        "direction": "increased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0059",
+    "hour_bucket": "2026-02-24 01:00:00",
+    "true_label": 0,
+    "fraud_score": 0.034557562321424484,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 5.468,
+        "shap_contribution": 2.8992,
+        "direction": "increased"
+      },
+      {
+        "feature": "merchant_baseline_count_mean",
+        "value": 13.071,
+        "shap_contribution": -2.2099,
+        "direction": "decreased"
+      },
+      {
+        "feature": "amount_mean",
+        "value": 48.117,
+        "shap_contribution": -2.1729,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0054",
+    "hour_bucket": "2026-02-24 02:00:00",
+    "true_label": 1,
+    "fraud_score": 0.9995043277740479,
+    "top_reasons": [
+      {
+        "feature": "amount_zscore",
+        "value": 12.232,
+        "shap_contribution": 7.7618,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_mean",
+        "value": 10148.234,
+        "shap_contribution": 1.0383,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_std",
+        "value": 1419.521,
+        "shap_contribution": -0.871,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0039",
+    "hour_bucket": "2026-02-24 02:00:00",
+    "true_label": 0,
+    "fraud_score": 0.5941226482391357,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 23.449,
+        "shap_contribution": 3.551,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_pct_change",
+        "value": 0.279,
+        "shap_contribution": -1.8677,
+        "direction": "decreased"
+      },
+      {
+        "feature": "merchant_baseline_count_mean",
+        "value": 1.571,
+        "shap_contribution": -1.4036,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0059",
+    "hour_bucket": "2026-02-24 02:00:00",
+    "true_label": 0,
+    "fraud_score": 0.1127469539642334,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 5.029,
+        "shap_contribution": 3.0281,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_mean",
+        "value": 49.763,
+        "shap_contribution": -2.4261,
+        "direction": "decreased"
+      },
+      {
+        "feature": "merchant_baseline_count_mean",
+        "value": 13.214,
+        "shap_contribution": -2.391,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0084",
+    "hour_bucket": "2026-02-24 03:00:00",
+    "true_label": 0,
+    "fraud_score": 0.040787775069475174,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 9.612,
+        "shap_contribution": 3.4587,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_std",
+        "value": 417.741,
+        "shap_contribution": -2.4456,
+        "direction": "decreased"
+      },
+      {
+        "feature": "amount_pct_change",
+        "value": 0.474,
+        "shap_contribution": -2.1754,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0039",
+    "hour_bucket": "2026-02-24 03:00:00",
+    "true_label": 0,
+    "fraud_score": 0.9211875200271606,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 12.51,
+        "shap_contribution": 3.6021,
+        "direction": "increased"
+      },
+      {
+        "feature": "count_3h_slope",
+        "value": 6.333,
+        "shap_contribution": 1.5458,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_zscore",
+        "value": -0.197,
+        "shap_contribution": -1.2456,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0091",
+    "hour_bucket": "2026-02-24 04:00:00",
+    "true_label": 1,
+    "fraud_score": 0.9968305230140686,
+    "top_reasons": [
+      {
+        "feature": "unfamiliar_geo_frac",
+        "value": 1.0,
+        "shap_contribution": 5.7076,
+        "direction": "increased"
+      },
+      {
+        "feature": "n_unique_geo",
+        "value": 6.0,
+        "shap_contribution": 2.0862,
+        "direction": "increased"
+      },
+      {
+        "feature": "count_zscore",
+        "value": 2.466,
+        "shap_contribution": 1.782,
+        "direction": "increased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0039",
+    "hour_bucket": "2026-02-24 04:00:00",
+    "true_label": 0,
+    "fraud_score": 0.950800895690918,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 6.734,
+        "shap_contribution": 3.4149,
+        "direction": "increased"
+      },
+      {
+        "feature": "merchant_baseline_count_mean",
+        "value": 1.804,
+        "shap_contribution": -1.3471,
+        "direction": "decreased"
+      },
+      {
+        "feature": "n_unique_geo",
+        "value": 2.0,
+        "shap_contribution": -0.9341,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0084",
+    "hour_bucket": "2026-02-24 04:00:00",
+    "true_label": 0,
+    "fraud_score": 0.4411865770816803,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 5.045,
+        "shap_contribution": 3.488,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_std",
+        "value": 391.691,
+        "shap_contribution": -1.9871,
+        "direction": "decreased"
+      },
+      {
+        "feature": "merchant_baseline_count_mean",
+        "value": 1.81,
+        "shap_contribution": -1.7431,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0091",
+    "hour_bucket": "2026-02-24 05:00:00",
+    "true_label": 1,
+    "fraud_score": 0.9980766773223877,
+    "top_reasons": [
+      {
+        "feature": "unfamiliar_geo_frac",
+        "value": 0.9,
+        "shap_contribution": 5.7822,
+        "direction": "increased"
+      },
+      {
+        "feature": "count_zscore",
+        "value": 2.738,
+        "shap_contribution": 2.0591,
+        "direction": "increased"
+      },
+      {
+        "feature": "n_unique_geo",
+        "value": 7.0,
+        "shap_contribution": 1.9754,
+        "direction": "increased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0004",
+    "hour_bucket": "2026-02-24 05:00:00",
+    "true_label": 0,
+    "fraud_score": 0.14552533626556396,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 2.708,
+        "shap_contribution": 2.5263,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_zscore",
+        "value": 0.24,
+        "shap_contribution": -1.3086,
+        "direction": "decreased"
+      },
+      {
+        "feature": "count_pct_change",
+        "value": 0.667,
+        "shap_contribution": -0.8405,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0138",
+    "hour_bucket": "2026-02-24 05:00:00",
+    "true_label": 0,
+    "fraud_score": 0.8138415217399597,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 4.726,
+        "shap_contribution": 3.4959,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_zscore",
+        "value": 0.414,
+        "shap_contribution": -1.8267,
+        "direction": "decreased"
+      },
+      {
+        "feature": "count_pct_change",
+        "value": 3.0,
+        "shap_contribution": -0.8435,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0138",
+    "hour_bucket": "2026-02-24 06:00:00",
+    "true_label": 0,
+    "fraud_score": 0.5623697638511658,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 6.448,
+        "shap_contribution": 3.4564,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_zscore",
+        "value": -0.286,
+        "shap_contribution": -2.5253,
+        "direction": "decreased"
+      },
+      {
+        "feature": "count_3h_slope",
+        "value": 4.667,
+        "shap_contribution": 0.772,
+        "direction": "increased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0104",
+    "hour_bucket": "2026-02-24 08:00:00",
+    "true_label": 0,
+    "fraud_score": 0.9349936842918396,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 26.806,
+        "shap_contribution": 3.6273,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_sum",
+        "value": 1775.46,
+        "shap_contribution": -1.8086,
+        "direction": "decreased"
+      },
+      {
+        "feature": "amount_mean",
+        "value": 52.219,
+        "shap_contribution": -1.7956,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0063",
+    "hour_bucket": "2026-02-24 11:00:00",
+    "true_label": 0,
+    "fraud_score": 0.08600948750972748,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 7.593,
+        "shap_contribution": 3.3967,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_std",
+        "value": 664.091,
+        "shap_contribution": -1.8868,
+        "direction": "decreased"
+      },
+      {
+        "feature": "amount_pct_change",
+        "value": 2.289,
+        "shap_contribution": -1.2485,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0020",
+    "hour_bucket": "2026-02-24 11:00:00",
+    "true_label": 1,
+    "fraud_score": 0.9984787106513977,
+    "top_reasons": [
+      {
+        "feature": "unfamiliar_geo_frac",
+        "value": 0.571,
+        "shap_contribution": 7.2508,
+        "direction": "increased"
+      },
+      {
+        "feature": "n_unique_geo",
+        "value": 4.0,
+        "shap_contribution": 2.5772,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_zscore",
+        "value": 0.497,
+        "shap_contribution": -1.4454,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0005",
+    "hour_bucket": "2026-02-24 12:00:00",
+    "true_label": 1,
+    "fraud_score": 0.9989763498306274,
+    "top_reasons": [
+      {
+        "feature": "unfamiliar_geo_frac",
+        "value": 0.636,
+        "shap_contribution": 5.6639,
+        "direction": "increased"
+      },
+      {
+        "feature": "n_unique_geo",
+        "value": 6.0,
+        "shap_contribution": 2.8874,
+        "direction": "increased"
+      },
+      {
+        "feature": "count_zscore",
+        "value": 3.572,
+        "shap_contribution": 2.2554,
+        "direction": "increased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0063",
+    "hour_bucket": "2026-02-24 12:00:00",
+    "true_label": 0,
+    "fraud_score": 0.3268546164035797,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 5.937,
+        "shap_contribution": 3.483,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_std",
+        "value": 551.576,
+        "shap_contribution": -1.979,
+        "direction": "decreased"
+      },
+      {
+        "feature": "amount_zscore",
+        "value": 0.097,
+        "shap_contribution": -1.0251,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0020",
+    "hour_bucket": "2026-02-24 12:00:00",
+    "true_label": 1,
+    "fraud_score": 0.9995391368865967,
+    "top_reasons": [
+      {
+        "feature": "unfamiliar_geo_frac",
+        "value": 0.875,
+        "shap_contribution": 7.8015,
+        "direction": "increased"
+      },
+      {
+        "feature": "n_unique_geo",
+        "value": 6.0,
+        "shap_contribution": 2.6026,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_zscore",
+        "value": -0.905,
+        "shap_contribution": -1.3553,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0063",
+    "hour_bucket": "2026-02-24 13:00:00",
+    "true_label": 0,
+    "fraud_score": 0.12918666005134583,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 4.267,
+        "shap_contribution": 3.4162,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_std",
+        "value": 282.075,
+        "shap_contribution": -1.4078,
+        "direction": "decreased"
+      },
+      {
+        "feature": "amount_zscore",
+        "value": -0.069,
+        "shap_contribution": -1.3175,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0005",
+    "hour_bucket": "2026-02-24 13:00:00",
+    "true_label": 1,
+    "fraud_score": 0.9992151260375977,
+    "top_reasons": [
+      {
+        "feature": "unfamiliar_geo_frac",
+        "value": 0.538,
+        "shap_contribution": 5.0824,
+        "direction": "increased"
+      },
+      {
+        "feature": "n_unique_geo",
+        "value": 6.0,
+        "shap_contribution": 2.5166,
+        "direction": "increased"
+      },
+      {
+        "feature": "count_zscore",
+        "value": 4.439,
+        "shap_contribution": 2.494,
+        "direction": "increased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0005",
+    "hour_bucket": "2026-02-24 14:00:00",
+    "true_label": 1,
+    "fraud_score": 0.9973830580711365,
+    "top_reasons": [
+      {
+        "feature": "unfamiliar_geo_frac",
+        "value": 0.333,
+        "shap_contribution": 3.451,
+        "direction": "increased"
+      },
+      {
+        "feature": "count_zscore",
+        "value": 5.139,
+        "shap_contribution": 3.3997,
+        "direction": "increased"
+      },
+      {
+        "feature": "n_unique_geo",
+        "value": 5.0,
+        "shap_contribution": 2.2001,
+        "direction": "increased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0017",
+    "hour_bucket": "2026-02-24 14:00:00",
+    "true_label": 0,
+    "fraud_score": 0.25105494260787964,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 9.841,
+        "shap_contribution": 3.3863,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_zscore",
+        "value": 0.657,
+        "shap_contribution": -2.0144,
+        "direction": "decreased"
+      },
+      {
+        "feature": "amount_mean",
+        "value": 334.294,
+        "shap_contribution": -1.2628,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0135",
+    "hour_bucket": "2026-02-25 02:00:00",
+    "true_label": 0,
+    "fraud_score": 0.9964134097099304,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 8.956,
+        "shap_contribution": 3.5963,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_std",
+        "value": 44.881,
+        "shap_contribution": 2.1651,
+        "direction": "increased"
+      },
+      {
+        "feature": "count_3h_slope",
+        "value": 8.667,
+        "shap_contribution": 1.405,
+        "direction": "increased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0135",
+    "hour_bucket": "2026-02-25 03:00:00",
+    "true_label": 0,
+    "fraud_score": 0.9971674084663391,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 5.291,
+        "shap_contribution": 3.5265,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_std",
+        "value": 44.643,
+        "shap_contribution": 2.0543,
+        "direction": "increased"
+      },
+      {
+        "feature": "count_3h_slope",
+        "value": 6.0,
+        "shap_contribution": 1.3698,
+        "direction": "increased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0102",
+    "hour_bucket": "2026-02-25 06:00:00",
+    "true_label": 0,
+    "fraud_score": 0.16075100004673004,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 3.395,
+        "shap_contribution": 2.724,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_std",
+        "value": 255.997,
+        "shap_contribution": -1.5088,
+        "direction": "decreased"
+      },
+      {
+        "feature": "amount_zscore",
+        "value": 0.013,
+        "shap_contribution": -1.2535,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0053",
+    "hour_bucket": "2026-02-25 07:00:00",
+    "true_label": 0,
+    "fraud_score": 0.29318463802337646,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 17.363,
+        "shap_contribution": 3.6184,
+        "direction": "increased"
+      },
+      {
+        "feature": "merchant_baseline_count_mean",
+        "value": 1.405,
+        "shap_contribution": -1.6249,
+        "direction": "decreased"
+      },
+      {
+        "feature": "amount_std",
+        "value": 27.096,
+        "shap_contribution": 1.607,
+        "direction": "increased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0053",
+    "hour_bucket": "2026-02-25 08:00:00",
+    "true_label": 0,
+    "fraud_score": 0.23993562161922455,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 12.121,
+        "shap_contribution": 3.6076,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_std",
+        "value": 33.751,
+        "shap_contribution": 1.6868,
+        "direction": "increased"
+      },
+      {
+        "feature": "merchant_baseline_count_mean",
+        "value": 1.476,
+        "shap_contribution": -1.6509,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0043",
+    "hour_bucket": "2026-02-25 08:00:00",
+    "true_label": 0,
+    "fraud_score": 0.06482275575399399,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 0.024,
+        "shap_contribution": -2.7865,
+        "direction": "decreased"
+      },
+      {
+        "feature": "merchant_baseline_amount_mean",
+        "value": 18025.429,
+        "shap_contribution": -2.0365,
+        "direction": "decreased"
+      },
+      {
+        "feature": "count_pct_change",
+        "value": -0.26,
+        "shap_contribution": 1.412,
+        "direction": "increased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0092",
+    "hour_bucket": "2026-02-25 09:00:00",
+    "true_label": 0,
+    "fraud_score": 0.10682787001132965,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 4.004,
+        "shap_contribution": 3.354,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_std",
+        "value": 668.428,
+        "shap_contribution": -1.9113,
+        "direction": "decreased"
+      },
+      {
+        "feature": "amount_zscore",
+        "value": -0.051,
+        "shap_contribution": -1.1617,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0006",
+    "hour_bucket": "2026-02-25 11:00:00",
+    "true_label": 0,
+    "fraud_score": 0.05823675915598869,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 4.676,
+        "shap_contribution": 3.3938,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_std",
+        "value": 500.878,
+        "shap_contribution": -1.715,
+        "direction": "decreased"
+      },
+      {
+        "feature": "amount_zscore",
+        "value": 0.226,
+        "shap_contribution": -1.363,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0142",
+    "hour_bucket": "2026-02-25 13:00:00",
+    "true_label": 0,
+    "fraud_score": 0.019412821158766747,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 3.169,
+        "shap_contribution": 2.6801,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_std",
+        "value": 298.636,
+        "shap_contribution": -2.1129,
+        "direction": "decreased"
+      },
+      {
+        "feature": "amount_zscore",
+        "value": 0.154,
+        "shap_contribution": -1.4486,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0079",
+    "hour_bucket": "2026-02-25 15:00:00",
+    "true_label": 1,
+    "fraud_score": 0.9999052286148071,
+    "top_reasons": [
+      {
+        "feature": "amount_zscore",
+        "value": 38.909,
+        "shap_contribution": 8.4265,
+        "direction": "increased"
+      },
+      {
+        "feature": "count_pct_change",
+        "value": 0.5,
+        "shap_contribution": -0.5992,
+        "direction": "decreased"
+      },
+      {
+        "feature": "n_unique_geo",
+        "value": 2.0,
+        "shap_contribution": -0.5209,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0033",
+    "hour_bucket": "2026-02-25 16:00:00",
+    "true_label": 0,
+    "fraud_score": 0.5210345983505249,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 12.186,
+        "shap_contribution": 3.6097,
+        "direction": "increased"
+      },
+      {
+        "feature": "count_3h_slope",
+        "value": 6.333,
+        "shap_contribution": 1.5626,
+        "direction": "increased"
+      },
+      {
+        "feature": "merchant_baseline_count_mean",
+        "value": 1.476,
+        "shap_contribution": -1.3539,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0079",
+    "hour_bucket": "2026-02-25 17:00:00",
+    "true_label": 1,
+    "fraud_score": 0.9999034404754639,
+    "top_reasons": [
+      {
+        "feature": "amount_zscore",
+        "value": 6.277,
+        "shap_contribution": 8.37,
+        "direction": "increased"
+      },
+      {
+        "feature": "n_unique_geo",
+        "value": 2.0,
+        "shap_contribution": -0.508,
+        "direction": "decreased"
+      },
+      {
+        "feature": "count_pct_change",
+        "value": 2.0,
+        "shap_contribution": -0.4761,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0024",
+    "hour_bucket": "2026-02-25 18:00:00",
+    "true_label": 1,
+    "fraud_score": 0.06674882024526596,
+    "top_reasons": [
+      {
+        "feature": "merchant_baseline_amount_mean",
+        "value": 5955.173,
+        "shap_contribution": -2.9053,
+        "direction": "decreased"
+      },
+      {
+        "feature": "count_zscore",
+        "value": 5.764,
+        "shap_contribution": 2.8402,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_std",
+        "value": 1358.592,
+        "shap_contribution": -1.5035,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0097",
+    "hour_bucket": "2026-02-25 18:00:00",
+    "true_label": 1,
+    "fraud_score": 0.9998716115951538,
+    "top_reasons": [
+      {
+        "feature": "amount_zscore",
+        "value": 12.808,
+        "shap_contribution": 8.3784,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_std",
+        "value": 807.349,
+        "shap_contribution": -0.614,
+        "direction": "decreased"
+      },
+      {
+        "feature": "n_unique_geo",
+        "value": 2.0,
+        "shap_contribution": -0.5582,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0024",
+    "hour_bucket": "2026-02-25 19:00:00",
+    "true_label": 1,
+    "fraud_score": 0.10401149839162827,
+    "top_reasons": [
+      {
+        "feature": "merchant_baseline_amount_mean",
+        "value": 5960.547,
+        "shap_contribution": -3.1606,
+        "direction": "decreased"
+      },
+      {
+        "feature": "count_zscore",
+        "value": 7.164,
+        "shap_contribution": 2.9099,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_zscore",
+        "value": 0.565,
+        "shap_contribution": -2.1307,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0133",
+    "hour_bucket": "2026-02-25 21:00:00",
+    "true_label": 0,
+    "fraud_score": 0.26736119389533997,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 5.028,
+        "shap_contribution": 3.1981,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_zscore",
+        "value": 0.196,
+        "shap_contribution": -1.3063,
+        "direction": "decreased"
+      },
+      {
+        "feature": "count_pct_change",
+        "value": 8.0,
+        "shap_contribution": -0.7423,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0021",
+    "hour_bucket": "2026-02-25 21:00:00",
+    "true_label": 0,
+    "fraud_score": 0.19164852797985077,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 2.836,
+        "shap_contribution": 2.4848,
+        "direction": "increased"
+      },
+      {
+        "feature": "merchant_baseline_amount_mean",
+        "value": 5780.832,
+        "shap_contribution": -2.2748,
+        "direction": "decreased"
+      },
+      {
+        "feature": "amount_std",
+        "value": 1827.249,
+        "shap_contribution": -1.2402,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0096",
+    "hour_bucket": "2026-02-26 02:00:00",
+    "true_label": 0,
+    "fraud_score": 0.020238080993294716,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 3.053,
+        "shap_contribution": 2.3405,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_zscore",
+        "value": -0.458,
+        "shap_contribution": -2.3291,
+        "direction": "decreased"
+      },
+      {
+        "feature": "amount_std",
+        "value": 407.998,
+        "shap_contribution": -1.4368,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0046",
+    "hour_bucket": "2026-02-26 02:00:00",
+    "true_label": 0,
+    "fraud_score": 0.020752321928739548,
+    "top_reasons": [
+      {
+        "feature": "count_pct_change",
+        "value": -0.833,
+        "shap_contribution": 2.9907,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_zscore",
+        "value": 0.252,
+        "shap_contribution": -1.634,
+        "direction": "decreased"
+      },
+      {
+        "feature": "tx_count",
+        "value": 3.0,
+        "shap_contribution": -1.3414,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0036",
+    "hour_bucket": "2026-02-26 02:00:00",
+    "true_label": 0,
+    "fraud_score": 0.2394067347049713,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 16.431,
+        "shap_contribution": 3.1729,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_mean",
+        "value": 94.2,
+        "shap_contribution": -1.8035,
+        "direction": "decreased"
+      },
+      {
+        "feature": "amount_sum",
+        "value": 2260.8,
+        "shap_contribution": -1.5411,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0036",
+    "hour_bucket": "2026-02-26 03:00:00",
+    "true_label": 0,
+    "fraud_score": 0.49565839767456055,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 9.666,
+        "shap_contribution": 3.5456,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_mean",
+        "value": 95.563,
+        "shap_contribution": -1.7696,
+        "direction": "decreased"
+      },
+      {
+        "feature": "amount_std",
+        "value": 34.882,
+        "shap_contribution": 1.7482,
+        "direction": "increased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0031",
+    "hour_bucket": "2026-02-26 05:00:00",
+    "true_label": 0,
+    "fraud_score": 0.66837078332901,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 4.105,
+        "shap_contribution": 3.5155,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_pct_change",
+        "value": 0.35,
+        "shap_contribution": -1.6059,
+        "direction": "decreased"
+      },
+      {
+        "feature": "amount_zscore",
+        "value": -0.092,
+        "shap_contribution": -1.0474,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0031",
+    "hour_bucket": "2026-02-26 06:00:00",
+    "true_label": 0,
+    "fraud_score": 0.9797154664993286,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 7.799,
+        "shap_contribution": 3.6682,
+        "direction": "increased"
+      },
+      {
+        "feature": "count_3h_slope",
+        "value": 7.0,
+        "shap_contribution": 1.3712,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_mean",
+        "value": 523.481,
+        "shap_contribution": -0.7607,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0097",
+    "hour_bucket": "2026-02-26 07:00:00",
+    "true_label": 0,
+    "fraud_score": 0.269820898771286,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 9.77,
+        "shap_contribution": 3.4242,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_mean",
+        "value": 317.3,
+        "shap_contribution": -1.7652,
+        "direction": "decreased"
+      },
+      {
+        "feature": "count_3h_slope",
+        "value": 8.667,
+        "shap_contribution": 1.1844,
+        "direction": "increased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0031",
+    "hour_bucket": "2026-02-26 07:00:00",
+    "true_label": 0,
+    "fraud_score": 0.9937437176704407,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 5.12,
+        "shap_contribution": 3.6715,
+        "direction": "increased"
+      },
+      {
+        "feature": "count_3h_slope",
+        "value": 6.0,
+        "shap_contribution": 1.2319,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_zscore",
+        "value": -0.071,
+        "shap_contribution": -0.8582,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0097",
+    "hour_bucket": "2026-02-26 08:00:00",
+    "true_label": 0,
+    "fraud_score": 0.19755399227142334,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 8.689,
+        "shap_contribution": 3.4824,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_mean",
+        "value": 344.265,
+        "shap_contribution": -1.8792,
+        "direction": "decreased"
+      },
+      {
+        "feature": "amount_std",
+        "value": 157.508,
+        "shap_contribution": -1.0258,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0029",
+    "hour_bucket": "2026-02-26 10:00:00",
+    "true_label": 0,
+    "fraud_score": 0.10621224343776703,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 10.295,
+        "shap_contribution": 3.5868,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_zscore",
+        "value": 0.282,
+        "shap_contribution": -1.9779,
+        "direction": "decreased"
+      },
+      {
+        "feature": "amount_pct_change",
+        "value": 0.243,
+        "shap_contribution": -1.7014,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0029",
+    "hour_bucket": "2026-02-26 11:00:00",
+    "true_label": 0,
+    "fraud_score": 0.9479588270187378,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 12.749,
+        "shap_contribution": 3.6362,
+        "direction": "increased"
+      },
+      {
+        "feature": "count_3h_slope",
+        "value": 11.0,
+        "shap_contribution": 1.5742,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_mean",
+        "value": 299.418,
+        "shap_contribution": -1.1466,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0094",
+    "hour_bucket": "2026-02-26 16:00:00",
+    "true_label": 0,
+    "fraud_score": 0.03872685879468918,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 52.925,
+        "shap_contribution": 2.6838,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_std",
+        "value": 237.665,
+        "shap_contribution": -2.6831,
+        "direction": "decreased"
+      },
+      {
+        "feature": "merchant_baseline_count_mean",
+        "value": 1.512,
+        "shap_contribution": -1.3266,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0007",
+    "hour_bucket": "2026-02-26 16:00:00",
+    "true_label": 0,
+    "fraud_score": 0.3138323426246643,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 9.104,
+        "shap_contribution": 3.5149,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_std",
+        "value": 433.57,
+        "shap_contribution": -1.9325,
+        "direction": "decreased"
+      },
+      {
+        "feature": "amount_zscore",
+        "value": 0.169,
+        "shap_contribution": -1.0453,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0007",
+    "hour_bucket": "2026-02-26 17:00:00",
+    "true_label": 0,
+    "fraud_score": 0.4810122847557068,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 11.654,
+        "shap_contribution": 3.5643,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_std",
+        "value": 519.13,
+        "shap_contribution": -1.9643,
+        "direction": "decreased"
+      },
+      {
+        "feature": "count_3h_slope",
+        "value": 6.333,
+        "shap_contribution": 1.7133,
+        "direction": "increased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0149",
+    "hour_bucket": "2026-02-26 19:00:00",
+    "true_label": 0,
+    "fraud_score": 0.018803471699357033,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 3.34,
+        "shap_contribution": 2.4571,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_zscore",
+        "value": 0.176,
+        "shap_contribution": -1.7708,
+        "direction": "decreased"
+      },
+      {
+        "feature": "count_3h_slope",
+        "value": 1.333,
+        "shap_contribution": -1.3784,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0106",
+    "hour_bucket": "2026-02-27 00:00:00",
+    "true_label": 1,
+    "fraud_score": 0.7328154444694519,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 41.621,
+        "shap_contribution": 3.3844,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_std",
+        "value": 283.935,
+        "shap_contribution": -1.4986,
+        "direction": "decreased"
+      },
+      {
+        "feature": "amount_pct_change",
+        "value": 0.385,
+        "shap_contribution": -1.1825,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0043",
+    "hour_bucket": "2026-02-27 01:00:00",
+    "true_label": 0,
+    "fraud_score": 0.023267751559615135,
+    "top_reasons": [
+      {
+        "feature": "merchant_baseline_amount_mean",
+        "value": 18114.207,
+        "shap_contribution": -2.495,
+        "direction": "decreased"
+      },
+      {
+        "feature": "count_zscore",
+        "value": 0.06,
+        "shap_contribution": -2.28,
+        "direction": "decreased"
+      },
+      {
+        "feature": "count_3h_slope",
+        "value": -2.0,
+        "shap_contribution": -1.4229,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0102",
+    "hour_bucket": "2026-02-27 04:00:00",
+    "true_label": 0,
+    "fraud_score": 0.12941256165504456,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 13.632,
+        "shap_contribution": 3.2953,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_zscore",
+        "value": 0.434,
+        "shap_contribution": -2.4992,
+        "direction": "decreased"
+      },
+      {
+        "feature": "amount_std",
+        "value": 277.368,
+        "shap_contribution": -2.1006,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0044",
+    "hour_bucket": "2026-02-27 05:00:00",
+    "true_label": 0,
+    "fraud_score": 0.33954453468322754,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 4.99,
+        "shap_contribution": 3.5916,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_zscore",
+        "value": 0.467,
+        "shap_contribution": -2.2648,
+        "direction": "decreased"
+      },
+      {
+        "feature": "count_3h_slope",
+        "value": 9.0,
+        "shap_contribution": 1.4114,
+        "direction": "increased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0127",
+    "hour_bucket": "2026-02-27 07:00:00",
+    "true_label": 1,
+    "fraud_score": 0.13710395991802216,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 16.608,
+        "shap_contribution": 3.44,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_zscore",
+        "value": -0.32,
+        "shap_contribution": -2.618,
+        "direction": "decreased"
+      },
+      {
+        "feature": "count_pct_change",
+        "value": 17.0,
+        "shap_contribution": -0.8551,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0127",
+    "hour_bucket": "2026-02-27 08:00:00",
+    "true_label": 1,
+    "fraud_score": 0.8590371012687683,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 4.501,
+        "shap_contribution": 3.4355,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_zscore",
+        "value": -0.198,
+        "shap_contribution": -1.7398,
+        "direction": "decreased"
+      },
+      {
+        "feature": "count_pct_change",
+        "value": -0.5,
+        "shap_contribution": 1.3505,
+        "direction": "increased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0127",
+    "hour_bucket": "2026-02-27 09:00:00",
+    "true_label": 1,
+    "fraud_score": 0.06305234879255295,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 3.04,
+        "shap_contribution": 2.9206,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_zscore",
+        "value": 0.355,
+        "shap_contribution": -1.7018,
+        "direction": "decreased"
+      },
+      {
+        "feature": "amount_pct_change",
+        "value": 0.234,
+        "shap_contribution": -1.4426,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0001",
+    "hour_bucket": "2026-02-27 10:00:00",
+    "true_label": 0,
+    "fraud_score": 0.05804227665066719,
+    "top_reasons": [
+      {
+        "feature": "amount_zscore",
+        "value": 4.96,
+        "shap_contribution": 5.6255,
+        "direction": "increased"
+      },
+      {
+        "feature": "count_zscore",
+        "value": -0.749,
+        "shap_contribution": -4.5648,
+        "direction": "decreased"
+      },
+      {
+        "feature": "tx_count",
+        "value": 1.0,
+        "shap_contribution": -1.2884,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0062",
+    "hour_bucket": "2026-02-27 11:00:00",
+    "true_label": 0,
+    "fraud_score": 0.0926356166601181,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 2.9,
+        "shap_contribution": 2.7652,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_zscore",
+        "value": -0.007,
+        "shap_contribution": -1.2656,
+        "direction": "decreased"
+      },
+      {
+        "feature": "merchant_baseline_amount_mean",
+        "value": 1271.639,
+        "shap_contribution": -0.8061,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0012",
+    "hour_bucket": "2026-02-27 14:00:00",
+    "true_label": 0,
+    "fraud_score": 0.9126520752906799,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 8.536,
+        "shap_contribution": 3.5871,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_mean",
+        "value": 241.771,
+        "shap_contribution": -1.3087,
+        "direction": "decreased"
+      },
+      {
+        "feature": "count_3h_slope",
+        "value": 7.333,
+        "shap_contribution": 1.2122,
+        "direction": "increased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0012",
+    "hour_bucket": "2026-02-27 15:00:00",
+    "true_label": 0,
+    "fraud_score": 0.9709216952323914,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 9.797,
+        "shap_contribution": 3.6949,
+        "direction": "increased"
+      },
+      {
+        "feature": "count_3h_slope",
+        "value": 10.0,
+        "shap_contribution": 1.5124,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_mean",
+        "value": 240.18,
+        "shap_contribution": -1.4441,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0093",
+    "hour_bucket": "2026-02-27 15:00:00",
+    "true_label": 0,
+    "fraud_score": 0.027235522866249084,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 3.213,
+        "shap_contribution": 2.6946,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_pct_change",
+        "value": 1.454,
+        "shap_contribution": -1.3038,
+        "direction": "decreased"
+      },
+      {
+        "feature": "amount_sum",
+        "value": 1883.36,
+        "shap_contribution": -1.2084,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0047",
+    "hour_bucket": "2026-02-27 17:00:00",
+    "true_label": 1,
+    "fraud_score": 0.9909800887107849,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 21.248,
+        "shap_contribution": 3.4012,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_std",
+        "value": 20.137,
+        "shap_contribution": 2.3901,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_mean",
+        "value": 128.633,
+        "shap_contribution": -1.1425,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0079",
+    "hour_bucket": "2026-02-27 22:00:00",
+    "true_label": 0,
+    "fraud_score": 0.0887090191245079,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 3.393,
+        "shap_contribution": 2.8616,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_pct_change",
+        "value": 0.216,
+        "shap_contribution": -1.3255,
+        "direction": "decreased"
+      },
+      {
+        "feature": "amount_zscore",
+        "value": 0.062,
+        "shap_contribution": -1.3042,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0036",
+    "hour_bucket": "2026-02-28 04:00:00",
+    "true_label": 0,
+    "fraud_score": 0.948778510093689,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 22.353,
+        "shap_contribution": 3.3508,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_std",
+        "value": 39.627,
+        "shap_contribution": 2.4132,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_mean",
+        "value": 98.621,
+        "shap_contribution": -1.7077,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0073",
+    "hour_bucket": "2026-02-28 06:00:00",
+    "true_label": 1,
+    "fraud_score": 0.9995102882385254,
+    "top_reasons": [
+      {
+        "feature": "amount_zscore",
+        "value": 34.872,
+        "shap_contribution": 7.7739,
+        "direction": "increased"
+      },
+      {
+        "feature": "count_zscore",
+        "value": 4.492,
+        "shap_contribution": 1.885,
+        "direction": "increased"
+      },
+      {
+        "feature": "tx_count",
+        "value": 4.0,
+        "shap_contribution": -1.0428,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0128",
+    "hour_bucket": "2026-02-28 07:00:00",
+    "true_label": 1,
+    "fraud_score": 0.4245719611644745,
+    "top_reasons": [
+      {
+        "feature": "unfamiliar_geo_frac",
+        "value": 1.0,
+        "shap_contribution": 7.2155,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_sum",
+        "value": 98.66,
+        "shap_contribution": -2.0809,
+        "direction": "decreased"
+      },
+      {
+        "feature": "count_zscore",
+        "value": 0.276,
+        "shap_contribution": -1.3541,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0118",
+    "hour_bucket": "2026-02-28 07:00:00",
+    "true_label": 0,
+    "fraud_score": 0.295511931180954,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 3.189,
+        "shap_contribution": 3.0521,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_zscore",
+        "value": 0.309,
+        "shap_contribution": -1.4059,
+        "direction": "decreased"
+      },
+      {
+        "feature": "amount_std",
+        "value": 356.918,
+        "shap_contribution": -1.1587,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0073",
+    "hour_bucket": "2026-02-28 07:00:00",
+    "true_label": 1,
+    "fraud_score": 0.999716579914093,
+    "top_reasons": [
+      {
+        "feature": "amount_zscore",
+        "value": 7.835,
+        "shap_contribution": 8.1031,
+        "direction": "increased"
+      },
+      {
+        "feature": "count_pct_change",
+        "value": -0.5,
+        "shap_contribution": 1.4502,
+        "direction": "increased"
+      },
+      {
+        "feature": "merchant_baseline_count_mean",
+        "value": 1.31,
+        "shap_contribution": -1.265,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0073",
+    "hour_bucket": "2026-02-28 08:00:00",
+    "true_label": 1,
+    "fraud_score": 0.9996826648712158,
+    "top_reasons": [
+      {
+        "feature": "amount_zscore",
+        "value": 11.958,
+        "shap_contribution": 7.308,
+        "direction": "increased"
+      },
+      {
+        "feature": "count_zscore",
+        "value": 5.787,
+        "shap_contribution": 2.4698,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_pct_change",
+        "value": 0.687,
+        "shap_contribution": -1.0365,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0128",
+    "hour_bucket": "2026-02-28 08:00:00",
+    "true_label": 1,
+    "fraud_score": 0.9357326030731201,
+    "top_reasons": [
+      {
+        "feature": "unfamiliar_geo_frac",
+        "value": 1.0,
+        "shap_contribution": 7.1297,
+        "direction": "increased"
+      },
+      {
+        "feature": "n_unique_geo",
+        "value": 5.0,
+        "shap_contribution": 2.6765,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_sum",
+        "value": 338.18,
+        "shap_contribution": -2.2181,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0142",
+    "hour_bucket": "2026-02-28 09:00:00",
+    "true_label": 0,
+    "fraud_score": 0.09594542533159256,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 4.98,
+        "shap_contribution": 3.1346,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_zscore",
+        "value": -0.765,
+        "shap_contribution": -2.8349,
+        "direction": "decreased"
+      },
+      {
+        "feature": "amount_std",
+        "value": 285.161,
+        "shap_contribution": -1.7158,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0131",
+    "hour_bucket": "2026-02-28 10:00:00",
+    "true_label": 0,
+    "fraud_score": 0.07969588786363602,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 4.301,
+        "shap_contribution": 3.2068,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_zscore",
+        "value": -0.307,
+        "shap_contribution": -2.0618,
+        "direction": "decreased"
+      },
+      {
+        "feature": "amount_std",
+        "value": 1526.473,
+        "shap_contribution": -1.5429,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0131",
+    "hour_bucket": "2026-02-28 11:00:00",
+    "true_label": 0,
+    "fraud_score": 0.1965867429971695,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 5.658,
+        "shap_contribution": 3.3443,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_std",
+        "value": 1318.212,
+        "shap_contribution": -1.629,
+        "direction": "decreased"
+      },
+      {
+        "feature": "count_pct_change",
+        "value": 0.238,
+        "shap_contribution": -1.113,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0054",
+    "hour_bucket": "2026-02-28 11:00:00",
+    "true_label": 1,
+    "fraud_score": 0.9478342533111572,
+    "top_reasons": [
+      {
+        "feature": "amount_zscore",
+        "value": 4.151,
+        "shap_contribution": 7.8759,
+        "direction": "increased"
+      },
+      {
+        "feature": "count_zscore",
+        "value": -0.029,
+        "shap_contribution": -1.7822,
+        "direction": "decreased"
+      },
+      {
+        "feature": "merchant_baseline_amount_mean",
+        "value": 1679.52,
+        "shap_contribution": -1.4451,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0035",
+    "hour_bucket": "2026-02-28 11:00:00",
+    "true_label": 0,
+    "fraud_score": 0.04970771446824074,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 5.467,
+        "shap_contribution": 3.2285,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_zscore",
+        "value": 0.404,
+        "shap_contribution": -2.2754,
+        "direction": "decreased"
+      },
+      {
+        "feature": "merchant_baseline_count_mean",
+        "value": 1.869,
+        "shap_contribution": -0.9347,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0054",
+    "hour_bucket": "2026-02-28 12:00:00",
+    "true_label": 1,
+    "fraud_score": 0.9560423493385315,
+    "top_reasons": [
+      {
+        "feature": "amount_zscore",
+        "value": 7.299,
+        "shap_contribution": 7.4755,
+        "direction": "increased"
+      },
+      {
+        "feature": "count_zscore",
+        "value": 0.107,
+        "shap_contribution": -1.5824,
+        "direction": "decreased"
+      },
+      {
+        "feature": "amount_mean",
+        "value": 9167.843,
+        "shap_contribution": 1.366,
+        "direction": "increased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0131",
+    "hour_bucket": "2026-02-28 12:00:00",
+    "true_label": 0,
+    "fraud_score": 0.7571547031402588,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 2.237,
+        "shap_contribution": 2.3638,
+        "direction": "increased"
+      },
+      {
+        "feature": "count_pct_change",
+        "value": -0.385,
+        "shap_contribution": 1.4347,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_std",
+        "value": 1114.144,
+        "shap_contribution": -1.2697,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0054",
+    "hour_bucket": "2026-02-28 13:00:00",
+    "true_label": 1,
+    "fraud_score": 0.9858901500701904,
+    "top_reasons": [
+      {
+        "feature": "amount_zscore",
+        "value": 7.222,
+        "shap_contribution": 7.5799,
+        "direction": "increased"
+      },
+      {
+        "feature": "count_zscore",
+        "value": 0.105,
+        "shap_contribution": -1.5066,
+        "direction": "decreased"
+      },
+      {
+        "feature": "amount_mean",
+        "value": 10223.033,
+        "shap_contribution": 1.3151,
+        "direction": "increased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0042",
+    "hour_bucket": "2026-02-28 14:00:00",
+    "true_label": 1,
+    "fraud_score": 0.921398401260376,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 33.413,
+        "shap_contribution": 2.8963,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_std",
+        "value": 247.772,
+        "shap_contribution": -1.4978,
+        "direction": "decreased"
+      },
+      {
+        "feature": "tx_count",
+        "value": 51.0,
+        "shap_contribution": 0.8574,
+        "direction": "increased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0077",
+    "hour_bucket": "2026-02-28 14:00:00",
+    "true_label": 0,
+    "fraud_score": 0.1862497478723526,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 3.886,
+        "shap_contribution": 3.3403,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_std",
+        "value": 397.888,
+        "shap_contribution": -1.5482,
+        "direction": "decreased"
+      },
+      {
+        "feature": "amount_zscore",
+        "value": 0.063,
+        "shap_contribution": -1.0818,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0077",
+    "hour_bucket": "2026-02-28 15:00:00",
+    "true_label": 0,
+    "fraud_score": 0.04950353875756264,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 5.798,
+        "shap_contribution": 3.2446,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_zscore",
+        "value": -0.409,
+        "shap_contribution": -2.3171,
+        "direction": "decreased"
+      },
+      {
+        "feature": "amount_std",
+        "value": 346.097,
+        "shap_contribution": -1.3768,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0016",
+    "hour_bucket": "2026-02-28 15:00:00",
+    "true_label": 1,
+    "fraud_score": 0.9953780174255371,
+    "top_reasons": [
+      {
+        "feature": "amount_zscore",
+        "value": 16.825,
+        "shap_contribution": 8.3295,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_std",
+        "value": 113.9,
+        "shap_contribution": -0.7535,
+        "direction": "decreased"
+      },
+      {
+        "feature": "tx_count",
+        "value": 3.0,
+        "shap_contribution": -0.7517,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0016",
+    "hour_bucket": "2026-02-28 16:00:00",
+    "true_label": 1,
+    "fraud_score": 0.997016191482544,
+    "top_reasons": [
+      {
+        "feature": "amount_zscore",
+        "value": 10.774,
+        "shap_contribution": 7.6716,
+        "direction": "increased"
+      },
+      {
+        "feature": "count_pct_change",
+        "value": 0.333,
+        "shap_contribution": -0.778,
+        "direction": "decreased"
+      },
+      {
+        "feature": "tx_count",
+        "value": 4.0,
+        "shap_contribution": -0.709,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0082",
+    "hour_bucket": "2026-02-28 19:00:00",
+    "true_label": 0,
+    "fraud_score": 0.4872714579105377,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 9.963,
+        "shap_contribution": 3.6084,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_mean",
+        "value": 509.213,
+        "shap_contribution": -0.9283,
+        "direction": "decreased"
+      },
+      {
+        "feature": "amount_zscore",
+        "value": -0.157,
+        "shap_contribution": -0.9278,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0082",
+    "hour_bucket": "2026-02-28 20:00:00",
+    "true_label": 0,
+    "fraud_score": 0.38276463747024536,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 11.671,
+        "shap_contribution": 3.5423,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_zscore",
+        "value": 0.498,
+        "shap_contribution": -2.2168,
+        "direction": "decreased"
+      },
+      {
+        "feature": "count_3h_slope",
+        "value": 6.0,
+        "shap_contribution": 1.283,
+        "direction": "increased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0082",
+    "hour_bucket": "2026-02-28 21:00:00",
+    "true_label": 0,
+    "fraud_score": 0.95628821849823,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 5.343,
+        "shap_contribution": 3.4043,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_zscore",
+        "value": 0.072,
+        "shap_contribution": -0.9333,
+        "direction": "decreased"
+      },
+      {
+        "feature": "count_3h_slope",
+        "value": 4.0,
+        "shap_contribution": 0.8979,
+        "direction": "increased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0084",
+    "hour_bucket": "2026-03-01 04:00:00",
+    "true_label": 0,
+    "fraud_score": 0.1293010413646698,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 5.665,
+        "shap_contribution": 3.4789,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_std",
+        "value": 360.641,
+        "shap_contribution": -2.4144,
+        "direction": "decreased"
+      },
+      {
+        "feature": "count_3h_slope",
+        "value": 8.0,
+        "shap_contribution": 1.5495,
+        "direction": "increased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0084",
+    "hour_bucket": "2026-03-01 05:00:00",
+    "true_label": 0,
+    "fraud_score": 0.5509913563728333,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 4.261,
+        "shap_contribution": 3.5112,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_std",
+        "value": 394.624,
+        "shap_contribution": -2.0245,
+        "direction": "decreased"
+      },
+      {
+        "feature": "count_3h_slope",
+        "value": 6.333,
+        "shap_contribution": 1.518,
+        "direction": "increased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0138",
+    "hour_bucket": "2026-03-01 06:00:00",
+    "true_label": 0,
+    "fraud_score": 0.2963661253452301,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 2.302,
+        "shap_contribution": 1.7343,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_zscore",
+        "value": 0.153,
+        "shap_contribution": -1.3693,
+        "direction": "decreased"
+      },
+      {
+        "feature": "count_pct_change",
+        "value": 1.0,
+        "shap_contribution": -0.7601,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0015",
+    "hour_bucket": "2026-03-01 11:00:00",
+    "true_label": 0,
+    "fraud_score": 0.09254658222198486,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 16.417,
+        "shap_contribution": 3.4227,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_std",
+        "value": 570.898,
+        "shap_contribution": -2.5425,
+        "direction": "decreased"
+      },
+      {
+        "feature": "amount_pct_change",
+        "value": 0.331,
+        "shap_contribution": -1.555,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0015",
+    "hour_bucket": "2026-03-01 12:00:00",
+    "true_label": 0,
+    "fraud_score": 0.6453708410263062,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 11.722,
+        "shap_contribution": 3.5187,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_std",
+        "value": 436.832,
+        "shap_contribution": -2.1829,
+        "direction": "decreased"
+      },
+      {
+        "feature": "count_3h_slope",
+        "value": 7.667,
+        "shap_contribution": 1.4756,
+        "direction": "increased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0057",
+    "hour_bucket": "2026-03-01 12:00:00",
+    "true_label": 1,
+    "fraud_score": 0.9998612403869629,
+    "top_reasons": [
+      {
+        "feature": "amount_zscore",
+        "value": 26.07,
+        "shap_contribution": 6.929,
+        "direction": "increased"
+      },
+      {
+        "feature": "count_zscore",
+        "value": 3.029,
+        "shap_contribution": 1.2982,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_mean",
+        "value": 8613.1,
+        "shap_contribution": 0.7933,
+        "direction": "increased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0116",
+    "hour_bucket": "2026-03-01 13:00:00",
+    "true_label": 1,
+    "fraud_score": 0.9665277004241943,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 5.953,
+        "shap_contribution": 3.5643,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_std",
+        "value": 49.594,
+        "shap_contribution": 1.6277,
+        "direction": "increased"
+      },
+      {
+        "feature": "count_3h_slope",
+        "value": 6.0,
+        "shap_contribution": 1.3373,
+        "direction": "increased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0042",
+    "hour_bucket": "2026-03-01 13:00:00",
+    "true_label": 0,
+    "fraud_score": 0.10632655769586563,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 3.056,
+        "shap_contribution": 3.0711,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_std",
+        "value": 316.318,
+        "shap_contribution": -1.8395,
+        "direction": "decreased"
+      },
+      {
+        "feature": "amount_zscore",
+        "value": 0.084,
+        "shap_contribution": -1.0519,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0116",
+    "hour_bucket": "2026-03-01 14:00:00",
+    "true_label": 1,
+    "fraud_score": 0.9543600082397461,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 6.94,
+        "shap_contribution": 3.6017,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_std",
+        "value": 54.089,
+        "shap_contribution": 1.8294,
+        "direction": "increased"
+      },
+      {
+        "feature": "count_3h_slope",
+        "value": 7.333,
+        "shap_contribution": 1.257,
+        "direction": "increased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0057",
+    "hour_bucket": "2026-03-01 14:00:00",
+    "true_label": 1,
+    "fraud_score": 0.9997029900550842,
+    "top_reasons": [
+      {
+        "feature": "amount_zscore",
+        "value": 5.564,
+        "shap_contribution": 7.3984,
+        "direction": "increased"
+      },
+      {
+        "feature": "count_zscore",
+        "value": 2.944,
+        "shap_contribution": 1.6395,
+        "direction": "increased"
+      },
+      {
+        "feature": "merchant_baseline_amount_mean",
+        "value": 1095.182,
+        "shap_contribution": -0.6471,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0042",
+    "hour_bucket": "2026-03-01 14:00:00",
+    "true_label": 0,
+    "fraud_score": 0.2136979103088379,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 2.956,
+        "shap_contribution": 3.3231,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_std",
+        "value": 339.638,
+        "shap_contribution": -1.8601,
+        "direction": "decreased"
+      },
+      {
+        "feature": "amount_zscore",
+        "value": -0.009,
+        "shap_contribution": -1.1324,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0116",
+    "hour_bucket": "2026-03-01 15:00:00",
+    "true_label": 1,
+    "fraud_score": 0.9945777654647827,
+    "top_reasons": [
+      {
+        "feature": "count_zscore",
+        "value": 4.704,
+        "shap_contribution": 3.4823,
+        "direction": "increased"
+      },
+      {
+        "feature": "amount_std",
+        "value": 35.564,
+        "shap_contribution": 2.2791,
+        "direction": "increased"
+      },
+      {
+        "feature": "n_unique_geo",
+        "value": 2.0,
+        "shap_contribution": -0.8496,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0021",
+    "hour_bucket": "2026-03-01 19:00:00",
+    "true_label": 1,
+    "fraud_score": 0.13930466771125793,
+    "top_reasons": [
+      {
+        "feature": "amount_zscore",
+        "value": 16.408,
+        "shap_contribution": 5.9171,
+        "direction": "increased"
+      },
+      {
+        "feature": "merchant_baseline_amount_mean",
+        "value": 5809.655,
+        "shap_contribution": -3.6431,
+        "direction": "decreased"
+      },
+      {
+        "feature": "count_zscore",
+        "value": 0.044,
+        "shap_contribution": -2.074,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0021",
+    "hour_bucket": "2026-03-01 20:00:00",
+    "true_label": 1,
+    "fraud_score": 0.21436266601085663,
+    "top_reasons": [
+      {
+        "feature": "amount_zscore",
+        "value": 11.369,
+        "shap_contribution": 5.4913,
+        "direction": "increased"
+      },
+      {
+        "feature": "merchant_baseline_amount_mean",
+        "value": 5849.255,
+        "shap_contribution": -3.5643,
+        "direction": "decreased"
+      },
+      {
+        "feature": "count_zscore",
+        "value": 0.253,
+        "shap_contribution": -2.0476,
+        "direction": "decreased"
+      }
+    ]
+  },
+  {
+    "merchant_id": "M0021",
+    "hour_bucket": "2026-03-01 21:00:00",
+    "true_label": 1,
+    "fraud_score": 0.5208390951156616,
+    "top_reasons": [
+      {
+        "feature": "amount_zscore",
+        "value": 8.673,
+        "shap_contribution": 5.3267,
+        "direction": "increased"
+      },
+      {
+        "feature": "merchant_baseline_amount_mean",
+        "value": 5890.902,
+        "shap_contribution": -3.3915,
+        "direction": "decreased"
+      },
+      {
+        "feature": "merchant_baseline_count_mean",
+        "value": 20.804,
+        "shap_contribution": -1.457,
+        "direction": "decreased"
+      }
+    ]
+  }
+]

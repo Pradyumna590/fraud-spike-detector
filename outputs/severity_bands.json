@@ -1,0 +1,8 @@
+{
+  "t_star_binary_threshold": 0.0185,
+  "medium_floor": 0.0185,
+  "high_floor": 0.4062,
+  "critical_floor": 0.9994,
+  "n_flagged_used_to_derive": 164,
+  "note": "medium=[t_star,P50), high=[P50,P90), critical=[P90,1.0] derived strictly on validation split"
+}
