@@ -1,6 +1,6 @@
 scenario,description,n_windows,n_positives,threshold_used,pr_auc,roc_auc,precision,recall,f1,total_cost_inr,no_detection_cost_inr,cost_reduction_vs_no_detection_pct
-baseline_clean,Clean test distribution (seed=101),23987,71,0.2,0.8848,0.9995,0.5191,0.9577,0.6733,9465,177500,94.7
-subtler_spikes,Subtler spikes (weaker velocity/amount/geo),22712,66,0.2,0.6648,0.9945,0.5333,0.7273,0.6154,46350,165000,71.9
-more_benign_flash_sales,4x benign flash sales (harder negatives),24970,58,0.2,0.5353,0.9966,0.1963,0.9138,0.3232,16550,145000,88.6
-label_noise,"Label noise (10% FN missed, 0.1% benign flipped)",22721,72,0.2,0.601,0.8642,0.5833,0.6806,0.6282,58760,180000,67.4
-shifted_fraud_patterns,Shifted fraud mix (geo-heavy + low-and-slow hybrid),25014,39,0.2,0.8572,0.9996,0.3673,0.9231,0.5255,8970,97500,90.8
+baseline_clean,Clean test distribution (seed=101),23987,71,0.0185,0.8848,0.9995,0.359,0.9859,0.5263,5425,177500,96.9
+subtler_spikes,Subtler spikes (weaker velocity/amount/geo),22712,66,0.0185,0.6648,0.9945,0.3986,0.8333,0.5392,29570,165000,82.1
+more_benign_flash_sales,4x benign flash sales (harder negatives),24970,58,0.0185,0.5353,0.9966,0.1382,0.9483,0.2412,13470,145000,90.7
+label_noise,"Label noise (10% FN missed, 0.1% benign flipped)",22721,72,0.0185,0.601,0.8642,0.3451,0.6806,0.4579,59630,180000,66.9
+shifted_fraud_patterns,Shifted fraud mix (geo-heavy + low-and-slow hybrid),25014,39,0.0185,0.8572,0.9996,0.2267,1.0,0.3697,2580,97500,97.4

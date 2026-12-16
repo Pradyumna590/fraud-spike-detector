@@ -1,6 +1,6 @@
 [
   {
-    "threshold": 0.218,
+    "threshold": 0.2238,
     "precision": 0.4964,
     "recall": 0.8718,
     "f1": 0.6326,
@@ -9,7 +9,7 @@
     "fn_to_fp_ratio": 16.7
   },
   {
-    "threshold": 0.218,
+    "threshold": 0.2238,
     "precision": 0.4964,
     "recall": 0.8718,
     "f1": 0.6326,
@@ -18,56 +18,56 @@
     "fn_to_fp_ratio": 33.3
   },
   {
-    "threshold": 0.02,
-    "precision": 0.3458,
+    "threshold": 0.01847,
+    "precision": 0.341,
     "recall": 0.9487,
-    "f1": 0.5068,
-    "total_cost_inr": 7210,
+    "f1": 0.5017,
+    "total_cost_inr": 7255,
     "fn_cost_assumed_inr": 1000,
     "fn_to_fp_ratio": 66.7
   },
   {
-    "threshold": 0.02,
-    "precision": 0.3458,
+    "threshold": 0.01847,
+    "precision": 0.341,
     "recall": 0.9487,
-    "f1": 0.5068,
-    "total_cost_inr": 9210,
+    "f1": 0.5017,
+    "total_cost_inr": 9255,
     "fn_cost_assumed_inr": 1500,
     "fn_to_fp_ratio": 100.0
   },
   {
-    "threshold": 0.02,
-    "precision": 0.3458,
+    "threshold": 0.01847,
+    "precision": 0.341,
     "recall": 0.9487,
-    "f1": 0.5068,
-    "total_cost_inr": 13210,
+    "f1": 0.5017,
+    "total_cost_inr": 13255,
     "fn_cost_assumed_inr": 2500,
     "fn_to_fp_ratio": 166.7
   },
   {
-    "threshold": 0.02,
-    "precision": 0.3458,
+    "threshold": 0.01847,
+    "precision": 0.341,
     "recall": 0.9487,
-    "f1": 0.5068,
-    "total_cost_inr": 19210,
+    "f1": 0.5017,
+    "total_cost_inr": 19255,
     "fn_cost_assumed_inr": 4000,
     "fn_to_fp_ratio": 266.7
   },
   {
-    "threshold": 0.02,
-    "precision": 0.3458,
+    "threshold": 0.01847,
+    "precision": 0.341,
     "recall": 0.9487,
-    "f1": 0.5068,
-    "total_cost_inr": 27210,
+    "f1": 0.5017,
+    "total_cost_inr": 27255,
     "fn_cost_assumed_inr": 6000,
     "fn_to_fp_ratio": 400.0
   },
   {
-    "threshold": 0.02,
-    "precision": 0.3458,
+    "threshold": 0.01847,
+    "precision": 0.341,
     "recall": 0.9487,
-    "f1": 0.5068,
-    "total_cost_inr": 43210,
+    "f1": 0.5017,
+    "total_cost_inr": 43255,
     "fn_cost_assumed_inr": 10000,
     "fn_to_fp_ratio": 666.7
   }

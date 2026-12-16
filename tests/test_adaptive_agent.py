@@ -213,3 +213,53 @@ def test_draft_via_llm_falls_back_gracefully_on_api_error(monkeypatch):
         )
 
     assert result is None, "Must fall back to None (not raise) on any API error"
+
+
+def test_advisory_mode_is_default_and_preserves_model_severity():
+    """
+    Because bootstrap evaluation showed history-based overrides harmed
+    critical-tier precision on synthetic data, severity changes must be
+    advisory-only by default: the suggestion is recorded in advisory_severity
+    and reasoning_notes, while the model's severity and routed action stand.
+    """
+    from agent.adaptive_triage_agent import ROUTE_ACTIONS
+
+    app = build_adaptive_graph()
+    chronic_fp_history = {
+        "M_FP": {"n_flags": 4, "n_confirmed_fraud": 0, "n_false_positive": 4, "fp_rate": 1.0}
+    }
+    base_input = {
+        "spike": {
+            "merchant_id": "M_FP",
+            "hour_bucket": "2026-02-20 12:00:00",
+            "fraud_score": 0.9999,
+            "top_reasons": [],
+        },
+        "merchant_history": chronic_fp_history,
+        "category_history": {},
+        "merchant_category": "grocery",
+        "base_severity": "",
+        "severity": "",
+        "action": "",
+        "alert_draft": "",
+        "audit_trail": [],
+        "reasoning_notes": [],
+        "_explanation_text": "",
+        "_history_record": {},
+        "_category_record": {},
+    }
+
+    # Default mode: advisory_only=True (omitted) -> model severity retained
+    out_advisory = app.invoke(dict(base_input))
+    assert out_advisory["base_severity"] == "critical"
+    assert out_advisory["advisory_severity"] == "high"
+    assert out_advisory["severity"] == "critical"
+    assert out_advisory["action"] == ROUTE_ACTIONS["critical"]
+    assert any("ADVISORY" in n for n in out_advisory["reasoning_notes"])
+
+    # Opt-in override mode: advisory_only=False -> severity updated
+    out_override = app.invoke({**base_input, "advisory_only": False, "audit_trail": [], "reasoning_notes": []})
+    assert out_override["base_severity"] == "critical"
+    assert out_override["advisory_severity"] == "high"
+    assert out_override["severity"] == "high"
+    assert out_override["action"] == ROUTE_ACTIONS["high"]

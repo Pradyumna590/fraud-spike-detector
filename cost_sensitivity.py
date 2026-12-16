@@ -15,12 +15,11 @@ than a single point estimate with two made-up numbers.
 
 import json
 
-import numpy as np
 import pandas as pd
 import xgboost as xgb
 
 from config import OUT, FEATURE_COLS
-from model.train_model import time_based_train_val_test_split
+from model.train_model import time_based_train_val_test_split, pick_threshold_by_cost
 from sklearn.metrics import confusion_matrix, precision_score, recall_score, f1_score
 
 # Base false-positive cost held fixed at 15 INR (a review is a review,
@@ -31,23 +30,19 @@ FN_COST_SCENARIOS = [250, 500, 1000, 1500, 2500, 4000, 6000, 10000]
 
 
 def sweep_threshold_for_cost(y_val, proba_val, y_test, proba_test, fp_cost, fn_cost, tp_cost=None):
-    """Select threshold on VALIDATION set, then evaluate on untouched TEST set."""
+    """Select threshold over every unique VALIDATION score, then evaluate on untouched TEST set."""
     if tp_cost is None:
         tp_cost = fp_cost  # a caught fraud still costs a review
-    thresholds = np.linspace(0.02, 0.95, 48)
-    best_t, best_val_cost = None, float("inf")
-    for t in thresholds:
-        preds = (proba_val >= t).astype(int)
-        tn, fp, fn, tp = confusion_matrix(y_val, preds, labels=[0, 1]).ravel()
-        cost = fp * fp_cost + fn * fn_cost + tp * tp_cost
-        if cost < best_val_cost:
-            best_val_cost, best_t = cost, t
+    _, best_row = pick_threshold_by_cost(
+        y_val, proba_val, fp_cost=fp_cost, fn_cost=fn_cost, tp_cost=tp_cost
+    )
+    best_t = float(best_row["threshold"])
 
     test_preds = (proba_test >= best_t).astype(int)
     tn, fp, fn, tp = confusion_matrix(y_test, test_preds, labels=[0, 1]).ravel()
     test_cost = fp * fp_cost + fn * fn_cost + tp * tp_cost
     return {
-        "threshold": round(float(best_t), 3),
+        "threshold": round(best_t, 5),
         "precision": round(precision_score(y_test, test_preds, zero_division=0), 4),
         "recall": round(recall_score(y_test, test_preds, zero_division=0), 4),
         "f1": round(f1_score(y_test, test_preds, zero_division=0), 4),

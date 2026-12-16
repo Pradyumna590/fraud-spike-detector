@@ -80,9 +80,12 @@ def evaluate_agent_alerts(alerts: list[dict], n_bootstrap: int = 2000, seed: int
     """Run full paired evaluation of model-only vs. adaptive agent on test alerts."""
     df = pd.DataFrame(alerts)
     df["true_label"] = df["true_label"].astype(int)
+    # Evaluate the counterfactual impact of applying the agent's history-aware
+    # suggestion (advisory_severity) vs. retaining model-only base_severity.
+    agent_col = "advisory_severity" if "advisory_severity" in df.columns else "severity"
     df["outcome"] = [
         classify_adjustment(b, f, y)
-        for b, f, y in zip(df["base_severity"], df["severity"], df["true_label"])
+        for b, f, y in zip(df["base_severity"], df[agent_col], df["true_label"])
     ]
     df["base_routing_cost"] = [
         compute_alert_routing_cost(b, y)
@@ -90,7 +93,7 @@ def evaluate_agent_alerts(alerts: list[dict], n_bootstrap: int = 2000, seed: int
     ]
     df["agent_routing_cost"] = [
         compute_alert_routing_cost(f, y)
-        for f, y in zip(df["severity"], df["true_label"])
+        for f, y in zip(df[agent_col], df["true_label"])
     ]
 
     counts = df["outcome"].value_counts().to_dict()
@@ -105,7 +108,7 @@ def evaluate_agent_alerts(alerts: list[dict], n_bootstrap: int = 2000, seed: int
     total_harmful = harmful_down + harmful_esc
 
     base_sev = df["base_severity"].values
-    agent_sev = df["severity"].values
+    agent_sev = df[agent_col].values
     labels = df["true_label"].values
 
     high_tiers = {"high", "critical"}

@@ -229,8 +229,11 @@ def main():
             "merchant_id": spike["merchant_id"], "category": cat,
             "hour_bucket": spike["hour_bucket"], "fraud_score": spike["fraud_score"],
             "true_label": spike.get("true_label"),
-            "base_severity": final_state["base_severity"], "severity": final_state["severity"],
-            "adjusted": final_state["base_severity"] != final_state["severity"],
+            "base_severity": final_state["base_severity"],
+            "advisory_severity": final_state["advisory_severity"],
+            "severity": final_state["severity"],
+            "advisory_only": True,
+            "adjusted": final_state["base_severity"] != final_state["advisory_severity"],
             "action": final_state["action"], "reasoning_notes": final_state["reasoning_notes"],
         })
     with open(f"{OUT}/adaptive_triaged_alerts.json", "w") as f:

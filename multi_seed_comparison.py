@@ -212,24 +212,57 @@ def summarize_results(df: pd.DataFrame) -> dict:
 
 
 if __name__ == "__main__":
+    import argparse
+
+    parser = argparse.ArgumentParser(description="Multi-seed model comparison")
+    parser.add_argument("--start-seed", type=int, default=2001)
+    parser.add_argument("--n-seeds", type=int, default=10)
+    parser.add_argument("--out-prefix", type=str, default="multi_seed_comparison")
+    parser.add_argument(
+        "--pool-with",
+        type=str,
+        default=None,
+        help="Optional path to another multi-seed CSV to pool with for a 20-seed summary.",
+    )
+    args = parser.parse_args()
+
+    seeds = list(range(args.start_seed, args.start_seed + args.n_seeds))
+    SEEDS[:] = seeds
+
     all_rows = []
-    for s in SEEDS:
+    for s in seeds:
         print(f"Running seed {s}...")
         all_rows.extend(run_seed(s))
 
     df = pd.DataFrame(all_rows)
-    out_csv = os.path.join(OUT, "multi_seed_comparison.csv")
-    out_json = os.path.join(OUT, "multi_seed_comparison.json")
+    out_csv = os.path.join(OUT, f"{args.out_prefix}.csv")
+    out_json = os.path.join(OUT, f"{args.out_prefix}.json")
     df.to_csv(out_csv, index=False)
 
     summary = summarize_results(df)
     with open(out_json, "w") as f:
         json.dump(summary, f, indent=2)
 
-    print("\n--- 10-Seed Summary (mean +/- std) ---")
+    print(f"\n--- {len(seeds)}-Seed Summary ({seeds[0]}-{seeds[-1]}) ---")
     print(json.dumps(summary["per_method_mean_std"], indent=2))
     print("\n--- Paired 95% CIs vs. XGBoost ---")
     print(json.dumps(summary["paired_95ci_vs_xgboost"], indent=2))
-    print("\n--- Paired 95% CIs vs. 3x Rule ---")
-    print(json.dumps(summary["paired_95ci_vs_3x_rule"], indent=2))
     print(f"\nSaved {out_csv} and {out_json}")
+
+    if args.pool_with and os.path.exists(args.pool_with):
+        other_df = pd.read_csv(args.pool_with)
+        pooled_df = pd.concat([other_df, df], ignore_index=True)
+        SEEDS[:] = sorted(pooled_df["seed"].unique().tolist())
+        pooled_summary = summarize_results(pooled_df)
+        pool_csv = os.path.join(OUT, "multi_seed_comparison_20seeds.csv")
+        pool_json = os.path.join(OUT, "multi_seed_comparison_20seeds.json")
+        pooled_df.to_csv(pool_csv, index=False)
+        with open(pool_json, "w") as f:
+            json.dump(pooled_summary, f, indent=2)
+        print(f"\n--- POOLED {len(SEEDS)}-Seed Summary ---")
+        print(json.dumps(pooled_summary["per_method_mean_std"], indent=2))
+        print("\n--- POOLED Paired 95% CIs vs. XGBoost ---")
+        print(json.dumps(pooled_summary["paired_95ci_vs_xgboost"], indent=2))
+        print("\n--- POOLED Paired 95% CIs vs. 3x Rule ---")
+        print(json.dumps(pooled_summary["paired_95ci_vs_3x_rule"], indent=2))
+        print(f"\nSaved {pool_csv} and {pool_json}")

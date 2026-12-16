@@ -86,12 +86,14 @@ CATEGORY_FALLBACK_MIN_FLAGS = 15
 CATEGORY_FALLBACK_FP_RATE = 0.65
 
 
-class AdaptiveTriageState(TypedDict):
+class AdaptiveTriageState(TypedDict, total=False):
     spike: dict
     merchant_history: dict
     category_history: dict
     merchant_category: str
     base_severity: str
+    advisory_severity: str
+    advisory_only: bool
     severity: str
     action: str
     alert_draft: str
@@ -172,7 +174,8 @@ def node_assess_severity(state: AdaptiveTriageState) -> AdaptiveTriageState:
         severity = "medium"
 
     state["base_severity"] = severity
-    state["severity"] = severity  # may be adjusted by the adaptive gate downstream
+    state["advisory_severity"] = severity
+    state["severity"] = severity  # retained in default advisory_only=True mode
     trail = state["audit_trail"]
     trail.append({
         "step": "assess_severity",
@@ -229,14 +232,21 @@ def adaptive_gate(state: AdaptiveTriageState) -> str:
 
 
 def node_reassess_downgrade(state: AdaptiveTriageState) -> AdaptiveTriageState:
-    idx = SEVERITY_ORDER.index(state["severity"])
+    idx = SEVERITY_ORDER.index(state["base_severity"])
     new_severity = SEVERITY_ORDER[max(0, idx - 1)]
     record = state["_history_record"]
+    advisory_only = state.get("advisory_only", True)
 
-    note = (f"Downgraded {state['severity']} -> {new_severity}: merchant has {record['n_flags']} "
-            f"prior flags with a {record['fp_rate']:.0%} false-positive rate "
-            f"(chronic false-alarm pattern - held back from immediate auto-hold)")
-    state["severity"] = new_severity
+    state["advisory_severity"] = new_severity
+    if advisory_only:
+        note = (f"[ADVISORY - model severity '{state['base_severity']}' retained] "
+                f"Suggesting downgrade {state['base_severity']} -> {new_severity}: merchant has "
+                f"{record['n_flags']} prior flags with a {record['fp_rate']:.0%} false-positive rate")
+    else:
+        note = (f"Downgraded {state['severity']} -> {new_severity}: merchant has {record['n_flags']} "
+                f"prior flags with a {record['fp_rate']:.0%} false-positive rate "
+                f"(chronic false-alarm pattern - held back from immediate auto-hold)")
+        state["severity"] = new_severity
 
     notes = state.get("reasoning_notes", [])
     notes.append(note)
@@ -249,17 +259,25 @@ def node_reassess_downgrade(state: AdaptiveTriageState) -> AdaptiveTriageState:
 
 
 def node_category_downgrade(state: AdaptiveTriageState) -> AdaptiveTriageState:
-    idx = SEVERITY_ORDER.index(state["severity"])
+    idx = SEVERITY_ORDER.index(state["base_severity"])
     new_severity = SEVERITY_ORDER[max(0, idx - 1)]
     cat_record = state["_category_record"]
     cat = state.get("merchant_category", "unknown")
+    advisory_only = state.get("advisory_only", True)
 
-    note = (f"Downgraded {state['severity']} -> {new_severity} (COLD-START FALLBACK): "
-            f"merchant has no individual track record, but category '{cat}' shows an "
-            f"elevated false-positive rate ({cat_record['fp_rate']:.0%} across "
-            f"{cat_record['n_flags']} category-wide flags) - weaker, cross-merchant "
-            f"signal, applied conservatively (capped below 'critical')")
-    state["severity"] = new_severity
+    state["advisory_severity"] = new_severity
+    if advisory_only:
+        note = (f"[ADVISORY - model severity '{state['base_severity']}' retained] "
+                f"Suggesting cold-start downgrade {state['base_severity']} -> {new_severity}: "
+                f"category '{cat}' has {cat_record['fp_rate']:.0%} FP rate across "
+                f"{cat_record['n_flags']} prior flags")
+    else:
+        note = (f"Downgraded {state['severity']} -> {new_severity} (COLD-START FALLBACK): "
+                f"merchant has no individual track record, but category '{cat}' shows an "
+                f"elevated false-positive rate ({cat_record['fp_rate']:.0%} across "
+                f"{cat_record['n_flags']} category-wide flags) - weaker, cross-merchant "
+                f"signal, applied conservatively (capped below 'critical')")
+        state["severity"] = new_severity
 
     notes = state.get("reasoning_notes", [])
     notes.append(note)
@@ -272,14 +290,21 @@ def node_category_downgrade(state: AdaptiveTriageState) -> AdaptiveTriageState:
 
 
 def node_reassess_escalate(state: AdaptiveTriageState) -> AdaptiveTriageState:
-    idx = SEVERITY_ORDER.index(state["severity"])
+    idx = SEVERITY_ORDER.index(state["base_severity"])
     new_severity = SEVERITY_ORDER[min(len(SEVERITY_ORDER) - 1, idx + 1)]
     record = state["_history_record"]
+    advisory_only = state.get("advisory_only", True)
 
-    note = (f"Escalated {state['severity']} -> {new_severity}: merchant has "
-            f"{record['n_confirmed_fraud']} prior CONFIRMED fraud incidents "
-            f"(repeat-offender pattern - less benefit of the doubt at this score)")
-    state["severity"] = new_severity
+    state["advisory_severity"] = new_severity
+    if advisory_only:
+        note = (f"[ADVISORY - model severity '{state['base_severity']}' retained] "
+                f"Suggesting escalation {state['base_severity']} -> {new_severity}: merchant has "
+                f"{record['n_confirmed_fraud']} prior confirmed fraud incidents")
+    else:
+        note = (f"Escalated {state['severity']} -> {new_severity}: merchant has "
+                f"{record['n_confirmed_fraud']} prior CONFIRMED fraud incidents "
+                f"(repeat-offender pattern - less benefit of the doubt at this score)")
+        state["severity"] = new_severity
 
     notes = state.get("reasoning_notes", [])
     notes.append(note)
@@ -349,7 +374,8 @@ def node_draft_alert(state: AdaptiveTriageState) -> AdaptiveTriageState:
             f"Window: {spike['hour_bucket']}\n"
             f"Fraud score: {spike['fraud_score']:.3f}\n"
             f"Base severity (score-only): {state['base_severity']}\n"
-            f"Final severity (after adaptive reasoning): {severity}\n"
+            f"Advisory suggestion (history-aware): {state.get('advisory_severity', severity)}\n"
+            f"Final severity (routed): {severity}\n"
             f"Primary drivers: {explanation}\n"
             f"Adaptive reasoning: {' | '.join(reasoning_notes) if reasoning_notes else 'none'}\n"
             f"Recommended action: {ROUTE_ACTIONS[severity]}\n"
