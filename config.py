@@ -3,7 +3,7 @@ config.py
 ---------
 Shared project paths and canonical feature column definitions so every
 script and module resolves outputs/ relative to the repository root
-(no hardcoded OS/sandbox paths) and shares a single source of truth for
+(no hardcoded OS/environment paths) and shares a single source of truth for
 feature names.
 """
 

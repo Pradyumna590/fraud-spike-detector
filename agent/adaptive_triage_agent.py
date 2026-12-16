@@ -72,6 +72,7 @@ ROUTE_ACTIONS = {
     "critical": "AUTO_HOLD_AND_ESCALATE",
     "high": "ESCALATE_TO_ANALYST",
     "medium": "QUEUE_FOR_BATCH_REVIEW",
+    "not_flagged": "NO_ACTION",
 }
 
 # Thresholds for the adaptive gate itself - also explicit, not buried
@@ -166,7 +167,9 @@ def node_check_history(state: AdaptiveTriageState) -> AdaptiveTriageState:
 
 def node_assess_severity(state: AdaptiveTriageState) -> AdaptiveTriageState:
     score = state["spike"]["fraud_score"]
-    if score >= SEVERITY_THRESHOLDS["critical"]:
+    if score < SEVERITY_THRESHOLDS["medium"]:
+        severity = "not_flagged"
+    elif score >= SEVERITY_THRESHOLDS["critical"]:
         severity = "critical"
     elif score >= SEVERITY_THRESHOLDS["high"]:
         severity = "high"
@@ -209,6 +212,8 @@ def adaptive_gate(state: AdaptiveTriageState) -> str:
     is_repeat_offender = record["n_confirmed_fraud"] >= REPEAT_OFFENDER_MIN_CONFIRMED_FRAUD
 
     current_severity = state["severity"]
+    if current_severity == "not_flagged":
+        return "no_adjustment"
 
     if is_repeat_offender and current_severity != "critical":
         return "escalate"
@@ -361,6 +366,13 @@ def node_draft_alert(state: AdaptiveTriageState) -> AdaptiveTriageState:
     severity = state["severity"]
     explanation = state["_explanation_text"]
     reasoning_notes = state.get("reasoning_notes", [])
+
+    if severity == "not_flagged":
+        state["alert_draft"] = ""
+        trail = state["audit_trail"]
+        trail.append({"step": "draft_alert", "detail": "No alert drafted (score below detection threshold)"})
+        state["audit_trail"] = trail
+        return state
 
     llm_draft = _draft_via_llm(spike, severity, explanation, reasoning_notes)
 

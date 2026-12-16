@@ -1,7 +1,7 @@
 """
 make_charts.py
 ----------------
-Generates the two visuals you'll actually want in the pitch deck:
+Generates the two core visuals for the README and analysis:
     1. SHAP summary plot - global feature importance (which signals drive
        the model's decisions overall)
     2. Cost vs. threshold curve - visually justifies WHY the cost-optimal

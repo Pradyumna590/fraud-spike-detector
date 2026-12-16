@@ -1,7 +1,7 @@
 # One-command container build for the live demo. This makes the demo
 # deployable somewhere reachable beyond localhost (a venue's shared WiFi,
 # a quick ngrok tunnel, Render/Railway free tier) without depending on
-# this exact sandbox's environment.
+# this local machine's environment.
 #
 # Build:  docker build -t fraud-spike-demo .
 # Run:    docker run -p 8000:8000 -e DEMO_API_KEY=your-secret-here fraud-spike-demo

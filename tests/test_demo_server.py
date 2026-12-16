@@ -25,17 +25,22 @@ def test_index_page_loads(client):
     assert "Fraud-Spike Detector" in r.text
 
 
-def test_score_normal_window_is_low_severity(client):
+def test_score_normal_window_is_not_flagged(client):
+    """The Normal day preset (training-range median ~2 tx/hr) must score below
+    threshold and return not_flagged, NO_ACTION, and an empty alert draft."""
     body = {
-        "merchant_id": "M_TEST_NORMAL", "tx_count": 40, "amount_mean": 800,
-        "amount_std": 200, "amount_max": 1500, "n_unique_geo": 1,
-        "unfamiliar_geo_frac": 0.0, "baseline_count_mean": 40, "baseline_amount_mean": 800,
+        "merchant_id": "M_TEST_NORMAL", "tx_count": 2, "amount_mean": 800,
+        "amount_std": 90, "amount_max": 950, "n_unique_geo": 1,
+        "unfamiliar_geo_frac": 0.0, "baseline_count_mean": 2.4, "baseline_amount_mean": 820,
     }
     r = client.post("/score", json=body)
     assert r.status_code == 200
     data = r.json()
-    assert data["fraud_score"] < 0.3
-    assert data["severity"] == "medium"
+    assert data["fraud_score"] < 0.0185
+    assert data["base_severity"] == "not_flagged"
+    assert data["severity"] == "not_flagged"
+    assert data["action"] == "NO_ACTION"
+    assert data["alert_draft"] == ""
 
 
 def test_score_extreme_amount_spike_is_high_severity(client):

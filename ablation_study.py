@@ -1,7 +1,7 @@
 """
 ablation_study.py
 --------------------
-Answers the question a technical judge/reviewer will actually ask:
+Answers the question a technical reviewer will actually ask:
 "which features are doing the work, and how do you know?"
 
 Retrains the XGBoost detector with each FEATURE GROUP removed (not

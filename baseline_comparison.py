@@ -12,8 +12,8 @@ comparison is apples-to-apples:
        as XGBoost, to isolate "does the specific library/algorithm matter"
     3. XGBoost           - the model used in the main pipeline
 
-Why this matters for the pitch: a single model's numbers in isolation
-don't tell a judge whether XGBoost was the right choice or just the only
+Why this matters: a single model's numbers in isolation
+don't tell a reviewer whether XGBoost was the right choice or just the only
 one tried. This answers that directly.
 """
 

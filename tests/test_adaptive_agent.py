@@ -3,7 +3,7 @@ tests/test_adaptive_agent.py
 --------------------------------
 Tests the adaptive gate's conditional routing logic directly (bypassing
 the full LangGraph invocation for speed/isolation), plus the LLM
-alert-drafting path via a MOCKED Anthropic client - since this sandbox
+alert-drafting path via a MOCKED Anthropic client - so tests run offline
 has no ANTHROPIC_API_KEY to test against a real API, this at least
 verifies the integration code itself (request construction, response
 parsing, graceful fallback on error) is correct, rather than leaving
@@ -157,7 +157,7 @@ def test_full_graph_produces_valid_severity_and_action():
     assert final_state["alert_draft"] != ""
 
 
-# ---- LLM alert drafting (mocked - no real API key available in this sandbox) ----
+# ---- LLM alert drafting (mocked - runs offline without an API key) ----
 
 def test_draft_via_llm_returns_none_without_api_key(monkeypatch):
     monkeypatch.delenv("ANTHROPIC_API_KEY", raising=False)
@@ -172,7 +172,7 @@ def test_draft_via_llm_parses_successful_response(monkeypatch):
     """
     Mocks the Anthropic client to verify the integration code correctly
     constructs the request and parses the response - this exercises the
-    code path that can't be tested against a real API in this sandbox.
+    code path that runs offline without calling the live API.
     """
     monkeypatch.setenv("ANTHROPIC_API_KEY", "fake-key-for-test")
 

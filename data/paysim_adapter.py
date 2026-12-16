@@ -7,7 +7,7 @@ project isn't evaluated on self-generated synthetic data alone.
 
 IMPORTANT - you need to download this file yourself:
     PaySim is hosted on Kaggle, which this build environment cannot reach
-    directly (network sandboxing). Get it here (free Kaggle account, ~2 min):
+    directly without Kaggle credentials. Get it here (free Kaggle account, ~2 min):
         https://www.kaggle.com/datasets/ealaxi/paysim1
     Download "PS_20174392719_1491204439457_log.csv" (~470MB, 6.3M rows)
     and place it at: fraud_spike_detector/data/paysim_raw.csv

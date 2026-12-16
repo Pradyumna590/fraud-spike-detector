@@ -9,7 +9,7 @@ End-to-end pipeline runner for the Fraud-Spike Detector + Triage Agent.
 
 Run: python3 main.py
 Produces everything under outputs/, including a plain-text summary you
-can lift straight into the pitch deck / README.
+can lift straight into the README or summary report.
 
 Runs BOTH triage agents automatically, in the only order that makes
 sense: the simple agent (agent/triage_agent.py) runs first as a

@@ -30,7 +30,7 @@ from langgraph.graph import StateGraph, END
 
 
 # ---------------------------------------------------------------------------
-# Severity / routing policy (explicit, auditable, easy to defend in a pitch)
+# Severity / routing policy (explicit, auditable, easy to review)
 # ---------------------------------------------------------------------------
 # Loaded from outputs/severity_bands.json when available (derived from the
 # SAME cost-optimal threshold used for the binary detection decision, plus

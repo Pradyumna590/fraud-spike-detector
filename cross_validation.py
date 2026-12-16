@@ -10,7 +10,7 @@ tests on the next chunk, moving forward - and reports mean +/- std
 across folds.
 
 This directly answers "how confident are you in these numbers?" which is
-one of the first questions a technical judge/reviewer asks when they see
+one of the first questions a technical reviewer asks when they see
 a single headline metric.
 """
 

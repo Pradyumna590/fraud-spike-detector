@@ -1,11 +1,10 @@
 """
 demo_server.py
 ----------------
-Minimal FastAPI wrapper so the fraud-spike detector is CLICKABLE in a
-live demo, not just numbers in a terminal. This is a hackathon-scoped
-demo server - not production hardened (no auth, no rate limiting) - its
-only job is to let a judge type in a scenario and watch the full
-pipeline run in front of them.
+Minimal FastAPI wrapper so the fraud-spike detector is interactive in a
+live demo, not just numbers in a terminal. This is a lightweight demo
+server (optional X-API-Key auth, no rate limiting) whose job is to let a
+reviewer enter a scenario and watch the full pipeline run live.
 
 Run:
     python3 demo_server.py
@@ -40,15 +39,15 @@ from agent.adaptive_triage_agent import build_adaptive_graph
 
 # ---------------------------------------------------------------------------
 # Lightweight auth for the live demo. Off by default (no DEMO_API_KEY set)
-# so the local pitch-day workflow (`python3 demo_server.py`, open
+# so the local workflow (`python3 demo_server.py`, open
 # localhost:8000) is unchanged - if you deploy this somewhere reachable
-# beyond your own laptop (ngrok, Render, a shared WiFi network at the
-# venue), set DEMO_API_KEY and every request must include it as a header.
+# beyond your own laptop (ngrok, Render, shared network), set DEMO_API_KEY
+# and every request must include it as a header.
 # This is intentionally simple (a single shared secret, not a full auth
 # system) - proportionate to "don't leave a scoring endpoint wide open on
 # a public URL", not a claim of production-grade security.
 # ---------------------------------------------------------------------------
-DEMO_API_KEY = os.environ.get("DEMO_API_KEY")
+DEMO_API_KEY = os.environ.get("DEMO_API_KEY") or None
 
 
 def require_api_key(x_api_key: str = Header(default=None)):
@@ -96,14 +95,14 @@ except FileNotFoundError:
 
 class ScoreRequest(BaseModel):
     merchant_id: str = "M0001"
-    tx_count: float = 40
+    tx_count: float = 2
     amount_mean: float = 800
-    amount_std: float = 200
-    amount_max: float = 1500
+    amount_std: float = 90
+    amount_max: float = 950
     n_unique_geo: int = 1
     unfamiliar_geo_frac: float = 0.0
-    baseline_count_mean: float = 40
-    baseline_amount_mean: float = 800
+    baseline_count_mean: float = 2.4
+    baseline_amount_mean: float = 820
 
 
 def score_window(req: ScoreRequest) -> dict:
@@ -242,6 +241,7 @@ _INDEX_HTML = """
   .sev-critical { background: #fee2e2; color: #b91c1c; }
   .sev-high { background: #ffedd5; color: #c2410c; }
   .sev-medium { background: #fef9c3; color: #a16207; }
+  .sev-not_flagged { background: #dcfce7; color: #15803d; }
   pre { background: #f1f1f6; padding: 12px; border-radius: 8px; font-size: 12px; overflow-x: auto; }
   .reason { padding: 6px 0; border-bottom: 1px solid #eee; font-size: 13px; }
   .preset-btn { padding: 6px 12px; margin-right: 8px; margin-bottom: 8px; background: #eef2ff; color: #4338ca; border: 1px solid #c7d2fe; border-radius: 6px; cursor: pointer; font-size: 12px; }
@@ -274,15 +274,15 @@ _INDEX_HTML = """
         <label>Merchant ID <span style="color:#888;font-weight:normal;">(try a history preset above to see adaptive reasoning kick in)</span></label>
         <input id="merchant_id" value="M0001">
         <label>Transaction count this window</label>
-        <input id="tx_count" type="number" value="40">
+        <input id="tx_count" type="number" step="0.1" value="2">
         <label>Average amount (INR)</label>
         <input id="amount_mean" type="number" value="800">
         <label>Amount std dev</label>
-        <input id="amount_std" type="number" value="200">
+        <input id="amount_std" type="number" value="90">
       </div>
       <div>
         <label>Max single transaction amount</label>
-        <input id="amount_max" type="number" value="1500">
+        <input id="amount_max" type="number" value="950">
         <label>Unique geographies this window</label>
         <input id="n_unique_geo" type="number" value="1">
         <label>Unfamiliar geo fraction (0-1)</label>
@@ -292,11 +292,11 @@ _INDEX_HTML = """
     <div class="row">
       <div>
         <label>Merchant's baseline count (their normal)</label>
-        <input id="baseline_count_mean" type="number" value="40">
+        <input id="baseline_count_mean" type="number" step="0.1" value="2.4">
       </div>
       <div>
         <label>Merchant's baseline amount (their normal)</label>
-        <input id="baseline_amount_mean" type="number" value="800">
+        <input id="baseline_amount_mean" type="number" value="820">
       </div>
     </div>
     <button onclick="runScore()">Score this window</button>
@@ -339,11 +339,11 @@ function authHeaders(extra) {
 
 function preset(name) {
   const p = {
-    normal:   {tx_count:40, amount_mean:800, amount_std:200, amount_max:1500, n_unique_geo:1, unfamiliar_geo_frac:0.0, baseline_count_mean:40, baseline_amount_mean:800},
-    flash:    {tx_count:65, amount_mean:800, amount_std:200, amount_max:1550, n_unique_geo:1, unfamiliar_geo_frac:0.0, baseline_count_mean:40, baseline_amount_mean:800},
-    velocity: {tx_count:140, amount_mean:790, amount_std:195, amount_max:1600, n_unique_geo:1, unfamiliar_geo_frac:0.0, baseline_count_mean:40, baseline_amount_mean:800},
-    amount:   {tx_count:45, amount_mean:7200, amount_std:900, amount_max:9800, n_unique_geo:1, unfamiliar_geo_frac:0.0, baseline_count_mean:40, baseline_amount_mean:800},
-    geo:      {tx_count:55, amount_mean:810, amount_std:205, amount_max:1600, n_unique_geo:4, unfamiliar_geo_frac:0.6, baseline_count_mean:40, baseline_amount_mean:800},
+    normal:   {tx_count:2,  amount_mean:800,  amount_std:90,  amount_max:950,  n_unique_geo:1, unfamiliar_geo_frac:0.0, baseline_count_mean:2.4, baseline_amount_mean:820},
+    flash:    {tx_count:12, amount_mean:810,  amount_std:220, amount_max:1350, n_unique_geo:1, unfamiliar_geo_frac:0.0, baseline_count_mean:2.4, baseline_amount_mean:820},
+    velocity: {tx_count:35, amount_mean:800,  amount_std:110, amount_max:1050, n_unique_geo:1, unfamiliar_geo_frac:0.0, baseline_count_mean:2.4, baseline_amount_mean:820},
+    amount:   {tx_count:8,  amount_mean:6800, amount_std:900, amount_max:9200, n_unique_geo:1, unfamiliar_geo_frac:0.0, baseline_count_mean:2.4, baseline_amount_mean:820},
+    geo:      {tx_count:10, amount_mean:810,  amount_std:180, amount_max:1200, n_unique_geo:4, unfamiliar_geo_frac:0.6, baseline_count_mean:2.4, baseline_amount_mean:820},
   }[name];
   for (const k in p) document.getElementById(k).value = p[k];
 }
@@ -408,7 +408,7 @@ async function runScore() {
     `<div class="reason">${n}</div>`
   ).join('');
 
-  document.getElementById('alert').textContent = data.alert_draft;
+  document.getElementById('alert').textContent = data.alert_draft || '(No alert — score below detection threshold; action: NO_ACTION)';
   document.getElementById('trail').textContent = JSON.stringify(data.audit_trail, null, 2);
 }
 </script>

@@ -3,7 +3,7 @@ cost_sensitivity.py
 ----------------------
 The whole "cost-optimal threshold" story rests on two assumed numbers:
 COST_PER_FALSE_POSITIVE and COST_PER_FALSE_NEGATIVE. Those are business
-assumptions, not measured facts - a judge/reviewer's natural next
+assumptions, not measured facts - a reviewer's natural next
 question is "what if your cost assumptions are wrong?"
 
 This sweeps a grid of plausible FN:FP cost RATIOS (rather than absolute

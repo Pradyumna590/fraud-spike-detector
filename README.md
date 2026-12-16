@@ -1,7 +1,7 @@
 # Fraud-Spike Detector + Adaptive LangGraph Triage Agent
 
+[![CI](https://github.com/Pradyumna590/fraud-spike-detector/actions/workflows/ci.yml/badge.svg)](https://github.com/Pradyumna590/fraud-spike-detector/actions/workflows/ci.yml)
 [![Python 3.10–3.12](https://img.shields.io/badge/python-3.10%20|%203.11%20|%203.12-blue.svg)](https://www.python.org/)
-[![Tests](https://img.shields.io/badge/tests-39%20passing-brightgreen.svg)](tests/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-Live%20Demo-009688.svg)](demo_server.py)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
@@ -12,7 +12,7 @@ An end-to-end merchant fraud-spike detection and bounded-action triage system bu
 > **Dataset note:** The primary dataset (`541,258` transactions across `150` merchants) is **synthetic** (`data/generate_data.py`), designed with **benign flash-sale hard negatives** (legitimate demand surges with high velocity but normal amounts and geographies).
 >
 > **Bottom-line findings (stated plainly):**
-> 1. **Cheapest method & 20-seed pooled benchmark:** Using one shared exact threshold search over **every unique validation score** across **20 pooled synthetic seeds (`1001–1010` + `2001–2010`)**, **XGBoost is the cheapest method overall** (`INR 7,323 ± 3,364`, `PR-AUC 0.841 ± 0.059`, `Recall 0.955 ± 0.034`), statistically beating Logistic Regression (`INR 10,265`, diff `-INR 2,943`, 95% CI `[-5,706, -130]`) and LightGBM (`INR 12,531`, diff `-INR 5,208`, 95% CI `[-8,134, -2,194]`). On the `1001–1010` subset alone, Logistic Regression had slightly lower mean cost (`INR 8,039` vs. `INR 8,967`, non-significant). Against the **3x heuristic rule** (`INR 8,436 ± 6,311`), XGBoost is statistically tied on cost at INR 15 review cost (`-INR 1,114`, 95% CI `[-4,140, +1,567]`), while adding risk ranking, an adjustable threshold, and per-alert SHAP explanations.
+> 1. **Cheapest method & 20-seed pooled benchmark:** Using one shared exact threshold search over **every unique validation score** across **20 pooled synthetic seeds (`1001–1010` + `2001–2010`)**, **XGBoost is the cheapest method overall** (`INR 7,323 ± 3,364`, `PR-AUC 0.841 ± 0.059`, `Recall 0.955 ± 0.034`), clearly beating LightGBM (`INR 12,531`, diff `-INR 5,208`, 95% CI `[-8,134, -2,194]`). Against **Logistic Regression** (`INR 10,265`), the cost win is **borderline** (XGBoost was cheaper on **14 of 20 seeds**; diff `-INR 2,943`, 95% CI `[-5,706, -130]` barely excludes zero, and LR had slightly lower mean cost on the `1001–1010` subset alone). Against the **3x heuristic rule** (`INR 8,436 ± 6,311`), XGBoost is statistically tied on cost at INR 15 review cost (`-INR 1,114`, 95% CI `[-4,140, +1,567]`), while adding risk ranking, an adjustable threshold, and per-alert SHAP explanations.
 > 2. **Adaptive triage agent (now advisory-only by default):** Counterfactual bootstrap evaluation showed that applying the agent's history-based severity overrides **did measurable harm** on this synthetic benchmark (`24` harmful changes, **`10` true frauds wrongly downgraded**, and a **statistically significant `-0.1613` drop in critical-tier precision**, 95% CI `[-0.3056, -0.0357]`). Consequently, severity overrides are **advisory-only by default**: the agent surfaces its suggestion and reasoning notes, while retaining the model's severity and routed action.
 
 ---
@@ -125,7 +125,7 @@ flowchart LR
 ```bash
 python -m venv .venv
 # Windows: .venv\Scripts\activate  |  macOS/Linux: source .venv/bin/activate
-pip install -r requirements.txt
+pip install -r requirements.txt          # or exact pinned versions: pip install -r requirements-lock.txt
 pytest -v
 
 python main.py                  # Full 6-stage pipeline + outputs/cost_baselines.json
@@ -189,4 +189,4 @@ External validation on [PaySim](https://www.kaggle.com/datasets/ealaxi/paysim1) 
 
 ---
 
-*Originally built for the Razorpay AI Buildathon (Track 02: AI Risk Manager), then expanded with leak-free Train/Val/Test evaluation, exact unique-score threshold selection, 20-seed paired benchmarks, review-cost sensitivity, out-of-distribution stress testing, advisory-only agent safeguards, and CI verification.*
+*Author: CH U V R S Pradyumna ([Pradyumna590](https://github.com/Pradyumna590)). Originally built for the Razorpay AI Buildathon (Track 02: AI Risk Manager), then expanded with leak-free Train/Val/Test evaluation, exact unique-score threshold selection, 20-seed paired benchmarks, review-cost sensitivity, out-of-distribution stress testing, advisory-only agent safeguards, and CI verification.*
